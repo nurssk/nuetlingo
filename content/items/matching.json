@@ -1,0 +1,782 @@
+[
+  {
+    "id": "ma-01",
+    "type": "matching",
+    "passage": "You are allowed to vote in the general election only if you are at least 18 years old. You have reached 18 so you will be able to vote in the forthcoming election.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "You cannot obtain foreign currency from this bank if you cannot produce acceptable identification. You cannot produce the required identification, therefore we cannot let you have the foreign currency."
+      },
+      {
+        "key": "B",
+        "text": "You can visit your grandmother in hospital providing you have no illness yourself. As you have no illness, you will be able to visit your grandmother."
+      },
+      {
+        "key": "C",
+        "text": "We can afford to go to America this year only if you save up sufficient money. You haven't saved enough so we will not be able to go."
+      },
+      {
+        "key": "D",
+        "text": "To win the jackpot prize in the national lottery you need a ticket with all six prize-winning numbers. When I heard you had won the jackpot, I knew you had the lucky ticket that matched all the numbers from the draw."
+      },
+      {
+        "key": "E",
+        "text": "Passport applications can only be accepted if photographs are witnessed as a likeness by someone in a professional job. Your application was refused so your witness cannot have been a professional person."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: B (голосовать) только если A (18 лет); A есть → значит B будет. Условие выполнено → делаем вывод, что результат наступит (necessary condition считается sufficient). В B то же самое: можно навестить при условии A (нет болезни); A есть → B (навестишь). Оба аргумента идут от выполненного условия к положительному результату.",
+    "whyWrong": {
+      "A": "Not A → not B (нет документов → нет валюты): отрицательная схема, а в исходном — положительная.",
+      "C": "Only if A; not A → not B: вывод от НЕвыполненного условия, структура другая.",
+      "D": "Идёт в обратную сторону: результат (выиграл) → условие (был билет).",
+      "E": "Not B → not A (отказали → свидетель не профессионал): обратное направление и отрицание."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.16.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-02",
+    "type": "matching",
+    "passage": "As long as there is the right combination of guests, any party will be a success. The last party was great, so there must have been a perfect selection of guests.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "As long as there is a high level of unemployment, all economies will perform below their maximum potential. Unemployment levels here have risen sharply, so our economy will perform less well than it could do."
+      },
+      {
+        "key": "B",
+        "text": "As long as there are good hotels, any seaside town can get on the tourist trail. Our town is a tourist hotspot, yet none of the hotels are any good."
+      },
+      {
+        "key": "C",
+        "text": "As long as there is somebody in charge, any project will go smoothly. James has taken firm control, so this week's project will be fine."
+      },
+      {
+        "key": "D",
+        "text": "As long as there are lots of security personnel around, public order is sure to be maintained. We have been having huge problems with public disorder here, so there cannot be many security people."
+      },
+      {
+        "key": "E",
+        "text": "As long as there is lots of water, any habitat will support life. Life is abundant in that habitat, so there must be lots of water."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Скелет: если A (правильные гости), то B (успех); B есть → значит, было A. Это ошибка «от результата к условию» (affirming the consequent): успех мог быть и по другой причине. В E ровно то же: если A (много воды) → B (жизнь); B есть (жизнь) → значит A. Совпадают и направление, и ошибка.",
+    "whyWrong": {
+      "A": "If A → B; A есть → B: правильный вывод от условия к результату, а в исходном — от результата к условию.",
+      "B": "Нет вывода вообще: только факт, противоречащий правилу.",
+      "C": "If A → B; A есть → B (правильная схема), направление другое.",
+      "D": "If A → B; not B → not A: правильный modus tollens, а в исходном — ошибка."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.22.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-03",
+    "type": "matching",
+    "passage": "In real terms, spending on education in the UK is going down. But reductions in funding always mean a reduction in the quality of education provided. In the current climate, we should expect to see the quality of education in the UK diminishing.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No one ever succeeds at anything unless they make an effort. But you've just won an award for your work in physics, so you must have made an effort."
+      },
+      {
+        "key": "B",
+        "text": "When the water is at this level, it's either high tide or a flood. High tide is not for another eight hours. So there must be a flood upstream."
+      },
+      {
+        "key": "C",
+        "text": "If you take regular exercise, you'll be fit in heart and mind. You've been working out twice a week for three months now, so you must be happy and healthy."
+      },
+      {
+        "key": "D",
+        "text": "If you eat sweets every day you're more likely to need dental treatment. Sam has had a lot of dental treatment so he must eat sweets every day."
+      },
+      {
+        "key": "E",
+        "text": "The car won't run without a working battery. I can't get the car to start so the battery must be dead."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Скелет: A есть (финансирование падает); A всегда → B (качество падает); значит, ждём B. Условие здесь sufficient: от причины к следствию (modus ponens). В C: если A (регулярные тренировки) → B (здоров телом и духом); A есть → B. То же движение «условие выполнено → результат будет».",
+    "whyWrong": {
+      "A": "«Unless» вводит necessary condition: успех → было усилие; идём от результата назад к условию, а не от причины к следствию.",
+      "B": "Either A or B; not A → B: дизъюнкция, другая схема.",
+      "D": "Ошибка: от результата (лечение) к причине (сладкое), да ещё «more likely» → «must».",
+      "E": "Not B → not A: машина не заводится → батарея мертва; отрицательная схема и ошибка (причин может быть много)."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.45.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ma-04",
+    "type": "matching",
+    "passage": "There are countless ways to get rich in this world. Those who do not achieve wealth either do not find it important or simply have bad luck. Jane is poor but she has always valued material goods, so she must have been unlucky in her life.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anyone can become prosperous by working hard. Tom is not wealthy so he must not have been working hard."
+      },
+      {
+        "key": "B",
+        "text": "There are numerous ways to become famous. Among others, one can learn to play a musical instrument very well, study to become a world-class scientist or just upload a funny video of oneself to the internet. Mike is not famous because he has not done any of these."
+      },
+      {
+        "key": "C",
+        "text": "To make a cake sweet, one can use either sugar or honey. This cake is not sweet because it was made with neither sugar nor honey."
+      },
+      {
+        "key": "D",
+        "text": "Two paths lead to the lake: one through the forest and another over the mountain. You must have arrived at the lake by the forest route because you were not on the mountain path."
+      },
+      {
+        "key": "E",
+        "text": "It takes a lot of luck to win the lottery. I have never won the lottery, so I must not have been lucky so far."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Скелет: если X (нет богатства), то либо A (не важно), либо B (неудача); X есть, not A → B. В D: если X (пришёл к озеру), то либо A (через лес), либо B (через гору); X есть, not B → A. Одна ситуация, два возможных объяснения, одно исключаем — остаётся другое.",
+    "whyWrong": {
+      "A": "Простое If A → B; not B → not A, нет выбора из двух вариантов.",
+      "B": "Not A → not B: не сделал ни одного способа → не знаменит; нет «исключения одного из двух».",
+      "C": "Neither A nor B → нет результата; исключаются оба варианта, а не один.",
+      "E": "Нет дизъюнкции: одно условие и вывод от отсутствия результата."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.50.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-05",
+    "type": "matching",
+    "passage": "If the vice president did act unlawfully in this matter, he would definitely have had to resign. Since we have confirmation that he has resigned, he must have broken the law.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If the snake that bit this woman was a king cobra, then she would be dead by now. As she is alive and well, the snake can't have been a king cobra."
+      },
+      {
+        "key": "B",
+        "text": "If the snake had yellow markings, then it was a pit viper. You say it did have yellow markings, so it must have been a pit viper."
+      },
+      {
+        "key": "C",
+        "text": "If what Mahmood saw was a diamondback rattlesnake, he would have been in real danger. Since there are no rattlesnakes where Mahmood was, he was actually quite safe."
+      },
+      {
+        "key": "D",
+        "text": "If a snake bite goes untreated for too long, there can be serious complications. Since I got prompt treatment, I didn't have any complications."
+      },
+      {
+        "key": "E",
+        "text": "If the snake that bit this victim was venomous, then the wound would be very inflamed. We can see that there is severe inflammation, so the snake must have been venomous."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Скелет: если A (нарушил закон) → B (ушёл в отставку); B есть → значит A. Ошибка: B мог случиться по другой причине (affirming the consequent). В E: если A (ядовитая) → B (воспаление); B есть → значит A. Та же ошибочная схема.",
+    "whyWrong": {
+      "A": "If A → B; not B → not A: правильный modus tollens.",
+      "B": "If A → B; A → B: правильный modus ponens, направление от условия.",
+      "C": "Not A → not B (нет гремучих змей → безопасно): denying the antecedent, другая ошибка.",
+      "D": "Not A → not B («can be» → «didn't have»): другая схема и другая сила вывода."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.02.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-06",
+    "type": "matching",
+    "passage": "Your cake will be tasty only if you use fresh ingredients which you can only buy at the market. You did not go to the market, so your cake will not be tasty.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "You can only be happy if you are healthy. To be healthy, you have to eat a lot of vegetables. You eat a lot of vegetables so you must be happy."
+      },
+      {
+        "key": "B",
+        "text": "She either went to school or to the playground. She is not in the playground, so she must have gone to school."
+      },
+      {
+        "key": "C",
+        "text": "If you light a candle, there is light and, if there is light, I am able to read to you. You must have lit a candle because I can read."
+      },
+      {
+        "key": "D",
+        "text": "Listening to loud music through earphones damages hearing. His hearing is fine which means that he must not have listened to loud music through earphones."
+      },
+      {
+        "key": "E",
+        "text": "Good knowledge of the car is necessary for fixing it. Without fixing the car, we will not arrive at the wedding in time. We will surely be late as we do not have good knowledge of the car."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Скелет — цепочка из двух necessary conditions: C (вкусно) только если B (свежие продукты); B только если A (рынок); not A → not B → not C. В E: C (успеть) только если B (починить); B только если A (знание машины); not A → not C. Две необходимые ступени и отсутствие первой.",
+    "whyWrong": {
+      "A": "Цепочка есть, но вывод от наличия необходимого условия (овощи) к результату (счастье) — ошибка, а в исходном вывод правильный.",
+      "B": "Either A or B; not B → A: дизъюнкция, не цепочка условий.",
+      "C": "Цепочка, но вывод от результата к условию (могу читать → зажгли свечу).",
+      "D": "Одно условие, а не цепочка из двух; простой modus tollens."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.08.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-07",
+    "type": "matching",
+    "passage": "The family had to choose between planting maize or soybeans. Maize received a better market price than soybeans last year, but maize requires a much greater fertiliser input to ensure high yields. Because they could not obtain credit to purchase additional fertiliser, they planted soybeans even though the crop is likely to earn less at harvest time.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "In order to go on the trip to New York, the students have to raise enough money. They are failing to raise much money, so it is unlikely they will go on the trip."
+      },
+      {
+        "key": "B",
+        "text": "She can apply for a loan from a bank or a local credit union. The credit union has higher customer service ratings, so she hopes it will give her the loan."
+      },
+      {
+        "key": "C",
+        "text": "To be able to buy their first home, they had to save money for a deposit. They bought a house last year, so they must have saved enough money for a deposit."
+      },
+      {
+        "key": "D",
+        "text": "You only get a promotion if you meet your sales targets. You are sure to get a promotion because you met last quarter's sales targets."
+      },
+      {
+        "key": "E",
+        "text": "To exchange currency, the tourists could use a bank or, for a poorer exchange rate, use their hotel. They had to use the hotel as there was not enough time to find a bank."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Скелет: выбор между A и B; A выгоднее, но для A нужно условие X; X нет → выбирают B, хотя он хуже. В E: банк (A, лучше курс) или отель (B, хуже курс); для банка нужно время (X); времени нет → отель. Совпадают все шаги: два варианта, лучший недоступен из-за условия, выбирают худший.",
+    "whyWrong": {
+      "A": "Нет выбора из двух вариантов: одно условие и его невыполнение.",
+      "B": "Выбор есть, но по предпочтению (рейтинг), а не из-за недоступного условия; и выбран лучший вариант.",
+      "C": "Одно условие и вывод от результата к условию (купили → накопили).",
+      "D": "Only if A, B; A → B: necessary принят за sufficient, нет выбора."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.19.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-08",
+    "type": "matching",
+    "passage": "A new supermarket scheme awards money-off vouchers to customers who spend £40 a week on their grocery shopping. As your weekly shop only costs £15, you are not eligible for vouchers.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A discount is given to gym members who introduce new customers. You brought two friends who joined up, so you will get a discount."
+      },
+      {
+        "key": "B",
+        "text": "Dessert is given to all those who have completed their main course. You have not eaten your main course so you will not be given dessert."
+      },
+      {
+        "key": "C",
+        "text": "Anyone between the ages of 18-30 inclusive gets admission into the nightclub half-price. You are 30 so you will not pay full price."
+      },
+      {
+        "key": "D",
+        "text": "A bursary is given to those on incomes below £10 000. You earn £9000 so you will receive a bursary."
+      },
+      {
+        "key": "E",
+        "text": "Only experienced wine drinkers can appreciate a good wine. You prefer poor quality wine as you have only recently started drinking wine."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: B (ваучер) дают тем, у кого A (трата £40); A нет → B не будет. В B: B (десерт) дают тем, кто сделал A (доел основное блюдо); A нет → B не будет. Оба аргумента: условие не выполнено → награды нет.",
+    "whyWrong": {
+      "A": "A есть → B будет: положительная схема, а в исходном — отрицательная.",
+      "C": "A есть (30 лет попадает в 18–30) → льгота будет: положительная схема.",
+      "D": "A есть (доход ниже £10 000) → стипендия будет: положительная схема.",
+      "E": "Only A → B, и вывод объясняет предпочтение — другая структура (не про невыполненное условие)."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.24.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-09",
+    "type": "matching",
+    "passage": "You can only grasp the true meaning of Pushkin's poetry if you can read it in its original Russian form. Your doctoral thesis on Pushkin's work shows acute insight so I can tell you have a mastery of the Russian language.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Only when there is a clear sky will you be able to practice some astronomy. Tonight is forecast to be cloudless so you will be able to do some stargazing."
+      },
+      {
+        "key": "B",
+        "text": "You have to place your dustbin on the street outside before 8 a.m. today for the refuse collectors to deal with it. Since you put yours in the correct place at 7 a.m. your dustbin will be emptied."
+      },
+      {
+        "key": "C",
+        "text": "You have to score at the 98th percentile or higher in a standardised IQ test to become a member of Mensa. As you are not a member of Mensa it is clear that your IQ falls outside the top 2%."
+      },
+      {
+        "key": "D",
+        "text": "Only towns that have a bypass to divert their traffic are able to create a pedestrian-only high street for local shoppers. I see your town has the benefit of traffic-free shopping, so the bypass must now be open."
+      },
+      {
+        "key": "E",
+        "text": "You need to have 45 hours in the air before you can take a pilot's licence test. You have only flown 18 hours so you will not be able to take the test."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Скелет: B (понять Пушкина) только если A (русский язык); B есть → значит A есть. Результат налицо → необходимое условие тоже выполнено (правильный вывод). В D: B (пешеходная улица) только если A (объездная дорога); B есть → A есть. Та же схема.",
+    "whyWrong": {
+      "A": "Only if A, B; A есть → B: necessary принят за sufficient, направление от условия.",
+      "B": "A выполнено → B будет: опять от условия к результату.",
+      "C": "Not B → not A (не член Mensa → IQ ниже): ошибка, отрицательная схема.",
+      "E": "Not A → not B: правильный вывод, но от отсутствия условия, а не от наличия результата."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-10",
+    "type": "matching",
+    "passage": "Either young people are getting cleverer each year or examinations are becoming easier for students to pass. Since there is very little evidence from IQ testing and other supposed benchmarks that young people are more intelligent now than in the past, we must conclude that the examination system is easier for students today than it was in the past.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Farmers must choose between using organic or non-organic fertilisers on their land. Organic fertilisers can produce a lower crop yield and farmers may find it difficult to change to organic methods if they have been using non-organic methods for some time. Farmers should therefore consider the longer-term impacts of their decisions."
+      },
+      {
+        "key": "B",
+        "text": "Every year millions of holidaymakers decide whether to holiday in the UK or abroad. Since most of us like to have a degree of predictability in terms of holiday weather, we should not be surprised that, given the choice, most people would holiday abroad."
+      },
+      {
+        "key": "C",
+        "text": "Researchers have looked at the communication between different animals and found that meerkats have a series of alerts and calls that fall into two categories, greetings and alarms. Since we can be sure that this meerkat is not calling as a greeting, we must accept that he is attempting to raise the alarm."
+      },
+      {
+        "key": "D",
+        "text": "Wood burning stoves are a better way to heat your home than an open fire. Wood burning stoves are highly efficient, whereas an open fire loses a great deal of heat up the chimney. More people should therefore install wood burning stoves in their homes."
+      },
+      {
+        "key": "E",
+        "text": "When allocating emergency appointments, receptionists prioritise children and the elderly above other patients. If you are neither a child nor elderly, you may have to wait longer to see a doctor."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Скелет: Either A or B; not A → значит B. В C: звонок сурриката — либо A (приветствие), либо B (тревога); not A → B. Один из двух вариантов исключён, остаётся второй.",
+    "whyWrong": {
+      "A": "Есть два варианта, но ни один не исключён; вывод — рекомендация «подумать о последствиях».",
+      "B": "Два варианта, но вывод из предпочтений людей, а не из исключения одного.",
+      "D": "Сравнение двух вариантов и рекомендация, нет «not A → B».",
+      "E": "Правило приоритета и вывод «may have to wait» — нет дизъюнкции с исключением."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.44.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-11",
+    "type": "matching",
+    "passage": "When either freedom of speech or freedom of assembly is present in society, democratic government inevitably results. If you live under a dictatorship, you must therefore lack both of these key liberties.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If a house lacks both window locks and a burglar alarm, the insurance application will inevitably be turned down. Since your claim has been rejected, your house must have neither window locks nor burglar alarm."
+      },
+      {
+        "key": "B",
+        "text": "If heat or light is emitted by a body, then its energy decreases. It follows that, if a body's energy remains constant, it has emitted neither heat nor light."
+      },
+      {
+        "key": "C",
+        "text": "Anybody over 21 who holds a university degree or equivalent is eligible for selection. Since Greg is 19 and still an undergraduate, he cannot be eligible."
+      },
+      {
+        "key": "D",
+        "text": "Either the fans are very loyal or they don't mind the team losing week after week. No fans like to watch their team being beaten, so they must be very loyal."
+      },
+      {
+        "key": "E",
+        "text": "With water and sunlight this plant will thrive, since both water and sunlight are necessary for a plant's survival."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: если A или B → C; not C → значит ни A, ни B (правильный modus tollens). В B: если тепло или свет излучаются (A или B) → энергия уменьшается (C); энергия не уменьшается (not C) → ни A, ни B. Полное совпадение.",
+    "whyWrong": {
+      "A": "If (not A и not B) → C; C есть → not A и not B: от результата к условию — ошибка.",
+      "C": "If (A и B) → C; not A и not B → not C: denying the antecedent, другая схема.",
+      "D": "Either A or B; not B → A: дизъюнкция, нет условия «если... то».",
+      "E": "Путает necessary и sufficient: «необходимы» → «будет процветать»."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.49.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-12",
+    "type": "matching",
+    "passage": "This essay is of a far higher standard than can be expected of undergraduates. Either the student is exceptionally intelligent and knowledgeable, or she has copied the essay from the internet. Her previous essays have given no indication that she is more intelligent or knowledgeable than an average student. So she must be guilty of plagiarism.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "This manager has an extravagant lifestyle with expensive holidays, which leads me to suspect that he has been stealing money from the company."
+      },
+      {
+        "key": "B",
+        "text": "My partner has given me a lovely bouquet of flowers. He must be feeling guilty about something, because he only gives me flowers to celebrate special occasions or when he feels guilty, and this is not a special occasion."
+      },
+      {
+        "key": "C",
+        "text": "My teenage daughter has cooked dinner and washed up without being asked. She must want something."
+      },
+      {
+        "key": "D",
+        "text": "The Prime Minister has admitted that a member of the Cabinet has been taking bribes. Either he has his own reasons for getting rid of the colleague or he knows that the evidence is too strong for him to be able to deny it."
+      },
+      {
+        "key": "E",
+        "text": "The standard of this essay is below what we have come to expect of you. Perhaps the topic was especially difficult. The only other possible explanation is that you were not trying hard enough."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: есть факт X (слишком хорошее эссе); X объясняется либо A (умная), либо B (списала); not A → значит B. В B: факт X (цветы); цветы бывают только из-за A (праздник) или B (вина); not A → B. Факт, два объяснения, одно исключаем — вывод о втором.",
+    "whyWrong": {
+      "A": "Факт → подозрение, нет двух вариантов и исключения.",
+      "C": "Факт → вывод, нет «либо... либо» и исключения.",
+      "D": "Два варианта названы, но ни один не исключён — нет вывода.",
+      "E": "Два объяснения, но первое не исключено (Perhaps) — нет окончательного вывода."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.00.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-13",
+    "type": "matching",
+    "passage": "In order for it to be possible to rain, clouds must be present. The weather forecast is predicting clear skies, so there is no chance of rain.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The temperature in the fish tank must be at least 25°C for the fish to survive. The fish are all alive, therefore the temperature must be at least 25°C."
+      },
+      {
+        "key": "B",
+        "text": "Solar eclipses only occur at New Moon, when the Moon is between the Earth and the Sun. The new moon is not until next week, so there will be no Solar eclipse today."
+      },
+      {
+        "key": "C",
+        "text": "A scab will only form when platelets in the blood have clotted. If you do not have any scabs, you do not have platelets in your blood."
+      },
+      {
+        "key": "D",
+        "text": "When outside temperatures fall below 0°C household pipes are at risk of bursting. So at a temperature of -5°C all your household pipes will burst."
+      },
+      {
+        "key": "E",
+        "text": "Deciduous trees lose their leaves in the autumn. Autumn will be late this year, so trees will not lose their leaves until winter."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: B (дождь) возможен только если A (облака); not A → not B. Necessary condition отсутствует → результата не будет. В B: B (затмение) только при A (новолуние); not A сегодня → not B. Та же схема.",
+    "whyWrong": {
+      "A": "B есть (рыбы живы) → A есть: правильно, но направление от результата, а не от отсутствия условия.",
+      "C": "Not B → not A (нет корки → нет тромбоцитов): ошибка и подмена «свернулись» на «есть».",
+      "D": "«At risk» → «will burst»: overgeneralisation, другая схема.",
+      "E": "Вывод о переносе сроков, а не «нет условия → нет результата»."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.06.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-14",
+    "type": "matching",
+    "passage": "Adding fluoride to the water supply would not, as some claim, improve dental health. If fluoride really did improve dental health, one would expect people living in areas where water is naturally fluoridated to have healthier teeth than people whose water is fluoride free. In fact, research suggests that there is no difference in dental health between the two groups.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If badgers still lived in this sett, there would be badger droppings at its entrance. Since there are no droppings, there are no badgers here."
+      },
+      {
+        "key": "B",
+        "text": "The only animals in Britain that leave little piles of soil all over the lawn are moles. So those piles of soil on our lawn mean we have moles."
+      },
+      {
+        "key": "C",
+        "text": "The chicken house needs to be secured against foxes. There are definitely foxes living in this area. If any foxes get into the chicken house, they will kill the chickens."
+      },
+      {
+        "key": "D",
+        "text": "The strange noise we heard last night may have been a hedgehog. I cannot think what else it could have been, and I know for a fact that there are hedgehogs around here."
+      },
+      {
+        "key": "E",
+        "text": "If there are grey squirrels in an area, it is unlikely that there are any red squirrels. The animals we just saw were grey squirrels. So there are probably not any red squirrels in this area."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Скелет: если A (фтор помогает) → B (разница в здоровье зубов); not B → not A (modus tollens). В A: если A (барсуки живут) → B (помёт у входа); not B → not A. Ожидаемого следствия нет → гипотеза отвергается.",
+    "whyWrong": {
+      "B": "Only A → B; B есть → A: другой вывод, без «ожидаемого следствия нет».",
+      "C": "Набор посылок о риске, нет схемы not B → not A.",
+      "D": "Вывод «может быть» методом исключения других вариантов.",
+      "E": "If A → probably not B; A есть → probably not B: modus ponens, а не tollens."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.15.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-15",
+    "type": "matching",
+    "passage": "If you want to get a good job then you need to write a good application letter. You didn't get the last job that you applied for, so you can't have written a good application letter.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Recording the best time in your heat would guarantee you a place in the final race. You don't have a place in the final, so you can't have recorded the best time in your heat."
+      },
+      {
+        "key": "B",
+        "text": "To join the army you need to pass a physical examination. Since your health is very poor, you won't be able to join the army."
+      },
+      {
+        "key": "C",
+        "text": "You can't be part of the yachting team without a certificate to show that you can swim. Since you were not allowed on the yachting team, you must not have a certificate to show that you can swim."
+      },
+      {
+        "key": "D",
+        "text": "The manager will promote only people who have worked well in the previous year. Since you've been working hard you should expect a promotion."
+      },
+      {
+        "key": "E",
+        "text": "If you want to get to the meeting on time then you need to leave within the next 20 minutes. Since you are nearly ready to leave, you should get to the meeting on time."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Скелет: для B (работа) нужно A (хорошее письмо) — A necessary; not B → значит not A. Ошибка: письмо могло быть хорошим, но работу не дали по другой причине. В C: для B (команда) нужен A (сертификат); not B → not A. Та же ошибка с necessary condition.",
+    "whyWrong": {
+      "A": "Здесь A — sufficient («guarantee»), поэтому not B → not A — правильный вывод; в исходном — ошибка.",
+      "B": "Not A (плохое здоровье ≈ не сдашь осмотр) → not B: правильный вывод от отсутствия условия.",
+      "D": "Only if A, B; A есть → B: necessary принят за sufficient, другая ошибка.",
+      "E": "A почти выполнено → B будет: necessary принят за sufficient, другая ошибка."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.19.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-16",
+    "type": "matching",
+    "passage": "If you practise playing a musical instrument, your playing will get better. I have not practised playing the piano, so my playing has not got better. I have an exam in two month's time. So I must practise every day if I want to do well.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If you practise playing the cello your playing will get better. Dawn has not practised much but her playing has got better so she must have done enough. She may even pass her Grade III exam next month."
+      },
+      {
+        "key": "B",
+        "text": "If you work hard at a sport, you will become better. I have not worked hard at my trampolining, so I have not become better. There is a competition next month. So I must work hard if I want to do well."
+      },
+      {
+        "key": "C",
+        "text": "If you work hard at running you will get faster. I have worked hard to get faster, and I have started winning races. There is a race next week. If I want to win it I must keep practising."
+      },
+      {
+        "key": "D",
+        "text": "People who practise a craft get better at that craft. All master craftsmen and women have put long hours of practice into their art. It is impossible to become an expert without practising."
+      },
+      {
+        "key": "E",
+        "text": "Practise makes perfect. I have practised hard on my violin so I should soon be perfect. I have a competition coming up soon which I fully expect to win."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скелет: если A (практика) → B (улучшение); not A → not B; впереди событие C (экзамен); значит, если хочу успеха — нужно A. В B каждый шаг совпадает: работаешь над спортом → лучше; не работал → не стал лучше; соревнование через месяц → должен работать.",
+    "whyWrong": {
+      "A": "Второй шаг другой: not A, но B есть → «значит, было достаточно».",
+      "C": "Второй шаг: A есть → B есть (положительная схема), а в исходном — not A → not B.",
+      "D": "Нет личной ситуации и будущего события; вывод — общее правило.",
+      "E": "A есть → B будет, и вывод «ожидаю победы», а не «нужно делать A»."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-17",
+    "type": "matching",
+    "passage": "All trees have leaves. An oak is a tree. Therefore oaks have leaves.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "All leaves grow on trees. That plant has leaves. Therefore that plant is a tree."
+      },
+      {
+        "key": "B",
+        "text": "All oaks have leaves. That tree has leaves. Therefore that tree is an oak."
+      },
+      {
+        "key": "C",
+        "text": "All plants have leaves. That leaf is an oak leaf. Therefore all plants are oaks."
+      },
+      {
+        "key": "D",
+        "text": "All trees have leaves. That plant has leaves. Therefore that plant is a tree."
+      },
+      {
+        "key": "E",
+        "text": "All trees have leaves. That plant is not a tree. Therefore that plant does not have leaves."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Скелет: все X имеют Y; Z — это X → Z имеет Y (правильный вывод). В A: всё с листьями (X) растёт на деревьях (Y); у растения есть листья (Z — X) → растение — дерево (Z — Y). Форма та же и вывод правильный по форме, хотя по содержанию посылка странная — но тема не важна, важна схема.",
+    "whyWrong": {
+      "B": "Все X имеют Y; Z имеет Y → Z есть X: от результата к условию — ошибка.",
+      "C": "Бессмыслица: из одного листа вывод обо всех растениях.",
+      "D": "Все X имеют Y; Z имеет Y → Z есть X: та же ошибка, что в B (ловушка: те же слова, что в исходном).",
+      "E": "Z не X → Z не имеет Y: denying the antecedent."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.53.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-18",
+    "type": "matching",
+    "passage": "Amrik cannot afford to buy the Advanced version of the software. The Professional version is even more expensive, so Amrik cannot afford that either.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amrik does not like foods containing garlic. This pizza contains garlic and anchovies, so Amrik won't like it either."
+      },
+      {
+        "key": "B",
+        "text": "It is too far for Amrik to walk to the garden centre. The shops are closer, so he will go there instead."
+      },
+      {
+        "key": "C",
+        "text": "Amrik cannot sleep at night if he drinks a cup of tea after 9pm, because tea contains caffeine. Coffee contains more caffeine than tea, so Amrik won't drink that after 9pm either."
+      },
+      {
+        "key": "D",
+        "text": "Amrik didn't have enough patience to complete the 1000 piece jigsaw he got for his birthday. The Times crossword also requires patience, so he won't complete that either."
+      },
+      {
+        "key": "E",
+        "text": "Amrik's hair is shorter, and Callum's hair is longer, than Bill's. So Amrik's hair is shorter than Callum's."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Скелет: A (Advanced) уже «слишком» по признаку X (цена); у B признака X ещё больше → B тоже не подходит. В C: чай уже мешает спать из-за X (кофеин); в кофе X больше → кофе тоже не будет. Ключевое слово — «more»: вывод «от меньшего к большему».",
+    "whyWrong": {
+      "A": "В пицце тот же ингредиент, а не «больше» — нет сравнения степени.",
+      "B": "Вывод противоположный: другое место ближе → туда и пойдёт.",
+      "D": "«Also requires» — та же черта, а не «больше»; нет сравнения степени.",
+      "E": "Транзитивное сравнение трёх людей, нет вывода «тоже не сможет»."
+    },
+    "difficulty": 2,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.04.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-19",
+    "type": "matching",
+    "passage": "If Nusra is to find a job that really interests her, then she must be prepared to earn much less than she does in her present job. However, because she is unwilling to sacrifice her current high wage, she will not find a job that would interest her.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If Lopez wants to do better at school, he will need to give up his part-time job. He stresses that he wants to improve his school work, so he will obviously have to give up his job."
+      },
+      {
+        "key": "B",
+        "text": "If Julie and Mike are to adopt a child, they have to be able to show that they have a stable relationship. Unfortunately, they haven't got a good history of stability in their marriage, so they are going to have to work hard at improving this."
+      },
+      {
+        "key": "C",
+        "text": "If Myra is to start up her own business, she will need at least £5000 to cover her start up costs. She has only £1000, so she will need to borrow the rest from the bank."
+      },
+      {
+        "key": "D",
+        "text": "If Paul and Lisa are to be happily married, they must talk to each other more. Their counselling sessions have shown, however, that they find this impossible, so their marriage will not be a happy one."
+      },
+      {
+        "key": "E",
+        "text": "If Carl and Tesfa are going to go through with their divorce, they must be sure that they don't want to give their marriage another go. They have both insisted that divorce is the only option, so further counselling is pointless."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Скелет: если B (интересная работа), то нужно A (меньше зарабатывать); not A (не готова) → not B. В D: если B (счастливый брак), то нужно A (больше разговаривать); not A (невозможно) → not B. Необходимое условие не выполнено → результата не будет.",
+    "whyWrong": {
+      "A": "B хочет → значит нужно A: вывод о необходимом шаге, а не not A → not B.",
+      "B": "Not A, но вывод «нужно работать над A», а не «B не будет».",
+      "C": "Not A, но вывод «надо занять денег», а не «B не будет».",
+      "E": "Условие выполнено → вывод о другом (консультации бесполезны), не not A → not B."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.13.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ma-20",
+    "type": "matching",
+    "passage": "If I do more work tonight, I will earn more money. However, if I go for a bike ride, I will get fitter. I need to get fitter more than I need more money. So, I will go for a bike ride.",
+    "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "If I eat that cake it will taste really good. But if I do not eat that cake I will lose weight. I don't care about losing weight anymore! So I'm going to eat that cake."
+      },
+      {
+        "key": "B",
+        "text": "If I learn to drive I will have a useful skill. If I save my money I will be able to travel round the world. I need to be able to drive, but I can learn that later. So I will travel the world while I am young."
+      },
+      {
+        "key": "C",
+        "text": "If I work every evening in a bar, I will be able to buy my own clothes. But, if I stay in and do my homework, I will get better grades. Right now it is more important to me to earn my own money, but I know I will regret it if I get bad grades. So I will only work two evenings a week."
+      },
+      {
+        "key": "D",
+        "text": "If I do the housework, the house will be clean and pleasant. If I go to the pub, I will be relaxed and pleasant. I prefer a pleasant me to a pleasant house, so I will go to the pub."
+      },
+      {
+        "key": "E",
+        "text": "If I go out now, I will have fun with my friends. However, if I go out, I will not do my homework, and if I don't do my homework my teacher shout at me in front of my friends. So I had better not go out."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Скелет: если A → X; если B → Y; Y важнее X → выбираю B. В D: если уборка (A) → чистый дом (X); если паб (B) → я расслаблен (Y); Y предпочитаю X → иду в паб (B). Два действия, два результата, сравнение и выбор действия с более ценным результатом.",
+    "whyWrong": {
+      "A": "Второй результат не сравнивается, а отбрасывается («не важно»), и выбран вариант, чей результат не важнее.",
+      "B": "Добавлен шаг «можно сделать позже» — другая причина выбора.",
+      "C": "Компромисс (два вечера), а не выбор одного варианта.",
+      "E": "Цепочка последствий одного действия, а не сравнение двух вариантов."
+    },
+    "difficulty": 1,
+    "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.27.png",
+    "confidence": "high"
+  }
+]

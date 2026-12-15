@@ -1,0 +1,1972 @@
+{
+  "id": "tsa-2020",
+  "title": "TSA Oxford 2020 · Section 1",
+  "source": "tsa-oxford-2020-section-1.pdf",
+  "minutes": 90,
+  "items": [
+    {
+      "id": "tsa-2020-01",
+      "type": "flaw",
+      "passage": "The 21st century is witnessing a significant rise in the proportion of people being diagnosed by medical professionals as having a mental illness. For example, at the turn of the century, the number of Canadians being treated for depression increased by over 30% in just one year. A recent study in the US found that nearly twice the number of young people there were diagnosed with a mental disorder in 2018 as compared to 2003. The World Health Organization estimates that by 2028, depression will be the second leading type of disability worldwide. It is clear that aspects of the modern world make it more difficult for people to maintain good mental health.",
+      "question": "Which one of the following is the best statement of the flaw in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Changes in health care and a decrease in stigma attached to mental illness may be responsible for higher diagnosis rates."
+        },
+        {
+          "key": "B",
+          "text": "Many people with a mental health diagnosis may be able to function well in society."
+        },
+        {
+          "key": "C",
+          "text": "Significant numbers of people may be hesitant to seek help for mental health concerns from doctors or other medical professionals."
+        },
+        {
+          "key": "D",
+          "text": "Some physical and behavioural factors may make mental health diagnoses more difficult."
+        },
+        {
+          "key": "E",
+          "text": "In some cultures people may prefer to seek help for mental health concerns from religious leaders as opposed to doctors."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Premise: растёт число людей, которым ДИАГНОСТИРУЮТ психические расстройства. Conclusion: современный мир сам по себе ухудшает психическое здоровье. Gap: рост диагнозов ≠ рост заболеваемости. Альтернативное объяснение — лучше стала медицина и меньше стигма, поэтому больше людей обращаются и получают диагноз. Ответ A называет именно эту альтернативу.",
+      "whyWrong": {
+        "B": "насколько хорошо люди функционируют, к выводу не относится",
+        "C": "это скорее объясняло бы недодиагностику, а не рост диагнозов",
+        "D": "трудность диагностики не объясняет рост числа диагнозов",
+        "E": "культурные различия не связаны с ростом диагнозов во времени"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.3",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-02",
+      "type": "problem_solving",
+      "passage": "In the game of tigball, two teams compete against each other to try to score points.\n\nPoints are scored as follows:\n\nA ‘penalty’ scores 5 points.\nA ‘tigdown’ scores 8 points.\nA ‘transformation’ scores 3 points, but teams only have the opportunity to achieve a transformation after scoring a tigdown.\n\nThere are no other ways of scoring points.",
+      "question": "Which of the following is the only one that is a possible scoreline in the game of tigball?",
+      "options": [
+        {
+          "key": "A",
+          "text": "9–23"
+        },
+        {
+          "key": "B",
+          "text": "11–21"
+        },
+        {
+          "key": "C",
+          "text": "12–20"
+        },
+        {
+          "key": "D",
+          "text": "13–14"
+        },
+        {
+          "key": "E",
+          "text": "15–17"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Счёт = 5p + 8t + 3c, где число transformation c ≤ числа tigdown t. Возможные небольшие суммы: 0, 5, 8, 10, 11 (8+3), 13 (8+5), 15, 16, 18, 19 (8+8+3), 20, 21 (8+8+5), 22, 23 … Невозможны 9, 12, 14, 17 (проверка: при t=0 только кратные 5; при t=1 — 8, 11, 13, 16, 18…; при t=2 — 16, 19, 21, 22…). 11 = 8+3 и 21 = 8+8+5 — оба возможны, значит B.",
+      "whyWrong": {
+        "A": "9 получить нельзя (3 без tigdown не бывает)",
+        "C": "12 невозможно: 8+3=11, 8+5=13",
+        "D": "14 невозможно: 14−8=6 не собирается из 5 и одной 3",
+        "E": "17 невозможно: 17−8=9, а 9 из 5 и одной 3 не набрать"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.3",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-03",
+      "type": "assumption",
+      "passage": "In the UK we are increasingly engrossed by entertainment: we devote more time to it than sleep and spend more money on it than food and drink. The aim of entertainment is to create a make-believe situation in which emotions can be excited and discharged without affecting real life. While entertainment has its proper place, it can become a preoccupation, dominating our thoughts and sapping our emotional energy. When this happens, the ‘real’ world of action starts to appear comparatively dull and tedious and this, in turn, undermines social cohesion. Our increasing use of entertainment is, then, threatening our wellbeing.",
+      "question": "Which one of the following is an underlying assumption of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our wellbeing depends on social cohesion."
+        },
+        {
+          "key": "B",
+          "text": "People prefer entertainment to food and drink."
+        },
+        {
+          "key": "C",
+          "text": "Viewers copy the behaviour they see in entertainment media."
+        },
+        {
+          "key": "D",
+          "text": "Emotions pose a threat to society."
+        },
+        {
+          "key": "E",
+          "text": "The general public are addicted to entertainment."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Цепочка: развлечения → реальный мир кажется скучным → подрывается social cohesion → (вывод) угроза нашему wellbeing. Последний шаг работает, только если wellbeing зависит от social cohesion — это и есть скрытое assumption (A). Negation test: если wellbeing не зависит от сплочённости, вывод рушится.",
+      "whyWrong": {
+        "B": "текст говорит о тратах денег, а не о предпочтениях; и вывод от этого не зависит",
+        "C": "копирование поведения в аргументе не упоминается",
+        "D": "слишком сильно и не то: угроза — в истощении эмоций, а не в эмоциях как таковых",
+        "E": "«addicted» — сильнее, чем нужно аргументу"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.4",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-04",
+      "type": "main_conclusion",
+      "passage": "Adults over the age of 60 are often depicted by the media as depressed, lonely and grumpy. Of course, old age is associated with physical decline, health issues become more common and memory gets fuzzier. Previously, theories of ageing assumed that emotional experiences would follow a similar pathway towards dysfunction. They were wrong. Recent research has shown that in old age negative emotions (like anger) wane, while positive emotions (like contentment) become more common. Why? Our lives undergo pronounced changes in later life. Work demands are eliminated, there is more time for leisure pursuits, and older people structure their environments in ways that reduce unnecessary stress. Time horizons shrink: people learn to spend their remaining precious time on the things that matter most.",
+      "question": "Which one of the following best expresses the main conclusion of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not everyone experiences the negative physical decline in old age often depicted in the media."
+        },
+        {
+          "key": "B",
+          "text": "In old age people experience both positive and negative emotions less strongly."
+        },
+        {
+          "key": "C",
+          "text": "Being freed from the demands of work allows retired people to feel happier."
+        },
+        {
+          "key": "D",
+          "text": "Older people find better ways of avoiding stress and using their time productively."
+        },
+        {
+          "key": "E",
+          "text": "Assumptions that the emotional aspects of ageing mirror the physical aspects were wrong."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ключевая фраза — «They were wrong»: старые теории считали, что эмоции, как и тело, идут к упадку, и это неверно. Всё остальное поддерживает этот тезис: исследования (негатив слабеет, позитив растёт) и объяснение «Why?» (нет работы, меньше стресса, короче горизонт). E точно перефразирует главный вывод.",
+      "whyWrong": {
+        "A": "о физическом упадке текст как раз соглашается — он есть",
+        "B": "искажение: позитивные эмоции становятся чаще, а не слабее",
+        "C": "это одно из объяснений (premise), а не вывод",
+        "D": "часть объяснения «Why?», т.е. supporting reason"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.4",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-05",
+      "type": "matching",
+      "passage": "You are allowed to vote in the general election only if you are at least 18 years old. You have reached 18 so you will be able to vote in the forthcoming election.",
+      "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "You cannot obtain foreign currency from this bank if you cannot produce acceptable identification. You cannot produce the required identification, therefore we cannot let you have the foreign currency."
+        },
+        {
+          "key": "B",
+          "text": "You can visit your grandmother in hospital providing you have no illness yourself. As you have no illness, you will be able to visit your grandmother."
+        },
+        {
+          "key": "C",
+          "text": "We can afford to go to America this year only if you save up sufficient money. You haven’t saved enough so we will not be able to go."
+        },
+        {
+          "key": "D",
+          "text": "To win the jackpot prize in the national lottery you need a ticket with all six prize-winning numbers. When I heard you had won the jackpot, I knew you had the lucky ticket that matched all the numbers from the draw."
+        },
+        {
+          "key": "E",
+          "text": "Passport applications can only be accepted if photographs are witnessed as a likeness by someone in a professional job. Your application was refused so your witness cannot have been a professional person."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Структура: «X возможно, только если условие C. C выполнено → значит, X будет». Здесь необходимое условие (возраст) трактуется как достаточное. B повторяет ту же форму: условие (нет болезни) → оно выполнено → «you will be able to visit». Совпадает и направление рассуждения, и тип вывода (будущая возможность).",
+      "whyWrong": {
+        "A": "форма «нет условия → нет результата» (отрицание условия), а не «условие есть → результат»",
+        "C": "тоже «условие не выполнено → не поедем», противоположное направление",
+        "D": "от результата (выиграл) к необходимому условию — корректный вывод, другая структура",
+        "E": "от отказа к отсутствию условия — обратное направление"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.5",
+      "confidence": "medium"
+    },
+    {
+      "id": "tsa-2020-06",
+      "type": "problem_solving",
+      "passage": "A teacher is organising a trip to the local zoo for 20 students. Of the 20 students, 12 are aged 11–15 and 8 are 16–18 years of age. Tickets cost £12.95 per adult (16 years of age and over) and £9.95 per child (2–15 years of age). For every 4 students under 16 they must have one teacher supervising them. They will take the minimum number of teachers.",
+      "question": "What was the total admissions price for the group?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£199.00"
+        },
+        {
+          "key": "B",
+          "text": "£223.00"
+        },
+        {
+          "key": "C",
+          "text": "£259.00"
+        },
+        {
+          "key": "D",
+          "text": "£261.85"
+        },
+        {
+          "key": "E",
+          "text": "£287.75"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Учеников до 16 лет — 12 → нужно 12 / 4 = 3 учителя. Взрослые билеты: 8 учеников 16–18 + 3 учителя = 11 × £12.95 = £142.45. Детские: 12 × £9.95 = £119.40. Итого £142.45 + £119.40 = £261.85.",
+      "whyWrong": {
+        "A": "20 × £9.95 — все ученики по детскому тарифу, без учителей",
+        "B": "учителей не посчитали: 12 × 9.95 + 8 × 12.95",
+        "C": "20 × £12.95 — все по взрослому тарифу и без учителей",
+        "E": "посчитали 5 учителей (по одному на 4 ученика из всех 20)"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.5",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-07",
+      "type": "problem_solving",
+      "passage": "The Pentarathon Challenge is a competition in which five athletes compete against each other in five marathon races, run on consecutive days.\n\nPoints are awarded in each race, as follows:\n\nfirst place – 7 points\nsecond place – 5 points\nthird place – 3 points\nfourth place – 2 points\nfifth place – 1 point\n\nThis table shows the total points of the competitors in this year’s Pentarathon Challenge after each race.",
+      "question": "Who finished in a different position in each of the five races?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Colin"
+        },
+        {
+          "key": "B",
+          "text": "Jason"
+        },
+        {
+          "key": "C",
+          "text": "Kyle"
+        },
+        {
+          "key": "D",
+          "text": "Noel"
+        },
+        {
+          "key": "E",
+          "text": "Ray"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Таблица накопительная — берём разности между соседними столбцами. Noel: 2, 5, 7, 1, 3 → места 4-е, 2-е, 1-е, 5-е, 3-е — все разные. Остальные повторяются: Colin 7,2,1,2,5 (дважды 4-й), Jason 1,3,2,7,1 (дважды 5-й), Kyle 3,7,5,3,7, Ray 5,1,3,5,2.",
+      "whyWrong": {
+        "A": "очки за гонки 7,2,1,2,5 — дважды 4-е место",
+        "B": "1,3,2,7,1 — дважды последнее место",
+        "C": "3,7,5,3,7 — повторы 1-го и 3-го мест",
+        "E": "5,1,3,5,2 — дважды 2-е место"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-07.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.6",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-08",
+      "type": "problem_solving",
+      "passage": "Between 1987 and 1992 there were four formats of singles recordings: 7\", 12\", cassette and CD. The accompanying graph shows how total sales of singles were split between the four different formats in the years 1987 to 1992.",
+      "question": "Which one of the following statements is false?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The revenue from sales of CD singles grew every year."
+        },
+        {
+          "key": "B",
+          "text": "The revenue from sales of 7\" singles fell every year."
+        },
+        {
+          "key": "C",
+          "text": "The revenue from sales of 12\" singles fell every year."
+        },
+        {
+          "key": "D",
+          "text": "Sales of 7\", 12\" and cassette singles accounted for approximately 60% of the revenue from singles in 1992."
+        },
+        {
+          "key": "E",
+          "text": "1989 is the first year of those shown in which 7\" singles accounted for less than half the revenue from singles."
+        }
+      ],
+      "answer": "C",
+      "explanation": "12\" — это высота чёрного сегмента, а не его верхняя граница. 1988: от ≈40 до ≈71 → ≈31 млн; 1989: от ≈36 до ≈71 → ≈35 млн. Значит, в 1989 выручка 12\" выросла — утверждение C ложно. Остальное верно: 7\" падает (43→40→36→29→24→14), CD растёт каждый год, в 1992 7\"+12\"+кассеты ≈ 49 из ≈82 ≈ 60%, 7\" впервые < половины в 1989 (≈36 из ≈80).",
+      "whyWrong": {
+        "A": "верно: белый сегмент растёт каждый год (≈3→5→6→9→19→33)",
+        "B": "верно: нижний сегмент снижается каждый год",
+        "D": "верно: ≈49/82 ≈ 60%",
+        "E": "верно: 1987 ≈43/80, 1988 ≈40/76 — больше половины; 1989 ≈36/80 — меньше"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-08.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.7",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-09",
+      "type": "drawing_conclusion",
+      "passage": "Microscopic malaria parasites enter a person’s bloodstream through mosquito bites and infect red blood cells. They replicate in these cells and penetrate other organs. Until recently, microbiologists sought to block the parasites from entering red blood cells. Rhode Island University studied 700 Tanzanian children infected with malaria and found the parasites use a protein, since named PfSEA-1, to escape from the red blood cells they infect. Having investigated a subgroup of children immune to malaria, the researchers realised these children were producing an antibody that locked protein PfSEA-1 into their red blood cells. Trapped in the red cells, the parasites were destroyed by immune system cells. Scientists have reproduced the antibody and successfully tested it on mice. Experts believe that, after trials, the antibody will be certified for use in the treatment of humans.",
+      "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rhode Island University is a world leader in medical research."
+        },
+        {
+          "key": "B",
+          "text": "After the discovery of protein PfSEA-1, the traditional approaches to fight malaria will be abandoned as ineffective."
+        },
+        {
+          "key": "C",
+          "text": "The discovery of protein PfSEA-1 is likely to help scientists to develop a new way of combatting malaria."
+        },
+        {
+          "key": "D",
+          "text": "World leaders should support and fund the research being conducted by Rhode Island University."
+        },
+        {
+          "key": "E",
+          "text": "A unique feature of the Tanzanian children helped in the discovery of protein PfSEA-1 and its function in spreading malaria."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Раньше пытались не пустить паразита В клетку; теперь нашли белок, через который он ВЫХОДИТ, и антитело, запирающее его внутри. Антитело воспроизвели, успешно испытали на мышах, эксперты ждут сертификации. Отсюда осторожный вывод: открытие, вероятно, даст новый способ борьбы с малярией (C). «Likely» — уровень уверенности соответствует тексту.",
+      "whyWrong": {
+        "A": "из одного исследования не следует «world leader»",
+        "B": "слишком сильно: про отказ от старых методов ничего не сказано",
+        "D": "рекомендация (should), которой нет в тексте",
+        "E": "«unique» не подтверждено — это подгруппа детей, а не уникальная черта танзанийцев"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.8",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-10",
+      "type": "weaken",
+      "passage": "Despite the government’s promise to be more business friendly, plans have been announced to change the law regarding the paid leave that couples are entitled to take following the birth of a child. This will allow new parents to take more time off work than under the current regulations. It is claimed that the current legislation makes it difficult for those with family commitments to manage all of their responsibilities, but it needs to be recognised that businesses (and in particular small businesses) need to operate in a way that guarantees that staff are available to do the jobs that need doing. The new proposals are undoubtedly going to make the system more complicated and could dissuade businesses from employing certain groups of people. They should be opposed.",
+      "question": "Which one of the following, if true, most weakens the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The example given is only one of a range of measures being proposed."
+        },
+        {
+          "key": "B",
+          "text": "Many businesses now allow their employees to choose to work from home."
+        },
+        {
+          "key": "C",
+          "text": "The proposals from the government provide support for businesses to help with the cost of covering the work of staff taking leave."
+        },
+        {
+          "key": "D",
+          "text": "The problems associated with covering the work of absent members of staff become increasingly difficult the longer the absence goes on."
+        },
+        {
+          "key": "E",
+          "text": "The proposals will increase the amount of leave that employees are allowed to take in other circumstances as well as following the birth of a child."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Conclusion: предложения по декретному отпуску нужно отвергнуть. Причина: бизнесу (особенно малому) трудно обеспечить замену отсутствующих сотрудников, это может отбить желание нанимать определённых людей. Если правительство само помогает бизнесу оплачивать замену (C), главная проблема аргумента смягчается — вывод ослаблен.",
+      "whyWrong": {
+        "A": "что есть и другие меры — нейтрально для этого аргумента",
+        "B": "удалёнка не решает проблему отпуска: человек вообще не работает",
+        "D": "усиливает: дольше отпуск — сложнее замена",
+        "E": "усиливает: ещё больше отпусков — ещё больше проблем для бизнеса"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.8",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-11",
+      "type": "matching",
+      "passage": "As long as there is the right combination of guests, any party will be a success. The last party was great, so there must have been a perfect selection of guests.",
+      "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As long as there is a high level of unemployment, all economies will perform below their maximum potential. Unemployment levels here have risen sharply, so our economy will perform less well than it could do."
+        },
+        {
+          "key": "B",
+          "text": "As long as there are good hotels, any seaside town can get on the tourist trail. Our town is a tourist hotspot, yet none of the hotels are any good."
+        },
+        {
+          "key": "C",
+          "text": "As long as there is somebody in charge, any project will go smoothly. James has taken firm control, so this week’s project will be fine."
+        },
+        {
+          "key": "D",
+          "text": "As long as there are lots of security personnel around, public order is sure to be maintained. We have been having huge problems with public disorder here, so there cannot be many security people."
+        },
+        {
+          "key": "E",
+          "text": "As long as there is lots of water, any habitat will support life. Life is abundant in that habitat, so there must be lots of water."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Структура: «если A, то B; B есть → значит, было A» — ошибка affirming the consequent (достаточное условие принято за необходимое). E повторяет её точно: вода → жизнь; жизнь есть → значит, вода была.",
+      "whyWrong": {
+        "A": "«A, значит B» — корректный modus ponens",
+        "B": "здесь нет вывода, лишь противопоставление фактов",
+        "C": "«A есть → B будет» — корректная форма",
+        "D": "«нет B → нет A» — корректный modus tollens"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.9",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-12",
+      "type": "problem_solving",
+      "passage": "A builder has 32 kg of a mix of sand and cement, of which 25% is sand. For a new job, he needs 120 kg of a mix of sand and cement in which the ratio of sand to cement is 2 : 1. To obtain this, he starts with his initial 32 kg mix and adds more sand and cement.",
+      "question": "What is the ratio of the masses of sand and cement that he needs to add?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 : 7"
+        },
+        {
+          "key": "B",
+          "text": "3 : 4"
+        },
+        {
+          "key": "C",
+          "text": "5 : 3"
+        },
+        {
+          "key": "D",
+          "text": "9 : 2"
+        },
+        {
+          "key": "E",
+          "text": "12 : 1"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Есть: песок 25% от 32 = 8 кг, цемент 24 кг. Нужно: 120 кг в отношении 2 : 1 → песок 80 кг, цемент 40 кг. Добавить: песок 80 − 8 = 72, цемент 40 − 24 = 16. 72 : 16 = 9 : 2.",
+      "whyWrong": {
+        "A": "не следует из расчёта 72 : 16 (возможно, перепутаны песок и цемент)",
+        "B": "не следует из расчёта 72 : 16",
+        "C": "ошибка в долях исходной смеси",
+        "E": "ловушка: сравнивают итоговые массы с неверными исходными (например, 25% приняли за цемент)"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.9",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-13",
+      "type": "problem_solving",
+      "passage": "I am planning to buy a new laptop. The following table shows the specifications and the prices of my shortlist.\n\nIn terms of storage, the operating system and my files take up 300 GB. I would also like a laptop with a screen size of at least 15 inches. I am looking for the cheapest laptop that can run the following games (the minimum system requirements indicate the lowest possible value for each characteristic that would enable me to play these games).",
+      "question": "Which laptop should I buy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Racer"
+        },
+        {
+          "key": "B",
+          "text": "Ledd"
+        },
+        {
+          "key": "C",
+          "text": "SNSV"
+        },
+        {
+          "key": "D",
+          "text": "Pear"
+        },
+        {
+          "key": "E",
+          "text": "Elovon"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Требования по максимуму среди игр: процессор ≥ 2.7, память ≥ 8, видеопамять ≥ 4; диск ≥ 300 + (70+80+50+100) = 600 ГБ; экран ≥ 15\". Racer — память 4 и видео 2 ✗; SNSV — процессор 2.5 и память 4 ✗; Pear — экран 13.3 ✗. Подходят Ledd (£850) и Elovon (£700) → самый дешёвый Elovon.",
+      "whyWrong": {
+        "A": "мало памяти (4 < 8) и видеопамяти (2 < 4)",
+        "B": "подходит, но дороже Elovon (£850 > £700)",
+        "C": "самый дешёвый, но процессор 2.5 и память 4 не тянут OTAD и Near Scream",
+        "D": "экран 13.3\" меньше 15\" и цена самая высокая"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-13.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.10",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-14",
+      "type": "problem_solving",
+      "passage": "A combination lock has three dials, each dial has eight letters. It is known that the following combinations have been used - one, who, two, bob, add, owl, fab, den, mia and tat.",
+      "question": "Which one of the following words is not possible to use on this combination lock?",
+      "options": [
+        {
+          "key": "A",
+          "text": "win"
+        },
+        {
+          "key": "B",
+          "text": "deb"
+        },
+        {
+          "key": "C",
+          "text": "hat"
+        },
+        {
+          "key": "D",
+          "text": "men"
+        },
+        {
+          "key": "E",
+          "text": "bad"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Соберём буквы каждого диска из известных комбинаций. Диск 1: o, w, t, b, a, f, d, m — уже 8 букв, других быть не может. Диск 2: n, h, w, o, d, a, e, i (8). Диск 3: e, o, b, d, l, n, a, t (8). В слове «hat» первая буква h, а на первом диске h нет → невозможно.",
+      "whyWrong": {
+        "A": "w (диск 1), i (диск 2), n (диск 3) — всё есть",
+        "B": "d, e, b — есть на соответствующих дисках",
+        "D": "m, e, n — есть",
+        "E": "b, a, d — есть"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.11",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-15",
+      "type": "weaken",
+      "passage": "Although the Scottish Government has announced plans to ban corporal punishment of children (smacking), we must preserve the right of parents in the rest of the UK to smack their children when it is reasonable. This is not because we are violent people eager to hit our kids: we recognise that smacking is damaging to children. The point is rather that people resent being legislatively compelled to do what they would have done anyway. It only breeds contempt for the law and since the wellbeing of citizens depends on people respecting the law, we should take steps to prevent it falling into disrepute. We must, therefore, protect the rights of parents in Northern Ireland, Wales and England to smack their children.",
+      "question": "Which one of the following, if true, most weakens the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No published study has identified any developmental benefits associated with smacking."
+        },
+        {
+          "key": "B",
+          "text": "Respect for the law is the decisive factor that underpins social cohesion in the UK."
+        },
+        {
+          "key": "C",
+          "text": "The ban is one element in a larger mental and physical health programme for children being undertaken by the Scottish Government."
+        },
+        {
+          "key": "D",
+          "text": "The damage caused by smacking far exceeds the damage caused by negative attitudes towards the law."
+        },
+        {
+          "key": "E",
+          "text": "Popular opinion can, in some cases, be an effective constraint on immoral behaviour."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Автор признаёт, что шлёпать вредно, но против запрета, потому что принуждение законом вызывает презрение к закону, а это вредит благополучию граждан. Аргумент — взвешивание двух вредов. D показывает, что вред от шлёпанья гораздо больше вреда от неуважения к закону → баланс в пользу запрета, вывод ослаблен.",
+      "whyWrong": {
+        "A": "автор уже согласен, что шлёпать вредно — ничего не меняет",
+        "B": "усиливает: уважение к закону ещё важнее",
+        "C": "контекст шотландской программы не касается довода автора",
+        "E": "слишком общее; скорее поддерживает идею «без закона справимся»"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.11",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-16",
+      "type": "main_conclusion",
+      "passage": "Sometimes we are mistreated by others, and forgiveness is one kind of response to those who wrong us. However, sometimes we do things that appear to be morally wrong but, in fact, are not. If we are reproached, we can give an explanation for our action that justifies it. In these cases, we are claiming that, despite appearances to the contrary, what we did was morally permissible. Forgiveness and justification ought to be distinguished. When conduct is justified, the implication is that it was not morally wrong, but when conduct is forgiven, there is no such implication. What we are forgiven for is the morally wrong things we do.",
+      "question": "Which one of the following best expresses the main conclusion of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sometimes we do things that appear to be morally wrong but, in fact, are not."
+        },
+        {
+          "key": "B",
+          "text": "Forgiveness and justification ought to be distinguished."
+        },
+        {
+          "key": "C",
+          "text": "What we are forgiven for is the morally wrong things we do."
+        },
+        {
+          "key": "D",
+          "text": "Forgiveness is one kind of response to those who wrong us."
+        },
+        {
+          "key": "E",
+          "text": "When conduct is justified, the implication is that it was not morally wrong."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Текст описывает два ответа на «неправильный» поступок: прощение и оправдание. Затем — тезис «ought to be distinguished», а после него причины: оправдание означает, что поступок не был неправильным, прощение — нет; прощают именно за неправильное. Проверка «therefore»: они различаются по смыслу → therefore их надо различать. Ответ B.",
+      "whyWrong": {
+        "A": "вводная premise про оправдание",
+        "C": "довод в пользу различения, а не вывод",
+        "D": "вступительный контекст",
+        "E": "одна половина различия — premise"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.12",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-17",
+      "type": "principle",
+      "passage": "There has been a choral singing boom. Three hundred thousand more people sing in choirs than play amateur football, yet football receives £30 million from the government every year compared to £1 million for choirs. It is only fair that a substantial increase in funding is made that reflects the numbers of participants and thus treats choral singers fairly. The benefits for those who sing in a choir are comparable to those who play football: increased lung capacity, better posture, improvements to the immune system, and a general sense of well-being. A choir also fosters teamwork, where there is cooperation, determination, discipline and imagination, drawing the best from every individual involved and creating something much greater than the sum of its parts.",
+      "question": "Which one of the following illustrates the principle used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The better-off countries have to tackle poverty in our world when we still have over a billion people living on less than a dollar a day."
+        },
+        {
+          "key": "B",
+          "text": "Audience figures at regional theatres are now greater than in the capital, so they deserve an increased share of the financial aid set aside for the arts."
+        },
+        {
+          "key": "C",
+          "text": "The proportion of people needing treatment for mental health issues has increased by 25% in a decade and more funding is needed to deal with this crisis."
+        },
+        {
+          "key": "D",
+          "text": "If citizens are able to raise a large amount of money towards a community sports centre, then the local council should show good faith by matching that amount."
+        },
+        {
+          "key": "E",
+          "text": "Our arts sector continues to generate an increasing share of national income, so we need to keep building on this success by encouraging the next generation of young actors, musicians, and other artists."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Принцип: финансирование должно отражать число участников — у кого больше людей, тот заслуживает большей доли. B: у региональных театров зрителей больше, чем в столице → они заслуживают большей доли помощи. Та же связка «больше людей → больше денег при сравнении двух получателей».",
+      "whyWrong": {
+        "A": "моральный долг богатых стран, не пропорциональность числу участников",
+        "C": "финансирование по росту потребности/кризису, без сравнения по числу участников",
+        "D": "принцип «софинансирования», а не пропорционального распределения",
+        "E": "поддерживать успешное ради дохода — другой критерий"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.12",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-18",
+      "type": "problem_solving",
+      "passage": "Every week I buy 12 cans of lemonade. The shop that I always buy them from sells individual cans for 80p each and packs of 4 cans for £2.60, so I buy three packs of cans.\n\nLast week the shop had a special offer, as follows:\n\nIndividual cans – buy one, get another half price\nPack of 4 cans – buy one pack, get a 5th can free\n\nI didn’t want more than 12 cans, and I managed to get 12 cans for the lowest possible total price.",
+      "question": "How much less than usual did I pay for my 12 cans last week?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20p"
+        },
+        {
+          "key": "B",
+          "text": "60p"
+        },
+        {
+          "key": "C",
+          "text": "80p"
+        },
+        {
+          "key": "D",
+          "text": "£1.00"
+        },
+        {
+          "key": "E",
+          "text": "£1.40"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Обычно: 3 × £2.60 = £7.80. По акции: пачка = 5 банок за £2.60 (52p за банку), пара отдельных = 80p + 40p = £1.20 (60p за банку). Лучше всего: 2 пачки (10 банок) = £5.20 + 1 пара (2 банки) = £1.20 → £6.40 ровно за 12 банок. Экономия £7.80 − £6.40 = £1.40.",
+      "whyWrong": {
+        "A": "не соответствует ни одному разумному набору — цена ниже £7.60 легко достижима",
+        "B": "только отдельные банки: 6 пар = £7.20 → экономия 60p, но пачки выгоднее",
+        "C": "1 пачка (5) + 3 пары + 1 банка = £7.00 — не минимум",
+        "D": "2 пачки + 2 банки по полной цене (£6.80) — забыли скидку «второй за полцены»"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.13",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-19",
+      "type": "problem_solving",
+      "passage": "I have booked myself, my wife and our three children into The Wavecrest Hotel, Southbourne, for seven nights from June 19th. The hotel has sent us a ‘What’s on’ booklet, and we are particularly keen to see Oliver!, the advertisement for which is shown below:\n\nThe Southbourne Songsters present\nOLIVER!\nat the Pavilion Theatre\nfrom Monday 3rd June to Saturday 22nd June\nNightly at 7.30pm\nMatinees Wednesdays & Saturdays at 3pm\nAdults: £12 (Matinees £10)\nChildren: £6 (Matinees £5)\nFamily Ticket: £28 (all performances)\n(2 adults and 2 children)\nMonday nights: £5 (all tickets)",
+      "question": "What is the least it could cost for us all to see Oliver! during our holiday in Southbourne?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£25"
+        },
+        {
+          "key": "B",
+          "text": "£28"
+        },
+        {
+          "key": "C",
+          "text": "£33"
+        },
+        {
+          "key": "D",
+          "text": "£34"
+        },
+        {
+          "key": "E",
+          "text": "£35"
+        }
+      ],
+      "answer": "C",
+      "explanation": "3 июня — понедельник, значит 19 июня — среда, а спектакли идут только до субботы 22-го. Понедельник (17-е, 24-е) в отпуск не попадает → £5 за всех не получится. Лучший вариант: Family Ticket £28 (2 взрослых + 2 ребёнка) + третий ребёнок на дневной спектакль (среда 19-го или суббота 22-го) за £5 = £33.",
+      "whyWrong": {
+        "A": "5 × £5 по понедельникам — но понедельников в отпуске со спектаклями нет",
+        "B": "семейный билет покрывает только 2 детей, третий не учтён",
+        "D": "£28 + £6 — третий ребёнок на вечерний, а можно дешевле на дневной",
+        "E": "все по ценам дневного спектакля: 2×10 + 3×5 = £35, дороже семейного"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.14",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-20",
+      "type": "problem_solving",
+      "passage": "In computer technology, a bit can take two values: 0 or 1. A byte is composed of 8 bits.\n\nI start with the following byte: 01000111\n\nI choose two adjacent bits and change each of them to the opposite value (that is, a 0 becomes a 1, and a 1 becomes a 0). I repeat this procedure a number of times.",
+      "question": "Which one of the following bytes cannot be the result?",
+      "options": [
+        {
+          "key": "A",
+          "text": "01001011"
+        },
+        {
+          "key": "B",
+          "text": "11111111"
+        },
+        {
+          "key": "C",
+          "text": "10101011"
+        },
+        {
+          "key": "D",
+          "text": "10111101"
+        },
+        {
+          "key": "E",
+          "text": "00001111"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Инвариант: при переворачивании двух битов число единиц меняется на +2, 0 или −2, значит его чётность сохраняется. В 01000111 четыре единицы — чётно. В 10101011 пять единиц — нечётно, такой байт получить нельзя. У остальных число единиц чётное (4, 8, 6, 4), и их можно получить.",
+      "whyWrong": {
+        "A": "4 единицы — чётность совпадает, достижимо",
+        "B": "8 единиц — чётно, достижимо",
+        "D": "6 единиц — чётно, достижимо",
+        "E": "4 единицы — чётно, достижимо"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.15",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-21",
+      "type": "matching",
+      "passage": "In real terms, spending on education in the UK is going down. But reductions in funding always mean a reduction in the quality of education provided. In the current climate, we should expect to see the quality of education in the UK diminishing.",
+      "question": "Which one of the following most closely parallels the reasoning used in the above passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No one ever succeeds at anything unless they make an effort. But you’ve just won an award for your work in physics, so you must have made an effort."
+        },
+        {
+          "key": "B",
+          "text": "When the water is at this level, it’s either high tide or a flood. High tide is not for another eight hours. So there must be a flood upstream."
+        },
+        {
+          "key": "C",
+          "text": "If you take regular exercise, you’ll be fit in heart and mind. You’ve been working out twice a week for three months now, so you must be happy and healthy."
+        },
+        {
+          "key": "D",
+          "text": "If you eat sweets every day you’re more likely to need dental treatment. Sam has had a lot of dental treatment so he must eat sweets every day."
+        },
+        {
+          "key": "E",
+          "text": "The car won’t run without a working battery. I can’t get the car to start so the battery must be dead."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Структура: правило «если A (сокращение финансирования), то B (падение качества)»; A имеет место → ожидаем B. Это прямой modus ponens: от причины к следствию. C повторяет его: регулярные тренировки → здоровы телом и духом; тренируешься регулярно → значит, «happy and healthy».",
+      "whyWrong": {
+        "A": "правило «успех только при усилиях»: от результата к необходимому условию — другое направление",
+        "B": "выбор из двух вариантов (disjunctive syllogism)",
+        "D": "affirming the consequent: от следствия к причине, к тому же «more likely» → «must»",
+        "E": "от отсутствия результата к отсутствию одного условия — ошибочная форма, не та"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.15",
+      "confidence": "medium"
+    },
+    {
+      "id": "tsa-2020-22",
+      "type": "flaw",
+      "passage": "Maths is the most popular subject taken at A Level in the UK. Most of the best-paid jobs are in the technology and finance sectors, which tend to require maths. The majority of students achieving the best grades in maths are boys, which helps to explain the persistence of the gender pay disparity. But what explains the gender disparity in Maths A Level results – genetic inheritance or social conditioning? International studies of achievement in maths show that in some countries girls outperform boys in maths, suggesting that social conditioning is the explanation. From this we can conclude that the better achievement in maths of boys in the UK is caused by low expectations of girls in maths by teachers and parents.",
+      "question": "Which one of the following best expresses the flaw in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It assumes that the only factors in social conditioning are the expectations of teachers and parents."
+        },
+        {
+          "key": "B",
+          "text": "It fails to explain why the relative achievement of boys and girls varies country by country."
+        },
+        {
+          "key": "C",
+          "text": "It fails to consider the changing picture of achievement by boys and girls over time."
+        },
+        {
+          "key": "D",
+          "text": "It ignores the relatively better achievement of girls in some other subjects."
+        },
+        {
+          "key": "E",
+          "text": "It confuses the gender pay disparity with achievement disparities."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Premise: международные данные указывают, что причина — social conditioning (а не гены). Conclusion: причина — низкие ожидания учителей и родителей. Скачок: social conditioning включает много факторов (СМИ, сверстники, культура, ролевые модели), а автор сводит его к одному. Это и есть flaw (A).",
+      "whyWrong": {
+        "B": "аргумент как раз использует различия между странами как довод; объяснять их не обязан",
+        "C": "динамика во времени не касается логики вывода",
+        "D": "успехи в других предметах не относятся к причине разрыва по математике",
+        "E": "автор не путает эти понятия — он связывает их, и это не ключевой шаг"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.16",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-23",
+      "type": "weaken",
+      "passage": "In many cultures, traditional heterosexual male preferences for spouses have centred upon a woman’s preparedness – and willingness – to fulfil childcare and other domestic duties and not on her academic achievements or career potential. This kind of expectation on the part of men has served as a significant obstacle to women pursuing careers outside the home. It is for this reason that recent data on educational attainment within married, heterosexual couples is a cause for celebration. In many countries, university-educated men are now proportionally much more likely to marry university-educated women than was the case in their fathers’ generation. This shows that more men are valuing the potential of their female partners to develop a career outside the home, and represents the breaking down of another barrier to equality.",
+      "question": "Which one of the following, if true, most weakens the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "In many cultures, men now expect to have more ‘hands-on’ involvement with domestic duties than was the case in previous generations."
+        },
+        {
+          "key": "B",
+          "text": "Many more women are now earning university degrees, irrespective of whether they intend to go on to pursue careers outside the home."
+        },
+        {
+          "key": "C",
+          "text": "Infertility problems are on the rise among couples who focus on their careers first before trying to have children."
+        },
+        {
+          "key": "D",
+          "text": "The countries where more university-educated men are marrying university-educated women do not have particularly strict laws regarding gender discrimination at work."
+        },
+        {
+          "key": "E",
+          "text": "In recent decades, many countries have experienced a significant growth in the number of men who have received a university education."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Факт: мужчины с высшим образованием чаще женятся на женщинах с высшим образованием. Вывод автора: мужчины стали ценить карьерный потенциал жён. Альтернативное объяснение (B): просто женщин с дипломами стало гораздо больше, и диплом не обязательно означает карьерные планы. Тогда статистика объясняется без изменения мужских предпочтений — вывод ослаблен.",
+      "whyWrong": {
+        "A": "скорее усиливает: мужчины готовы брать на себя домашние дела",
+        "C": "проблемы бесплодия не касаются причины статистики",
+        "D": "законы о дискриминации не объясняют выбор супругов",
+        "E": "рост числа образованных мужчин сам по себе не объясняет, почему они чаще женятся на образованных женщинах"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.16",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-24",
+      "type": "problem_solving",
+      "passage": "I had planned my day trip to the stately home very carefully, but then the bus was late. I won’t arrive until 11:30 am and will have to leave by 4:15 pm. There were five things that I had wanted to do and I had written these down in the table below.",
+      "question": "Which activity should I miss out so that I can still do the other four?",
+      "options": [
+        {
+          "key": "A",
+          "text": "visit the museum"
+        },
+        {
+          "key": "B",
+          "text": "visit the maze"
+        },
+        {
+          "key": "C",
+          "text": "take the guided tour"
+        },
+        {
+          "key": "D",
+          "text": "walk in the grounds"
+        },
+        {
+          "key": "E",
+          "text": "have lunch in the café"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Музей в 11:00 уже недоступен → только 14:00–14:55. Экскурсия: 13:00–14:20 (пересекается с музеем) или 15:00–16:20 (позже 16:15). Значит, музей и экскурсия несовместимы. Если оставить экскурсию в 13:00, до неё (11:30–13:00) помещается только одно занятие, а обед после 14:00 нельзя — получится максимум 3. Без экскурсии всё влезает: лабиринт 11:45–12:40, обед 12:40–13:05, музей 14:00–14:55, прогулка 14:55–16:10.",
+      "whyWrong": {
+        "A": "без музея экскурсия в 13:00 блокирует обед и не даёт уместить остальное",
+        "B": "конфликт музей/экскурсия остаётся",
+        "D": "конфликт музей/экскурсия остаётся",
+        "E": "конфликт музей/экскурсия остаётся"
+      },
+      "difficulty": 3,
+      "image": "img/tsa-2020-24.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.17",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-25",
+      "type": "problem_solving",
+      "passage": "Steven would like to book return flights from London to Pescara, Italy. He would like to spend at least 3 days in Pescara excluding the days of his flights. Steven has lectures in London every Wednesday that he must attend. However, there are no lectures during the 20th–24th April spring break.\n\nThe prices of flights between London and Pescara are shown for the time period Steven would like to make the trip. The airline does not have any flights between these destinations on Fridays.",
+      "question": "If he books the cheapest flights possible to allow him to travel according to his requirements, on which days will he depart and return?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Depart: Saturday 04 April; Return: Monday 06 April"
+        },
+        {
+          "key": "B",
+          "text": "Depart: Thursday 09 April; Return: Tuesday 14 April"
+        },
+        {
+          "key": "C",
+          "text": "Depart: Thursday 09 April; Return: Tuesday 28 April"
+        },
+        {
+          "key": "D",
+          "text": "Depart: Tuesday 21 April; Return: Tuesday 28 April"
+        },
+        {
+          "key": "E",
+          "text": "Depart: Thursday 30 April; Return: Tuesday 05 May"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Условия: между вылетом и возвращением ≥ 3 полных дня; в среды (1, 8, 15, 29 апреля, 6 мая) он в Лондоне, кроме 22-го (каникулы). Окна: 9→14 апреля: 15 + 24 = £39. Окно с каникулами 16→28: самый дешёвый вылет 21-го (≈£20), возврат 28-го (≈£10) → £30. 30.04→05.05: 24 + 20 = £44. Минимум — D.",
+      "whyWrong": {
+        "A": "между 4 и 6 апреля только один полный день",
+        "B": "подходит, но дороже (≈£39 против ≈£30)",
+        "C": "пропустит лекцию в среду 15 апреля",
+        "E": "подходит, но дороже (≈£44)"
+      },
+      "difficulty": 3,
+      "image": "img/tsa-2020-25.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.18",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-26",
+      "type": "problem_solving",
+      "passage": "The current 'Special Offer' gimmick at Fareprice involves putting a band marked 'TWINPACK - 25% OFF' around pairs of selected items, such as washing powder.",
+      "question": "Which one of the following 'Special Offers' is exactly the same as Fareprice's?",
+      "options": [
+        {
+          "key": "A",
+          "text": "'Buy one - Get a second for half price.'"
+        },
+        {
+          "key": "B",
+          "text": "A larger packet containing 50% extra for no extra cost."
+        },
+        {
+          "key": "C",
+          "text": "'Three for the price of two.'"
+        },
+        {
+          "key": "D",
+          "text": "A coupon on each packet which gives 25% off the cost of the next packet."
+        },
+        {
+          "key": "E",
+          "text": "'Five for the price of four.'"
+        }
+      ],
+      "answer": "A",
+      "explanation": "TWINPACK −25%: за 2 товара платишь 2 × 0.75 = 1.5 цены (по 0.75 за штуку). A: первый за 1, второй за 0.5 → тоже 1.5 за 2 (0.75 за штуку), и тоже обязательно покупка пары. Остальные дают другую цену за единицу или другие условия.",
+      "whyWrong": {
+        "B": "1 цена за 1.5 объёма → ≈0.67 за единицу",
+        "C": "2 цены за 3 → ≈0.67 за штуку",
+        "D": "скидка только на следующую покупку и 25% лишь на один пакет",
+        "E": "4 цены за 5 → 0.8 за штуку"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.19",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-27",
+      "type": "main_conclusion",
+      "passage": "People are understandably suspicious of big, centralised governments – government by people based a long way away from them, who seem disconnected from their lives and concerns. Instead there is a movement to give local people more control over what goes on in their area. The trouble with this is that people will always choose to protect their local interests over those of the wider group. Take energy: no one wants wind farms, fracking, solar power units or any sort of power station near them. It is always local groups that fight to stop them being built. Highly localised politics is not the solution. By ensuring that each small group wins its own little local battle, we are guaranteeing that everyone loses.",
+      "question": "Which one of the following best expresses the main conclusion of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "People’s suspicions of big, centralised governments are understandable."
+        },
+        {
+          "key": "B",
+          "text": "People will always choose to protect their local interests over those of the wider group."
+        },
+        {
+          "key": "C",
+          "text": "It is typically local groups that campaign to prevent new developments from happening."
+        },
+        {
+          "key": "D",
+          "text": "Highly localised politics is not the way to solve the problems our political system faces."
+        },
+        {
+          "key": "E",
+          "text": "Ensuring that each small group wins its own local battle means that everyone ultimately loses."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Контекст: недоверие к центру → движение за локальную власть. Затем критика: люди всегда защищают местные интересы (пример с энергетикой), и победа каждой группы = проигрыш всех. Всё это поддерживает тезис «Highly localised politics is not the solution» (D). Последнее предложение — причина: «не решение, ПОТОМУ ЧТО все проиграют».",
+      "whyWrong": {
+        "A": "вводный контекст, автор с ним соглашается, но спорит не об этом",
+        "B": "premise, на которой строится критика",
+        "C": "пример/подтверждение из энергетики",
+        "E": "финальная причина (intermediate), объясняет, почему localism не решение"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.19",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-28",
+      "type": "principle",
+      "passage": "Some property developers have discovered that designing energy-efficient buildings can provide them with a ‘green premium’. The government-backed Energy Star programme has been designed to identify and promote products that reduce greenhouse gas emissions. Researchers found that the positive impact on the selling prices of ‘green buildings’ was around 16%. The value of rents was also significantly enhanced by the Energy Star label. If taking advantage of the green premium to increase a company’s profits has positive consequences for the environment, then it is all to the good. Outcomes are all that matter, contrary to the view of many green campaigners that, unless a policy is motivated purely by environmental concern, there is no virtue in it.",
+      "question": "Which one of the following illustrates the principle used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unless a firm makes fair pay and good conditions a top priority for its workers, it cannot be judged a good employer."
+        },
+        {
+          "key": "B",
+          "text": "Awards should only be given to individuals or organisations that intentionally put the good of others before their own advantage."
+        },
+        {
+          "key": "C",
+          "text": "Reductions in expenditure on some public services should be welcomed if the result is more money for schools and hospitals."
+        },
+        {
+          "key": "D",
+          "text": "Research into drugs that maximise the profits of the big pharmaceutical companies is desirable if the result is that more lives are saved."
+        },
+        {
+          "key": "E",
+          "text": "Longer prison sentences should be imposed on the criminal minority for the benefits of the large majority of citizens who are law-abiding."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Принцип: важны только результаты, а не мотивы — действие ради прибыли хорошо, если даёт благой результат. D повторяет это: исследования ради прибыли фармкомпаний желательны, если спасают больше жизней. Здесь те же два элемента: корыстный мотив + хороший результат = одобрение.",
+      "whyWrong": {
+        "A": "противоположный принцип: важны приоритеты/мотивы",
+        "B": "противоположный принцип: награждать только за намерение",
+        "C": "компромисс между расходами, мотив прибыли и спор «мотив vs результат» отсутствуют",
+        "E": "польза большинства за счёт меньшинства — другой принцип"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.20",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-29",
+      "type": "assumption",
+      "passage": "The ‘ticking time bomb’ scenario demonstrates that it is possible for torture to be morally permissible. In the scenario, a person with knowledge of an imminent terrorist attack that will kill many people is in the hands of the authorities, and will disclose the information needed to prevent the attack only if she is tortured. The consequences of not torturing her – many people dying – are far worse that the consequences of torturing her – one person being tortured – so in this situation torture would be morally permissible.",
+      "question": "Which one of the following is an underlying assumption of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "If an action is morally permissible in one situation, it is morally permissible in other situations too."
+        },
+        {
+          "key": "B",
+          "text": "Dying is worse than torture."
+        },
+        {
+          "key": "C",
+          "text": "The moral status of an action is determined by its consequences."
+        },
+        {
+          "key": "D",
+          "text": "Ordinarily, torture would be morally wrong."
+        },
+        {
+          "key": "E",
+          "text": "If an action is morally permissible, then it ought to be carried out."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Premise: последствия отказа от пыток (много смертей) намного хуже последствий пытки (один человек). Conclusion: пытка морально допустима. Переход от «последствия хуже» к «морально допустимо» работает, только если моральность поступка определяется последствиями (C). Negation: если мораль не сводится к последствиям, вывод не следует.",
+      "whyWrong": {
+        "A": "автор говорит только об «этой ситуации», обобщение не нужно",
+        "B": "аргумент сравнивает «много смертей» и «одну пытку», а не смерть и пытку один к одному",
+        "D": "аргументу не нужно, чтобы обычно пытка была неприемлема",
+        "E": "вывод — «допустимо», а не «обязательно»"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.20",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-30",
+      "type": "problem_solving",
+      "passage": "Joyce has decided to volunteer to work in the local High Street Charity Shop. She has agreed to be in the shop for 4 hours on a Saturday.\n\nTo get from her home to the High Street, Joyce will have to travel by bus. Her walk from home to the bus stop is no more than 5 minutes, and the bus journey each way takes between 20 and 30 minutes depending on traffic.\n\nBuses from Joyce’s home leave for the High Street at 30 minute intervals, on the hour and on the half hour. Return buses for Joyce leave the High Street at 30 minute intervals, at 15 minutes past the hour and 15 minutes to the hour.\n\nThe walk to and from the bus stops to the Charity Shop is no more than 5 minutes.\n\nJoyce wants to catch the 13:45 bus home after working in the shop.",
+      "question": "What is the latest time that she should leave home for work?",
+      "options": [
+        {
+          "key": "A",
+          "text": "08:25"
+        },
+        {
+          "key": "B",
+          "text": "08:30"
+        },
+        {
+          "key": "C",
+          "text": "08:55"
+        },
+        {
+          "key": "D",
+          "text": "09:00"
+        },
+        {
+          "key": "E",
+          "text": "09:25"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Чтобы успеть на автобус 13:45, из магазина выйти в 13:40 → 4 часа работы должны начаться не позже 09:40. Автобус в 09:30 может прибыть в 10:00 — поздно. Автобус в 09:00 прибывает максимум в 09:30, плюс 5 мин пешком = 09:35 ✓. До остановки до 5 минут → выйти из дома в 08:55.",
+      "whyWrong": {
+        "A": "это для автобуса 08:30 — слишком рано, не «latest»",
+        "B": "время отправления автобуса, а не выхода из дома (и не тот автобус)",
+        "D": "это отправление автобуса — к нему ещё 5 минут идти",
+        "E": "для автобуса 09:30: худший случай — в магазине в 10:05, позже 09:40"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.21",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-31",
+      "type": "problem_solving",
+      "passage": "The prices for tickets to a concert are set based on the day of the performance and the number of tickets that have been sold so far. The table below shows the ticket prices. There are 1000 tickets on sale for each performance.\n\nI need to buy 10 tickets for Saturday’s performance. I will buy all of them in one purchase this afternoon.",
+      "question": "Which of the following is not a price that I might have to pay for the tickets?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$250"
+        },
+        {
+          "key": "B",
+          "text": "$275"
+        },
+        {
+          "key": "C",
+          "text": "$300"
+        },
+        {
+          "key": "D",
+          "text": "$325"
+        },
+        {
+          "key": "E",
+          "text": "$350"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Суббота: $20 / $30 / $35. 10 билетов одной покупкой могут попасть на одну границу ценовых уровней. Между $20 и $30: 200 + 10k → 200, 210, …, 300 (шаг $10). Между $30 и $35: 300 + 5k → 300, 305, …, 350. Обе границы сразу (200 и 500) 10 билетов не захватят. $275 — не кратно 10 и меньше 300 → невозможно.",
+      "whyWrong": {
+        "A": "5 × $20 + 5 × $30 = $250 — возможно",
+        "C": "10 × $30 = $300 — возможно",
+        "D": "5 × $30 + 5 × $35 = $325 — возможно",
+        "E": "10 × $35 = $350 — возможно"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-31.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.21",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-32",
+      "type": "problem_solving",
+      "passage": "Bert has agreed to make 14 decorations for his daughter’s birthday. Each decoration will require two gold ribbons, one 12 cm long and the other 7 cm long.\n\nThe table shows the lengths and prices of available gold ribbon.\n\nThe ribbon can be easily cut to size for the decorations, but short pieces of ribbon cannot be joined to make longer lengths.",
+      "question": "What is the least amount that Bert will need to spend on gold ribbon for the 14 decorations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£26.00"
+        },
+        {
+          "key": "B",
+          "text": "£27.00"
+        },
+        {
+          "key": "C",
+          "text": "£28.00"
+        },
+        {
+          "key": "D",
+          "text": "£29.00"
+        },
+        {
+          "key": "E",
+          "text": "£30.00"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Нужно 14 × 12 см и 14 × 7 см = 266 см. Лента 50 и 60 см стоит 10p/см, 30 см — дороже (≈13p/см). Нижняя граница: 266 см × 10p = £26.60 → минимум £27 (270 см). Реализация: 2 ленты по 60 см, каждая = 2×12 + 5×7 = 59 см (итого 4×12, 10×7); 2 ленты по 50 см = 3×12 + 2×7 = 50 (итого 6×12, 4×7); 1 лента 50 см = 4×12 = 48. Всего 14×12 и 14×7 за 2×£6 + 3×£5 = £27.",
+      "whyWrong": {
+        "A": "£26 = 260 см < нужных 266 см — невозможно",
+        "C": "можно дешевле — £27 достижимо",
+        "D": "переплата — неоптимальная нарезка",
+        "E": "например, 5 × 60 см — переплата"
+      },
+      "difficulty": 3,
+      "image": "img/tsa-2020-32.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.22",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-33",
+      "type": "main_conclusion",
+      "passage": "The last century has seen amazing advances in medical research and practice. By preventing millions of premature deaths and reducing pain and incapacity, they have transformed life all over the world. But it is now time to call a halt. Further progress in surgery or medicine will be too expensive for any but a very few excessively rich people to be able to benefit from it. Trying to meet the medical needs of a whole population will therefore bankrupt any country which is foolish enough to attempt it. Extending the slow decline towards the grave does more harm than good, because no one looks forward to a life of increasing dependence and deteriorating mental capacity.",
+      "question": "Which of the following best expresses the main conclusion of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Medical progress has achieved great benefits in every part of the world."
+        },
+        {
+          "key": "B",
+          "text": "Work on developing new medical and surgical treatments should now cease."
+        },
+        {
+          "key": "C",
+          "text": "Any new medicines and new surgical procedures which are developed will cost too much."
+        },
+        {
+          "key": "D",
+          "text": "No country can now afford to give total medical care to all its people."
+        },
+        {
+          "key": "E",
+          "text": "The prolongation of old age is not a benefit."
+        }
+      ],
+      "answer": "B",
+      "explanation": "«But it is now time to call a halt» — главный тезис: развитие медицины надо остановить. Дальше две причины: новые методы будут слишком дорогими (→ страны обанкротятся) и продление угасания приносит больше вреда, чем пользы. B перефразирует именно «call a halt».",
+      "whyWrong": {
+        "A": "вводный контекст, с которым автор согласен",
+        "C": "premise (первая причина)",
+        "D": "промежуточный вывод (therefore … bankrupt), поддерживающий главный",
+        "E": "вторая причина, а не главный вывод"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.22",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-34",
+      "type": "flaw",
+      "passage": "Campaigners have long been calling for a change in the law to force social media companies to take racist, sexist, terrorist, or obscene material posted on their platforms more seriously. They want the government to bind Facebook, Google, etc. to the same strict rules that apply to newspapers and magazines. But that would be wrong. The proprietors of newspapers and magazines are classified as ‘publishers’, and all publishers are responsible for the content that is printed or displayed on their pages, whoever has contributed it. But the operators of social media platforms are not publishers in the proper sense of the word, and therefore they are not accountable for what individuals post on their platforms.",
+      "question": "Which one of the following best expresses the flaw in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The fact that social media operators are not classified as publishers does not mean they cannot have some of the same responsibilities."
+        },
+        {
+          "key": "B",
+          "text": "The fact that the government wants to bind the media giants to strict rules is not a reason to conclude that they will be successful."
+        },
+        {
+          "key": "C",
+          "text": "The fact that communication platforms have not been subject to the same standards as publishers in the past does not mean that they will continue to be so in the future."
+        },
+        {
+          "key": "D",
+          "text": "The fact that newspaper and magazine proprietors are classified as publishers does not make it right to hold them responsible for what their contributors write."
+        },
+        {
+          "key": "E",
+          "text": "The fact that Facebook and Google do not take their responsibility seriously does not necessarily apply to all social media providers."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Структура: все издатели отвечают за контент; соцсети — не издатели; значит, соцсети не отвечают. Это ошибка «denying the antecedent»: быть издателем — достаточное условие ответственности, но не необходимое. Соцсети могут нести ответственность по другим причинам (A).",
+      "whyWrong": {
+        "B": "аргумент не говорит об успехе правительства",
+        "C": "автор не опирается на прошлое — он спорит о классификации",
+        "D": "автор принимает ответственность издателей как данность; это не его ошибка",
+        "E": "аргумент не обобщает с Facebook/Google на всех"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.23",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-35",
+      "type": "matching",
+      "passage": "There are countless ways to get rich in this world. Those who do not achieve wealth either do not find it important or simply have bad luck. Jane is poor but she has always valued material goods, so she must have been unlucky in her life.",
+      "question": "Which one of the following most closely parallels the reasoning used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anyone can become prosperous by working hard. Tom is not wealthy so he must not have been working hard."
+        },
+        {
+          "key": "B",
+          "text": "There are numerous ways to become famous. Among others, one can learn to play a musical instrument very well, study to become a world-class scientist or just upload a funny video of oneself to the internet. Mike is not famous because he has not done any of these."
+        },
+        {
+          "key": "C",
+          "text": "To make a cake sweet, one can use either sugar or honey. This cake is not sweet because it was made with neither sugar nor honey."
+        },
+        {
+          "key": "D",
+          "text": "Two paths lead to the lake: one through the forest and another over the mountain. You must have arrived at the lake by the forest route because you were not on the mountain path."
+        },
+        {
+          "key": "E",
+          "text": "It takes a lot of luck to win the lottery. I have never won the lottery, so I must not have been lucky so far."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Структура: ситуация X объясняется одной из двух причин (A или B); X есть; A исключена → значит, B (disjunctive syllogism). Jane бедна → либо не ценит богатство, либо невезучая; ценит → невезучая. D: к озеру ведут два пути; ты пришёл; не по горе → значит, через лес.",
+      "whyWrong": {
+        "A": "одна причина, а не выбор из двух вариантов",
+        "B": "«не сделал ни одного из способов → не знаменит» — другая структура (и способов не два)",
+        "C": "исключаются оба варианта сразу, вывод об отсутствии результата",
+        "E": "одно условие, рассуждение от отсутствия результата"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.23",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-36",
+      "type": "problem_solving",
+      "passage": "The whole of my garden is a patio, which is 12.5 by 10.5 metres. I intend to resurface my patio. I would like my patio to include a 25 cm border of bricks and the remainder of the patio inside the border to be covered with paving slabs.\n\nThe bricks I will use for the border are 25 cm x 25 cm and the paving slabs I will use for the remainder are 30 cm x 20 cm.",
+      "question": "What is the total number of bricks and paving slabs that I will need for my patio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2000"
+        },
+        {
+          "key": "B",
+          "text": "2180"
+        },
+        {
+          "key": "C",
+          "text": "2184"
+        },
+        {
+          "key": "D",
+          "text": "2268"
+        },
+        {
+          "key": "E",
+          "text": "2272"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Кирпичи: по длинной стороне 12.5 / 0.25 = 50, по короткой 10.5 / 0.25 = 42. Рамка: 2 × 50 + 2 × 42 − 4 (углы посчитаны дважды) = 180. Внутренняя часть: 12.0 × 10.0 м = 120 м²; плита 0.3 × 0.2 = 0.06 м² → 2000 плит (40 × 50 ровно). Всего 2000 + 180 = 2180.",
+      "whyWrong": {
+        "A": "только плиты, кирпичи рамки забыли",
+        "C": "углы посчитаны дважды: 2×50 + 2×42 = 184",
+        "D": "ошибка в размерах: внутреннюю часть надо уменьшить на 2 × 25 см с каждой стороны (12 × 10 м)",
+        "E": "ошибка в размерах внутренней части и двойной счёт углов"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-36.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.24",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-37",
+      "type": "problem_solving",
+      "passage": "The table below shows the popularity of different breakfasts served in a hotel from 2006 to 2012.",
+      "question": "From the figures in the table, which one of the following statements is not true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Breakfasts of toast and jam have never been more popular than in 2006."
+        },
+        {
+          "key": "B",
+          "text": "The popularity of breakfasts that include porridge overtook the popularity of breakfasts that include eggs in 2012."
+        },
+        {
+          "key": "C",
+          "text": "The popularity of breakfasts that include porridge or cereals has gone up 10 percentage points, year on year, for the last four years shown in the table."
+        },
+        {
+          "key": "D",
+          "text": "In every year between 2006 and 2012, the popularity of breakfasts that include fresh fruit was the same as the popularity of breakfasts that include marmalade."
+        },
+        {
+          "key": "E",
+          "text": "The popularity of breakfasts that include toast has increased year on year."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Фрукты (fresh fruit and cereals) vs мармелад (porridge, toast and marmalade): 2006 — 10% vs 5%, 2008 — 15% vs 15%, но 2006 уже различается → D неверно. Остальное верно: B — яйца в 2012 = 10 + 15 = 25% < 35% овсянки, а в 2011 было 35% > 30%; C — овсянка + хлопья: 30→40→50→60→70; E — тосты: 20, 25, 35, 40, 45, 50, 55.",
+      "whyWrong": {
+        "A": "верно: toast and jam всегда 5%, больше никогда не было",
+        "B": "верно: 2011 — яйца 35% vs овсянка 30%; 2012 — 25% vs 35%",
+        "C": "верно: 2008–2012 рост на 10 п.п. каждый год",
+        "E": "верно: сумма трёх «тостовых» завтраков растёт каждый год (fried bread — не тост)"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-37.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.25",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-38",
+      "type": "problem_solving",
+      "passage": "At a smoothie factory, a tropical smoothie mixture contains banana, orange and apple in the proportions shown in the pie chart below.\n\nThe chief taster requested a new recipe, in which every litre contained 10% more banana than was present in the original mixture, and 10% less orange than was present in the original mixture. This change also affected the proportion of apple in the mixture.",
+      "question": "Which one of the following graphs shows the content of the new smoothie mixture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pie chart A"
+        },
+        {
+          "key": "B",
+          "text": "Pie chart B"
+        },
+        {
+          "key": "C",
+          "text": "Pie chart C"
+        },
+        {
+          "key": "D",
+          "text": "Pie chart D"
+        },
+        {
+          "key": "E",
+          "text": "Pie chart E"
+        }
+      ],
+      "answer": "B",
+      "explanation": "По исходной диаграмме: банан ≈ 70%, апельсин ≈ 20%, яблоко ≈ 10%. «На 10% больше банана» — относительно: 70 × 1.1 = 77%; апельсин 20 × 0.9 = 18%; яблоко = 100 − 77 − 18 = 5%. Яблоко уменьшается примерно вдвое, апельсин чуть меньше прежнего → диаграмма B (≈77/18/5).",
+      "whyWrong": {
+        "A": "яблоко почти исчезло, а апельсин не уменьшился",
+        "C": "банана стало меньше, а яблока больше",
+        "D": "банана стало меньше — противоположно условию",
+        "E": "ловушка процентных пунктов: 70+10=80, 20−10=10, яблоко осталось 10"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-38.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.26",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-39",
+      "type": "principle",
+      "passage": "If the captain of a national team commits any kind of crime, he or she is likely to be dropped, heavily fined by the sport’s governing body, or barred from future competition. This is on top of any punishment handed down by the courts. Senior politicians, doctors, judges or head teachers who offend also find themselves barred from their professions, with little or no chance of regaining their hard-earned status after serving their sentence. There is nothing unjust in this, although it is effectively a double punishment for a single offence. Privileged people must understand that with rewards come responsibilities, including the responsibility to behave in a more exemplary way than those in ordinary walks of life.",
+      "question": "Which one of the following illustrates the principle underlying the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A crime is a crime whoever commits it, and no exceptions should be made for highly placed people."
+        },
+        {
+          "key": "B",
+          "text": "A police chief who accepts a bribe deserves more blame than the criminal who offers the bribe."
+        },
+        {
+          "key": "C",
+          "text": "Leading sports personalities should understand that they are role models for young people."
+        },
+        {
+          "key": "D",
+          "text": "It is wrong to use the law to make an example of some people but not others."
+        },
+        {
+          "key": "E",
+          "text": "People on low incomes who commit offences should have reduced sentences."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Принцип: чем выше положение, тем выше ответственность; привилегированные заслуживают более строгого спроса за тот же проступок. B: начальник полиции, берущий взятку, виновен больше, чем тот, кто её даёт — тот же проступок, но с высокого поста спрос строже.",
+      "whyWrong": {
+        "A": "«одинаково для всех» — противоположно идее повышенного спроса",
+        "C": "роль примера для молодёжи — частная идея, не о большей вине/наказании",
+        "D": "противоположно: аргумент одобряет разный подход к разным людям",
+        "E": "смягчение для бедных — не тот принцип (об ответственности привилегированных)"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.27",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-40",
+      "type": "flaw",
+      "passage": "What is there in the universe that we know, or have good reason to believe, to possess consciousness? Humans, and perhaps certain other animals. What do they all have in common? They are living beings, made of flesh and blood. As far as we know, nothing else in the universe contains any consciousness at all. For all the mystery of consciousness, of exactly what it is, and of how and why it arises, there is one thing that is certain: it is a biological phenomenon. Any fears surrounding the possibility of so-called ‘artificial intelligence’ are therefore misplaced. If machines are not biological organisms, then they cannot have a mind. Do not expect man-made machines to be conscious – now or ever!",
+      "question": "Which one of the following best expresses the flaw in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It assumes that just because the only things we know to possess consciousness are biological organisms, they are the only things that could do."
+        },
+        {
+          "key": "B",
+          "text": "It draws a general conclusion about the properties of all naturally existing objects on the basis of merely a finite selection."
+        },
+        {
+          "key": "C",
+          "text": "It takes for granted that we understand exactly what it means to be conscious, when this is a vague and undefined term."
+        },
+        {
+          "key": "D",
+          "text": "It fails to consider the phenomenal speed with which new developments in technology are actually occurring."
+        },
+        {
+          "key": "E",
+          "text": "It ignores the possibility that some plants might possess a basic form of consciousness of their own."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Premise: все ИЗВЕСТНЫЕ нам носители сознания — биологические. Conclusion: сознание МОЖЕТ быть только у биологических существ, значит, у машин его не будет никогда. Скачок от «известно только» к «возможно только» — это flaw (A).",
+      "whyWrong": {
+        "B": "вывод не о «naturally existing objects», а о машинах",
+        "C": "автор как раз признаёт загадочность сознания",
+        "D": "скорость прогресса не отвечает на логическую ошибку",
+        "E": "растения — тоже биологические, это не противоречит выводу"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.27",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-41",
+      "type": "main_conclusion",
+      "passage": "Some readers think there is nothing to learn from historical fiction. Yet the historian and the writer of historical fiction can work in a way that is complementary. Historical novels can thus enrich our understanding of the past. History is a record of the past that is full of gaps. We mostly don’t know what was said or how people behaved when there was no one around to record what was going on. The historian’s trade is never simply about stockpiling facts. The novelist’s trade is never just about making things up. Those undocumented areas of history often force us to contemplate the most private, human moments, away from the public stage, and the blank spaces they leave are irresistible to a novelist.",
+      "question": "Which one of the following best expresses the main conclusion of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Most areas of history were never documented."
+        },
+        {
+          "key": "B",
+          "text": "We can never know exactly what happened in the past."
+        },
+        {
+          "key": "C",
+          "text": "Historical novels can add to our understanding of the past."
+        },
+        {
+          "key": "D",
+          "text": "Not everyone thinks we can learn something from historical fiction."
+        },
+        {
+          "key": "E",
+          "text": "The work of the historical novelist is not just about making things up."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Вывод стоит в начале и помечен словом «thus»: «Historical novels can thus enrich our understanding of the past». Остальной текст — причины: история полна пробелов, историк не просто копит факты, романист не просто выдумывает, пробелы привлекают романистов. C — перефразировка «enrich» → «add to».",
+      "whyWrong": {
+        "A": "слишком сильно (most) и это premise о пробелах",
+        "B": "искажение: текст говорит о пробелах, а не о полной непознаваемости",
+        "D": "противоположная позиция, с которой автор спорит",
+        "E": "premise в поддержку вывода"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.28",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-42",
+      "type": "problem_solving",
+      "passage": "On sports day at Thiska Academy points are awarded in each event as follows:\n\nwinner – 12 points\n2nd place – 8 points\n3rd place – 5 points\n4th place – 3 points\n5th place – 1 point\n\nEach student may enter no more than three events.",
+      "question": "What is the smallest points total that it is not possible for an individual student to score?",
+      "options": [
+        {
+          "key": "A",
+          "text": "22"
+        },
+        {
+          "key": "B",
+          "text": "26"
+        },
+        {
+          "key": "C",
+          "text": "30"
+        },
+        {
+          "key": "D",
+          "text": "33"
+        },
+        {
+          "key": "E",
+          "text": "37"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Сумма не более трёх чисел из {12, 8, 5, 3, 1} (можно 0, если не занял место). Проверяем до 25: 19 = 8+8+3, 20 = 12+8, 21 = 12+8+1, 22 = 12+5+5, 23 = 12+8+3, 24 = 12+12, 25 = 12+12+1 — всё возможно. 26: без 12 максимум 8+8+8 = 24; с одним 12 нужно 14 из двух чисел — нельзя (12+2, 8+6, 5+9…); с двумя 12 нужно 2 — нельзя. Значит, 26 — наименьшее невозможное.",
+      "whyWrong": {
+        "A": "22 = 12 + 5 + 5 — возможно",
+        "C": "30 тоже невозможно, но 26 меньше",
+        "D": "33 тоже невозможно, но 26 меньше",
+        "E": "37 > 36 (максимум), невозможно, но 26 меньше"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.28",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-43",
+      "type": "problem_solving",
+      "passage": "Every Christmas the most popular children’s toys become scarce. Many people turn to online auction sites to buy them instead. The table below shows the recommended retail price and the price that the listed toys have sold for online.",
+      "question": "How many of the toys above have increased in price by more than 100%?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "6"
+        },
+        {
+          "key": "E",
+          "text": "7"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Рост более чем на 100% ⇔ онлайн-цена строго больше удвоенной розничной. Проходят: Moshling (37.98 < 198.98), LeapPad (159.98 < 225), Doggie Doo (49.98 < 50.00), Fireman Sam (59.98 < 59.99), Sylvanian (159.90 < 192.29) — 5 шт. Ловушки: Monster High (2 × 29.99 = 59.98 — ровно 100%) и Lego Falcon (2 × 132.99 = 265.98 — ровно 100%), Vtech 159.98 > 150.99.",
+      "whyWrong": {
+        "A": "посчитаны только «очевидные» большие скачки",
+        "B": "пропущен один из пограничных случаев (Doggie Doo или Fireman Sam)",
+        "D": "засчитан случай ровно 100% (Monster High или Lego)",
+        "E": "засчитаны оба случая ровно 100% — но нужно «more than»"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-43.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.29",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-44",
+      "type": "problem_solving",
+      "passage": "A store sells a particular type of television. The graphs below show the number of these televisions sold per month and the total income from their sales per month, over a six-month period.\n\nThe price at which these televisions were sold was increased at the beginning of one of the six months.",
+      "question": "At the beginning of which month was the price increased?",
+      "options": [
+        {
+          "key": "A",
+          "text": "February"
+        },
+        {
+          "key": "B",
+          "text": "March"
+        },
+        {
+          "key": "C",
+          "text": "April"
+        },
+        {
+          "key": "D",
+          "text": "May"
+        },
+        {
+          "key": "E",
+          "text": "June"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Цена = доход / количество. Сравниваем форму графиков: в январе–марте доход пропорционален продажам с одним коэффициентом (Jan 2.5 → 1.5, Feb 4 → 2.4, Mar 2 → 1.2 делений, т.е. 0.6), а с апреля коэффициент выше (Apr 3.5 → 2.8, May 4.5 → 3.6, Jun 3.5 → 2.8, т.е. 0.8). Скачок цены — с начала апреля.",
+      "whyWrong": {
+        "A": "в феврале растут и продажи, и доход в той же пропорции — цена прежняя",
+        "B": "в марте падают оба показателя пропорционально",
+        "D": "в мае соотношение то же, что в апреле",
+        "E": "в июне соотношение то же, что в апреле"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-44.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.30",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-45",
+      "type": "drawing_conclusion",
+      "passage": "The UK is the most researched nation on Earth. Some £60 per head is spent each year on surveys, polls, consumer panels and questionnaires, more per capita than any other country, according to the Market Research Society. No wonder many Brits are suffering from survey fatigue and refuse to fill out questionnaires. This reluctance to participate is very likely to have contributed to incorrect polling predictions in several elections.",
+      "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Opinion polls in the UK are less accurate than in other countries."
+        },
+        {
+          "key": "B",
+          "text": "It is impossible to predict accurately how people will vote in a given election."
+        },
+        {
+          "key": "C",
+          "text": "Survey fatigue is the main reason why polling can give inaccurate predictions."
+        },
+        {
+          "key": "D",
+          "text": "More polling does not necessarily give a more accurate picture of popular opinion."
+        },
+        {
+          "key": "E",
+          "text": "To get an accurate picture of people’s voting intentions, we should not rely on use of a questionnaire."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Цепочка: в UK больше всего опросов → усталость от опросов → люди отказываются участвовать → это, вероятно, способствовало ошибочным прогнозам. Значит, большее количество опросов может даже ухудшать точность — «не обязательно» даёт более точную картину (D). Формулировка осторожная и соответствует тексту.",
+      "whyWrong": {
+        "A": "сравнения точности с другими странами в тексте нет",
+        "B": "слишком сильно (impossible)",
+        "C": "«main reason» — текст говорит лишь «contributed»",
+        "E": "слишком сильно: текст не требует отказаться от анкет"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.31",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-46",
+      "type": "problem_solving",
+      "passage": "My dog’s coat had been looking dull, so I bought some conditioning tablets. The pet shop stocks these in boxes of 300 tablets, and for a dog the size of mine the recommendation (which I have followed) is 6 tablets per day.\n\nNow, several months later, his coat is much shinier. Opening a new box of tablets today, I have decided to reduce his dosage. I shall just give him 6 tablets per day, twice a week, and on the remaining days each week he can have 4 tablets each day.",
+      "question": "What is the maximum number of extra days that this box of conditioning tablets will now last?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 days"
+        },
+        {
+          "key": "B",
+          "text": "15 days"
+        },
+        {
+          "key": "C",
+          "text": "16 days"
+        },
+        {
+          "key": "D",
+          "text": "24 days"
+        },
+        {
+          "key": "E",
+          "text": "25 days"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Раньше: 300 / 6 = 50 дней. Теперь в неделю 2 × 6 + 5 × 4 = 32 таблетки. 9 недель = 63 дня = 288 таблеток, остаётся 12. Максимум получится, если оставшиеся дни — «четырёхтаблеточные»: 12 / 4 = 3 дня → 66 дней. (67 дней потребовали бы минимум 288 + 16 = 304 > 300.) Дополнительно: 66 − 50 = 16 дней.",
+      "whyWrong": {
+        "A": "ошибка в недельной норме",
+        "B": "по среднему 32/7 ≈ 4.57 в день → 65 дней; не учли, что выгоднее закончить «четырёхтаблеточными» днями",
+        "D": "ошибка в подсчёте полных недель или остатка",
+        "E": "все дни по 4 таблетки: 300/4 = 75 → 25 — но 2 дня в неделю по 6"
+      },
+      "difficulty": 3,
+      "source": "tsa-oxford-2020-section-1.pdf p.31",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-47",
+      "type": "assumption",
+      "passage": "The UK private security industry employs half a million people in a range of roles, including supervising public events, guarding cash in transport, and assisting police in surveillance work. Some government officials are pushing for the legal regulation of such work to be moved out of government agency control and placed in the hands of the private security companies themselves. According to these officials, self-regulation is justified on economic grounds and because of the sector’s ‘willingness to … be more accountable for its own actions’. The foolishness of this argument is breathtaking. The power entrusted to these workers over valuable property – not to mention the safety of people – means that there’s a fundamental need for monitoring and oversight of standards of conduct by an impartial, trustworthy source.",
+      "question": "Which one of the following is an underlying assumption of the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The UK private security industry is likely to continue to grow rapidly in the near future."
+        },
+        {
+          "key": "B",
+          "text": "Self-regulation of an industry is an unwise approach regardless of the sector concerned."
+        },
+        {
+          "key": "C",
+          "text": "By government standards, the current regulatory system for the UK private security sector is economically efficient."
+        },
+        {
+          "key": "D",
+          "text": "Many companies in the UK private security industry have a poor record when it comes to issues of professional misconduct or corruption."
+        },
+        {
+          "key": "E",
+          "text": "The government agency staff are less susceptible to corrupt or unfair practices when regulating the workers than are those at the private security companies."
+        }
+      ],
+      "answer": "E",
+      "explanation": "Conclusion: передавать регулирование самим частным охранным компаниям — глупо. Premise: нужен надзор со стороны беспристрастного, надёжного источника. Скрытый шаг: государственное агентство более беспристрастно и надёжно, чем сами компании (E). Negation: если агентство не лучше компаний, довод против саморегулирования пропадает.",
+      "whyWrong": {
+        "A": "рост отрасли не нужен для вывода",
+        "B": "слишком сильно: аргумент только про эту отрасль",
+        "C": "экономическую эффективность автор не обсуждает",
+        "D": "плохая репутация компаний не требуется — достаточно, что они не беспристрастны"
+      },
+      "difficulty": 2,
+      "source": "tsa-oxford-2020-section-1.pdf p.32",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-48",
+      "type": "problem_solving",
+      "passage": "Trains run regularly between Ayton and Exbay, stopping at Beetown, Chalton and Deeford, according to the following timetable.\n\nGeorge lives a 14-minute walk away from Beetown station. He is going to the cinema in Exbay to watch a film that starts at 19:20. It will take him five minutes to walk from the station at Exbay to the cinema. George wants to make sure that he will miss no more than the first five minutes of the film.",
+      "question": "What is the latest time George should leave home?",
+      "options": [
+        {
+          "key": "A",
+          "text": "17:36"
+        },
+        {
+          "key": "B",
+          "text": "17:51"
+        },
+        {
+          "key": "C",
+          "text": "18:05"
+        },
+        {
+          "key": "D",
+          "text": "18:19"
+        },
+        {
+          "key": "E",
+          "text": "18:31"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Пропустить ≤ 5 мин → быть в кинотеатре до 19:25 → на станции Exbay до 19:20. Поезда прибывают в Exbay в 8:02 + 40k: …, 18:02, 18:42, 19:22. 19:22 — уже поздно, значит поезд, прибывающий в 18:42. От Beetown до Exbay 37 мин → отправление из Beetown в 18:05. Минус 14 мин ходьбы → выйти из дома в 17:51.",
+      "whyWrong": {
+        "A": "на поезд раньше (прибытие 18:02) — не самое позднее",
+        "C": "время отправления поезда, без учёта 14 мин ходьбы",
+        "D": "неверно отсчитано по расписанию — такого отправления из Beetown минус 14 мин нет",
+        "E": "для поезда, прибывающего в 19:22 — опоздание больше 5 минут"
+      },
+      "difficulty": 2,
+      "image": "img/tsa-2020-48.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.32",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-49",
+      "type": "principle",
+      "passage": "One often hears that this or that action is justified or unjustified morally on the grounds that it is ‘natural’ or ‘unnatural’. To say that something is ‘natural’ is really just to say that this is how things happen to be. Yet just because something happens to be the case, it doesn’t mean that it ought to be the case. After all, there are plenty of things in life that are natural – for instance illness and disease, droughts and earthquakes; even emotions such as aggression, jealousy, anger and a desire for revenge. This does not mean that they are to be encouraged or welcomed. To say of something that it is natural, or unnatural, is not to provide anything by way of moral justification.",
+      "question": "Which one of the following illustrates the principle used in the above argument?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The fact that human beings have a tendency to be competitive does not mean that this should be encouraged in schools."
+        },
+        {
+          "key": "B",
+          "text": "The fact that someone believes that human beings ought always to behave ethically does not mean that they actually will."
+        },
+        {
+          "key": "C",
+          "text": "The fact that some countries have laws protecting freedom of speech does not mean that all countries should."
+        },
+        {
+          "key": "D",
+          "text": "The fact that some things in life are clearly unpleasant does not mean that life itself is not worth living."
+        },
+        {
+          "key": "E",
+          "text": "The fact that someone thinks a particular person is not to be trusted does not mean that the person in question is indeed untrustworthy."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Принцип: из того, что нечто естественно (так есть), не следует, что так должно быть и это надо поощрять (is ≠ ought). A: естественная склонность людей к соперничеству не означает, что её надо поощрять в школах — точное применение.",
+      "whyWrong": {
+        "B": "обратное направление: из «должно» не следует «есть»",
+        "C": "речь о законах некоторых стран, а не о естественности; другой переход «some → all»",
+        "D": "оценка жизни в целом по её частям — другая идея",
+        "E": "мнение ≠ факт — не про «естественно ≠ правильно»"
+      },
+      "difficulty": 1,
+      "source": "tsa-oxford-2020-section-1.pdf p.33",
+      "confidence": "high"
+    },
+    {
+      "id": "tsa-2020-50",
+      "type": "problem_solving",
+      "passage": "The table below shows the medal count by the top five teams in a recent Mini Olympics.\n\nEach team calculated the proportion of their medals that were gold.",
+      "question": "Which one of the following charts, with appropriate labelling, shows this proportion for each of the five teams?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chart A"
+        },
+        {
+          "key": "B",
+          "text": "Chart B"
+        },
+        {
+          "key": "C",
+          "text": "Chart C"
+        },
+        {
+          "key": "D",
+          "text": "Chart D"
+        },
+        {
+          "key": "E",
+          "text": "Chart E"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Доля золота = золото / все медали: Amber 8/21 ≈ 0.38, Emerald 5/21 ≈ 0.24, Garnet 6/22 ≈ 0.27, Jade 6/16 = 0.375, Sapphire 11/28 ≈ 0.39. Порядок: Sapphire ≳ Amber ≳ Jade > Garnet > Emerald, причём Emerald ≈ 0.6 от Sapphire. D совпадает (шкала от 0 с шагом 0.1). B — это просто число золотых, C — общее число медалей, в A Garnet ниже Emerald, E — отношение золота к остальным медалям (Emerald там ≈ 0.45–0.5 от Sapphire, слишком низко).",
+      "whyWrong": {
+        "A": "Garnet ниже Emerald, хотя 0.27 > 0.24",
+        "B": "это количество золотых медалей (Garnet = Jade = 6), а не доля",
+        "C": "это общее число медалей (Jade самая низкая — 16)",
+        "E": "пропорции не те: похоже на «золото / не-золото»; Emerald слишком низко относительно Sapphire"
+      },
+      "difficulty": 3,
+      "image": "img/tsa-2020-50.png",
+      "source": "tsa-oxford-2020-section-1.pdf p.34",
+      "confidence": "medium"
+    }
+  ]
+}

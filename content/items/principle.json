@@ -1,0 +1,743 @@
+[
+  {
+    "id": "pr-01",
+    "type": "principle",
+    "passage": "Every motorist pays the same amount for road tax, regardless of how much they use the roads: someone who covers as little as 1 000 miles pays the same as someone who covers 20 000. This is unfair. Road tax should be scrapped and the money raised by an increase in the tax on car fuel. Making this change would ensure that those who use the roads more would pay more. This would not only be a fairer system, but could also bring in more revenue.",
+    "question": "Which of the following best illustrates the principle underlying the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People should receive free medical treatment only if they cannot afford to pay for it."
+      },
+      {
+        "key": "B",
+        "text": "People who travel to work every day by train should pay a lower fare than those who travel only occasionally."
+      },
+      {
+        "key": "C",
+        "text": "People who earn more than double the average wage should be made to pay much higher charges for dental treatment."
+      },
+      {
+        "key": "D",
+        "text": "Television channels should be paid for by subscription so that only those people who watch them should be made to pay."
+      },
+      {
+        "key": "E",
+        "text": "Telephone charges should be higher for business customers than for domestic customers because they are using the system only to make money."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Убираем детали (дороги, топливо) → принцип: платить должен тот, кто пользуется, и пропорционально использованию. D применяет это к другой теме: за ТВ-канал платят только те, кто его смотрит.",
+    "whyWrong": {
+      "A": "Принцип «по возможности платить» (по доходу), а не по использованию.",
+      "B": "Наоборот: кто пользуется больше — платит меньше.",
+      "C": "Плата по доходу, а не по использованию.",
+      "E": "Плата по цели использования (бизнес), а не по объёму."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 01.54.36.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-02",
+    "type": "principle",
+    "passage": "The treatment of unauthorised immigrants by many countries is often cruel and lacking in compassion. Even refugees from war-torn or famine-stricken regions can find themselves imprisoned on arrival or deported back to the place they have fled. It is a terrible decision to have to take, but if we make an exception to the law for one person, we ought to make the same exception for everyone. If some illegal entrants were allowed to stay, others would have to be treated equally, and no country - especially one that is already overpopulated - could physically accommodate the numbers that would then follow. The regulations have to be enforced rigidly, even if this means turning away people in great need.",
+    "question": "Which of the following best illustrates the principle underlying the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Because of fire regulations, the number of people attending the concert will have to be strictly limited."
+      },
+      {
+        "key": "B",
+        "text": "Growing urban traffic congestion means that in the future the numbers of cars entering some city centres will have to be restricted."
+      },
+      {
+        "key": "C",
+        "text": "All shop-lifters must be prosecuted because if one is let off others would rightly expect the same leniency."
+      },
+      {
+        "key": "D",
+        "text": "There is no one rule that can be applied for all prisoners seeking parole: every case is different and should be decided on its merits."
+      },
+      {
+        "key": "E",
+        "text": "If there are not enough hospital places for all those who need them, the most urgent ones must be treated first even if others have waited a long time."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ключевая мораль: если сделать исключение для одного, придётся делать его для всех — поэтому правило нужно применять жёстко, без исключений. C — тот же механизм на другой теме: если отпустить одного магазинного вора, остальные справедливо ждут того же, значит преследовать всех.",
+    "whyWrong": {
+      "A": "Ограничение по вместимости, нет идеи «исключение для одного → для всех».",
+      "B": "Прогноз ограничения из-за пробок, нет логики исключений.",
+      "D": "Противоположный принцип: каждый случай решать отдельно.",
+      "E": "Принцип приоритета по срочности, а не равного применения правила."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 01.54.59.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-03",
+    "type": "principle",
+    "passage": "There has been a choral singing boom. Three hundred thousand more people sing in choirs than play amateur football, yet football receives £30 million from the government every year compared to £1 million for choirs. It is only fair that a substantial increase in funding is made that reflects the numbers of participants and thus treats choral singers fairly. The benefits for those who sing in a choir are comparable to those who play football: increased lung capacity, better posture, improvements to the immune system, and a general sense of well-being. A choir also fosters teamwork, where there is cooperation, determination, discipline and imagination, drawing the best from every individual involved and creating something much greater than the sum of its parts.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The better-off countries have to tackle poverty in our world when we still have over a billion people living on less than a dollar a day."
+      },
+      {
+        "key": "B",
+        "text": "Audience figures at regional theatres are now greater than in the capital, so they deserve an increased share of the financial aid set aside for the arts."
+      },
+      {
+        "key": "C",
+        "text": "The proportion of people needing treatment for mental health issues has increased by 25% in a decade and more funding is needed to deal with this crisis."
+      },
+      {
+        "key": "D",
+        "text": "If citizens are able to raise a large amount of money towards a community sports centre, then the local council should show good faith by matching that amount."
+      },
+      {
+        "key": "E",
+        "text": "Our arts sector continues to generate an increasing share of national income, so we need to keep building on this success by encouraging the next generation of young actors, musicians, and other artists."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Принцип: финансирование должно справедливо отражать число участников — у кого участников больше, тот заслуживает большую долю. B: в региональных театрах зрителей больше, чем в столице, значит им положена большая доля помощи. Тот же механизм сравнения двух групп по численности.",
+    "whyWrong": {
+      "A": "Помощь по нужде (бедность), а не пропорционально числу участников.",
+      "C": "Рост потребности → больше денег, но нет сравнения групп и справедливой доли.",
+      "D": "Принцип «удвоить собранное гражданами», не по числу участников.",
+      "E": "Поддержка успешного сектора ради дохода, не справедливое распределение по численности."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.44.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-04",
+    "type": "principle",
+    "passage": "Some property developers have discovered that designing energy-efficient buildings can provide them with a 'green premium'. The government-backed Energy Star programme has been designed to identify and promote products that reduce greenhouse gas emissions. Researchers found that the positive impact on the selling prices of 'green buildings' was around 16%. The value of rents was also significantly enhanced by the Energy Star label. If taking advantage of the green premium to increase a company's profits has positive consequences for the environment, then it is all to the good. Outcomes are all that matter, contrary to the view of many green campaigners that, unless a policy is motivated purely by environmental concern, there is no virtue in it.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unless a firm makes fair pay and good conditions a top priority for its workers, it cannot be judged a good employer."
+      },
+      {
+        "key": "B",
+        "text": "Awards should only be given to individuals or organisations that intentionally put the good of others before their own advantage."
+      },
+      {
+        "key": "C",
+        "text": "Reductions in expenditure on some public services should be welcomed if the result is more money for schools and hospitals."
+      },
+      {
+        "key": "D",
+        "text": "Research into drugs that maximise the profits of the big pharmaceutical companies is desirable if the result is that more lives are saved."
+      },
+      {
+        "key": "E",
+        "text": "Longer prison sentences should be imposed on the criminal minority for the benefits of the large majority of citizens who are law-abiding."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Принцип: важен только результат, а не мотив — погоня за прибылью хороша, если даёт пользу обществу. D повторяет механизм: исследования ради прибыли фармкомпаний желательны, если спасают жизни (мотив — прибыль, результат — польза).",
+    "whyWrong": {
+      "A": "Противоположный принцип: важны намерения/приоритеты, а не результат.",
+      "B": "Противоположный: награда только за бескорыстные намерения.",
+      "C": "Результат важен, но нет элемента «корыстный мотив не мешает» — это просто перераспределение бюджета.",
+      "E": "Утилитаризм «польза большинству за счёт меньшинства», нет связи прибыль → общественная польза."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.50.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-05",
+    "type": "principle",
+    "passage": "If the captain of a national team commits any kind of crime, he or she is likely to be dropped, heavily fined by the sport's governing body, or barred from future competition. This is on top of any punishment handed down by the courts. Senior politicians, doctors, judges or head teachers who offend also find themselves barred from their professions, with little or no chance of regaining their hard-earned status after serving their sentence. There is nothing unjust in this, although it is effectively a double punishment for a single offence. Privileged people must understand that with rewards come responsibilities, including the responsibility to behave in a more exemplary way than those in ordinary walks of life.",
+    "question": "Which one of the following illustrates the principle underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A crime is a crime whoever commits it, and no exceptions should be made for highly placed people."
+      },
+      {
+        "key": "B",
+        "text": "A police chief who accepts a bribe deserves more blame than the criminal who offers the bribe."
+      },
+      {
+        "key": "C",
+        "text": "Leading sports personalities should understand that they are role models for young people."
+      },
+      {
+        "key": "D",
+        "text": "It is wrong to use the law to make an example of some people but not others."
+      },
+      {
+        "key": "E",
+        "text": "People on low incomes who commit offences should have reduced sentences."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Принцип: с привилегиями приходит ответственность — к людям высокого положения справедливо относиться строже за тот же проступок. B: начальник полиции, взявший взятку, заслуживает больше порицания, чем тот, кто её дал, — человек на ответственной позиции отвечает строже.",
+    "whyWrong": {
+      "A": "Противоположно: «преступление одно для всех» — равное отношение, а не строже к привилегированным.",
+      "C": "Про роль примера для молодёжи, а не про более строгую ответственность/наказание.",
+      "D": "Против выборочной строгости — противоречит аргументу.",
+      "E": "Про смягчение для бедных; в аргументе речь о дополнительной ответственности привилегированных, а не о скидках остальным."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.55.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-06",
+    "type": "principle",
+    "passage": "One often hears that this or that action is justified or unjustified morally on the grounds that it is 'natural' or 'unnatural'. To say that something is 'natural' is really just to say that this is how things happen to be. Yet just because something happens to be the case, it doesn't mean that it ought to be the case. After all, there are plenty of things in life that are natural - for instance illness and disease, droughts and earthquakes; even emotions such as aggression, jealousy, anger and a desire for revenge. This does not mean that they are to be encouraged or welcomed. To say of something that it is natural, or unnatural, is not to provide anything by way of moral justification.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The fact that human beings have a tendency to be competitive does not mean that this should be encouraged in schools."
+      },
+      {
+        "key": "B",
+        "text": "The fact that someone believes that human beings ought always to behave ethically does not mean that they actually will."
+      },
+      {
+        "key": "C",
+        "text": "The fact that some countries have laws protecting freedom of speech does not mean that all countries should."
+      },
+      {
+        "key": "D",
+        "text": "The fact that some things in life are clearly unpleasant does not mean that life itself is not worth living."
+      },
+      {
+        "key": "E",
+        "text": "The fact that someone thinks a particular person is not to be trusted does not mean that the person in question is indeed untrustworthy."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Принцип: из того, что что-то естественно (так есть), не следует, что так должно быть / это надо поощрять (is ≠ ought). A: склонность людей к соперничеству (природная черта) не значит, что её нужно поощрять в школах — точное применение.",
+    "whyWrong": {
+      "B": "Обратное направление: из «должно» не следует «будет».",
+      "C": "Речь о практике некоторых стран, а не о «естественности» как оправдании.",
+      "D": "Из «неприятных вещей» не следует оценка всей жизни — другая логика (часть/целое).",
+      "E": "Из мнения не следует факт — про знание, а не про мораль и естественность."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.59.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-07",
+    "type": "principle",
+    "passage": "It's common for people to agree in principle to socially useful projects such as the opening of centres for people with serious mental health problems. However, if the project is planned for the area where they live, they tend to object and suggest that alternative locations would be preferable. While they approve of the general idea of such projects, they won't tolerate any negative effects on their own lives. We really don't want to go back to outdated practices of housing people with mental health problems in remote areas with no contact with the general population. So we have to accept that these projects can only work if we live near, and interact with, the people they are designed to help. Practise what you preach!",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People who think sport has been tainted by bribery and performance-enhancing drugs should not buy tickets to sporting events."
+      },
+      {
+        "key": "B",
+        "text": "People who think more money should be spent on the health service should not complain when their income tax is increased to fund it."
+      },
+      {
+        "key": "C",
+        "text": "Parents who think too much 'screen time' is bad for young children should not buy them so many electronic gadgets."
+      },
+      {
+        "key": "D",
+        "text": "People who choose to be vegetarians should seek to persuade others not to eat meat or fish."
+      },
+      {
+        "key": "E",
+        "text": "People who have benefitted from grants or bursaries for university education should lobby for others to have the same advantages."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Принцип: если поддерживаешь полезный для общества проект, прими и его издержки для себя лично (practise what you preach). B: хочешь больше денег на здравоохранение — не жалуйся, когда ради этого поднимают твой налог. Поддержка идеи + личная цена.",
+    "whyWrong": {
+      "A": "Последовательность поступков, но речь о бойкоте того, что осуждаешь, а не о принятии личной цены общественно полезного проекта.",
+      "C": "Тоже «последовательность», но нет поддержки общественного проекта и личных издержек от него.",
+      "D": "Про убеждение других, а не про принятие издержек для себя.",
+      "E": "Про помощь другим получить ту же выгоду, нет личной цены."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.16.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-08",
+    "type": "principle",
+    "passage": "Costs of health care in the UK are shared through taxation, but some of those who can afford to pay for a higher standard of care choose to do so. Some think it is immoral for rich people to receive better health care simply because they can afford to pay for it. But the whole point of money is to enable those who have it to improve the quality of life of themselves and their families. If money did not offer such advantages, it would not motivate people to develop their skills or to work harder in order to earn more. Since people are morally entitled to use their money to buy advantages for themselves and their loved ones, there can be no objection to private medicine.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People who have been born rich should not waste their inherited wealth in gambling, self-indulgence and extravagant living."
+      },
+      {
+        "key": "B",
+        "text": "It is a good thing for people from rich countries to take foreign holidays, because the income generated by tourism benefits the local economy."
+      },
+      {
+        "key": "C",
+        "text": "People who are born talented are under a moral obligation to develop their talents and to apply them energetically for the good of humanity."
+      },
+      {
+        "key": "D",
+        "text": "Rich people should give away some of their wealth to benefit those less fortunate than themselves."
+      },
+      {
+        "key": "E",
+        "text": "Inheritance tax should be set at a fairly low rate so that the children of rich parents inherit enough money to make a substantial difference to their lives."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Принцип: люди морально вправе тратить свои деньги, чтобы получить преимущества для себя и своих близких. E: низкий налог на наследство, чтобы дети богатых получили ощутимое преимущество — деньги работают на благо своей семьи.",
+    "whyWrong": {
+      "A": "Про то, как НЕ надо тратить деньги, а не право покупать преимущества близким.",
+      "B": "Оправдание через пользу для чужой экономики, а не через право на преимущества для своих.",
+      "C": "Про талант и долг перед человечеством, не про деньги для семьи.",
+      "D": "Противоположный принцип: отдавать деньги другим."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.26.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-09",
+    "type": "principle",
+    "passage": "The plethora of house-buying and relocation programmes on television these days may well stimulate an interest in lovely properties, but they are a bad thing because at the same time they make viewers who could never afford the houses shown feel both envious and worthless.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People who watch house-buying programmes do not tend to have nice houses themselves."
+      },
+      {
+        "key": "B",
+        "text": "Seeing others enjoy luxuries that they have not got can motivate people to work harder to earn enough to support the same lifestyle."
+      },
+      {
+        "key": "C",
+        "text": "The public thinks a celebrity lifestyle must be great, but most celebrities are constantly worried about dropping out of the public eye."
+      },
+      {
+        "key": "D",
+        "text": "It is said that renting property is throwing money away, but so much of what one pays monthly on a mortgage goes on interest anyway that many people find it better to rent rather than buy."
+      },
+      {
+        "key": "E",
+        "text": "Magazines that show images of men and women who seem perfect are largely to blame for our discontent and for the increase in eating disorders among young people."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Принцип: медиа, показывающие недостижимый идеал, вредны, потому что вызывают у людей зависть и чувство собственной неполноценности. E: журналы с «идеальными» людьми виноваты в недовольстве собой и расстройствах питания — тот же моральный механизм на другой теме (аналогия, а не пересказ).",
+    "whyWrong": {
+      "A": "Факт о зрителях, а не принцип; к тому же про ту же тему — пересказ.",
+      "B": "Противоположный эффект: чужая роскошь мотивирует.",
+      "C": "Про скрытые минусы жизни знаменитостей, а не про вред для зрителя.",
+      "D": "Финансовое сравнение аренды и ипотеки — вне принципа."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-10",
+    "type": "principle",
+    "passage": "It has emerged that prisoners have helped to maintain one of Britain's busiest railway lines. Inmates from an open prison have worked night-shifts on the main line from London to Glasgow. This is the same line where a train left the tracks earlier this year, killing one person and injuring several others. It is all very well to have offenders being rehabilitated through work but what appears to be happening here is that rail contractors are cynically using prisoners as cheap labour. This is unacceptable, not just for safety reasons - important as they are - but because ultimately it is an infringement of workers' rights. If these prisoners are being paid less, or treated differently from regular workers, the practice must stop once and for all.",
+    "question": "Which one of the following expresses the general principle that underlies the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Labour is labour and should have the same value whoever is performing it."
+      },
+      {
+        "key": "B",
+        "text": "Public safety issues must always be given priority over economic advantages."
+      },
+      {
+        "key": "C",
+        "text": "Rehabilitation should be for the prisoner's benefit, not the employer's."
+      },
+      {
+        "key": "D",
+        "text": "Prisoners who are given work should not take jobs away from other workers."
+      },
+      {
+        "key": "E",
+        "text": "Maintenance of public services should be in the hands of skilled professionals only."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Тип Identify. Ключевая оценка: если заключённым платят меньше или обращаются с ними иначе, чем с обычными рабочими, — это нарушение прав работников. Убираем детали (тюрьма, железная дорога) → труд есть труд и должен цениться одинаково, кто бы его ни выполнял. Это A.",
+    "whyWrong": {
+      "B": "Безопасность названа второстепенной причиной («not just for safety reasons»), главное — права работников.",
+      "C": "Цель реабилитации — не то, на чём строится вывод; автор возражает против неравной оплаты.",
+      "D": "Отнятие рабочих мест у других не обсуждается — вне текста.",
+      "E": "Квалификация работников не обсуждается — вне текста."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.58.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-11",
+    "type": "principle",
+    "passage": "A huge number of people have taken up cycling in recent years, and this is a welcome development. But if cycling helmets were made compulsory, it would deter people from cycling. There is risk in everything. And there is also such a thing as personal responsibility. It is not the role of the government to stop people from harming themselves. Forcing cyclists to wear helmets is undue state interference in personal choices.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alcoholics should not receive publicly funded treatment for their addiction because it is too expensive."
+      },
+      {
+        "key": "B",
+        "text": "Recreational drugs should be legalised."
+      },
+      {
+        "key": "C",
+        "text": "Professional cyclists should promote the wearing of helmets."
+      },
+      {
+        "key": "D",
+        "text": "The government should combat cyberbullying by passing appropriate legislation."
+      },
+      {
+        "key": "E",
+        "text": "It is right for parents to be fined if their children are absent from school without permission."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Принцип: государство не должно запрещать людям вредить самим себе — это вопрос личного выбора и ответственности. B: легализовать рекреационные наркотики — тот же механизм: вред в основном самому себе, значит государство не должно запрещать.",
+    "whyWrong": {
+      "A": "Аргумент о стоимости лечения, а не о свободе личного выбора.",
+      "C": "Про пропаганду шлемов — не про невмешательство государства.",
+      "D": "Противоположно: призыв к вмешательству государства (и вред другим, а не себе).",
+      "E": "Противоположно: государство наказывает за личный выбор."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.09.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-12",
+    "type": "principle",
+    "passage": "In a situation where every course of action is immoral, there still remains the ability to act for the greatest good for the greatest number. Therefore, the outsiders ought to be eliminated at the least possible cost and with the least possible delay. I am sorry to arrive at that conclusion, but it is the right step.",
+    "question": "Which one of the following best illustrates the principle contained in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The swiftest and cheapest option is often the least immoral action."
+      },
+      {
+        "key": "B",
+        "text": "The action that harms the least number of people is the best possible action."
+      },
+      {
+        "key": "C",
+        "text": "Where all options are immoral, it is necessary to consider cost and speed."
+      },
+      {
+        "key": "D",
+        "text": "An action cannot be considered totally immoral if it is the right action."
+      },
+      {
+        "key": "E",
+        "text": "An action cannot be considered totally immoral if it is done for the greater good."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Ключевая мораль: когда все варианты аморальны, правильный шаг — тот, что даёт наибольшее благо наибольшему числу людей (то есть причиняет вред наименьшему числу). Убираем детали («outsiders», «cost and delay») → B: лучшее действие — то, что вредит наименьшему числу людей.",
+    "whyWrong": {
+      "A": "Скорость и цена — детали применения в выводе, а не сам принцип; плюс «often» не из текста.",
+      "C": "Опять превращает детали вывода (cost, speed) в принцип, теряя идею «блага для большинства».",
+      "D": "Автор не говорит, что действие не аморально: «every course of action is immoral», но оно всё равно right.",
+      "E": "Противоречит тексту: автор признаёт действие аморальным, а не «не totally immoral»."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.14.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "pr-13",
+    "type": "principle",
+    "passage": "It is both morally and economically wrong for the Government to give implicit approval to an employment system that lands the state with a huge bill to top up the incomes of the lowest earners. The holes in millions of pay cheques are being plugged by in-work support to the tune of £4 bn a year. But why aren't those who are profiting from their workers paying up? Why is the Government having to subsidise businesses who don't pay their employees enough to live on? It is a question we need to answer and act on - fast. The cost of living is rising but wages are not. In the rush for profit, and for high pay at the top, too many companies have forgotten the basic moral imperative that employees be paid enough to live on.",
+    "question": "Which one of the following is the best statement of the principle underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The Government is responsible for the employment system that leaves holes in millions of pay cheques."
+      },
+      {
+        "key": "B",
+        "text": "It is morally wrong of the Government to assist people on low incomes."
+      },
+      {
+        "key": "C",
+        "text": "High pay at the top end is responsible for low wages at the bottom end of the employment ladder."
+      },
+      {
+        "key": "D",
+        "text": "All pay should increase each year at the same rate as the cost of living."
+      },
+      {
+        "key": "E",
+        "text": "Every worker should be paid at least a living wage by those who profit from their work."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Тип Identify. Ключевая оценка: «basic moral imperative that employees be paid enough to live on» + платить должны те, кто получает прибыль от их труда, а не государство. Обобщаем → E: каждый работник должен получать как минимум прожиточный минимум от тех, кто получает прибыль от его труда.",
+    "whyWrong": {
+      "A": "Частное утверждение о правительстве, а не общее моральное правило.",
+      "B": "Искажение: автор против того, чтобы государство субсидировало бизнес, а не против помощи бедным.",
+      "C": "Причинное утверждение (факт), а не принцип.",
+      "D": "Слишком сильно и мимо: «все зарплаты» и «по инфляции» — в тексте речь о минимуме на жизнь."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.24.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-14",
+    "type": "principle",
+    "passage": "Inhabitants of towns and roads with odd names often complain that property values are lower and that they face embarrassment when describing where they live. People have a right to decide as a community what is in the best interests of that community and, therefore, local residents should have the right to rename their town or road if they wish.",
+    "question": "Which one of the following illustrates the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Residents of an area, not central government agencies, should be able to decide where new school buildings are located."
+      },
+      {
+        "key": "B",
+        "text": "Town planning needs to be conducted by outside agencies to avoid neglecting the interests of all groups."
+      },
+      {
+        "key": "C",
+        "text": "Mayors should be elected only on the basis of their abilities, not how long they have lived in an area."
+      },
+      {
+        "key": "D",
+        "text": "People who have only recently moved to an area should not expect to be part of the local community."
+      },
+      {
+        "key": "E",
+        "text": "School pupils should obey the rules set by the headteacher and staff."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Принцип: сообщество вправе само решать, что в его интересах. A: жители, а не центральное правительство, решают, где строить новые школы — то же право местного сообщества на решение о своих делах.",
+    "whyWrong": {
+      "B": "Противоположно: решать должны внешние агентства.",
+      "C": "Про критерии выбора мэра, а не про право сообщества решать.",
+      "D": "Про членство в сообществе, а не про право решать.",
+      "E": "Подчинение правилам, установленным сверху, — противоположный механизм."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.46.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-15",
+    "type": "principle",
+    "passage": "Legislation is needed in order to prevent the abuse of genetic testing by insurance companies. New genetic tests may reveal how likely an individual is to suffer from certain debilitating or fatal conditions in later life. Without legislation, insurance companies might make such tests compulsory and make those at risk pay more for insurance. This would be unfair. We do not choose our genes; we are born with them. People should not be penalised for things over which they have no control.",
+    "question": "Which one of the following best illustrates the principle underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kylie did not deliberately get her accounts wrong, but she should pay the fine anyway. She should have made sure the accounts were right."
+      },
+      {
+        "key": "B",
+        "text": "Some people have lost everything in the flood. Their insurance companies are responsible for their losses. Therefore the Government should not help out."
+      },
+      {
+        "key": "C",
+        "text": "Philip should not receive any help paying his debts, however sorry one may be for him. He knew in advance that his business venture was very risky."
+      },
+      {
+        "key": "D",
+        "text": "Late payment normally incurs a fine. But Jamuna's payment was held up because postal workers were on strike, so she should not be made to pay the fine."
+      },
+      {
+        "key": "E",
+        "text": "Three people were not properly informed of possible financial losses when they joined the scheme. Their financial advisors should lose their professional licences."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Принцип прямо в последней фразе: людей нельзя наказывать за то, что они не контролируют. D: оплата опоздала из-за забастовки почты — Джамуна не могла на это повлиять, значит штрафовать её нельзя.",
+    "whyWrong": {
+      "A": "Противоположно: наказать, хотя ошибка не нарочная (и она могла её проконтролировать).",
+      "B": "Про распределение ответственности между страховщиком и государством, не про наказание.",
+      "C": "Риск был под его контролем (знал заранее) — обратный случай.",
+      "E": "Наказание консультантов за их собственную вину — то, что они контролировали."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.05.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-16",
+    "type": "principle",
+    "passage": "We do not pay a fixed amount for electricity, gas or telephone calls irrespective of how much we use. How is it then that some people are still expected to do so in the case of water? People who use relatively little water should no longer be required to subsidise those who use a great deal. Water meters should therefore be introduced in all regions as soon as it is feasible to do so.",
+    "question": "Which one of the following best illustrates the principle underlying the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Our town is providing a series of recycling banks so that residents who wish to recycle household waste can do so."
+      },
+      {
+        "key": "B",
+        "text": "When we eat out as a group we divide the bill by the number of people dining."
+      },
+      {
+        "key": "C",
+        "text": "The government is paying compensation to house owners whose properties were damaged in the floods."
+      },
+      {
+        "key": "D",
+        "text": "The new road is going to be financed by a toll system rather than out of taxation."
+      },
+      {
+        "key": "E",
+        "text": "People who have difficulty paying the annual television licence fee may pay in monthly instalments."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Принцип: платить нужно по мере использования; те, кто пользуется мало, не должны субсидировать тех, кто пользуется много. D: дорогу финансируют через плату за проезд (платит тот, кто ездит), а не из общих налогов.",
+    "whyWrong": {
+      "A": "Про возможность переработки, а не про оплату по использованию.",
+      "B": "Противоположно: счёт делят поровну независимо от того, кто сколько съел.",
+      "C": "Компенсация пострадавшим, не оплата по использованию.",
+      "E": "Про рассрочку платежа, сумма та же — не по использованию."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.17.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-17",
+    "type": "principle",
+    "passage": "Launched in January 2008 as part of the U.S. administration's response to the looming financial crisis, the creation of the Council of Financial Literacy, though not without merit, is not necessarily the best way to approach things, especially in regard to the meltdown of subprime mortgages. It's certainly true that many subprime mortgages were given to borrowers who may not have understood the risks. Often borrowers did not even realise that their monthly payment would rise if interest rates went up. Subprime borrowers on an adjustable interest rate, whose mortgage repayments went up by just 7%, accounted for more than 40% of the repossessions begun in the 4th quarter of 2007. Would better information or education in financial literacy have made any difference? We don't need a committee to tell us the simple solution. Don't offer subprime mortgages.",
+    "question": "Which one of the following illustrates the principle underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It wouldn't make sense to withdraw strong alcohol from sale if more could be done to educate people about the dangers of drinking it."
+      },
+      {
+        "key": "B",
+        "text": "Attempting to educate people about the dangers of drinking strong alcohol is pointless. People would ignore the warnings anyway."
+      },
+      {
+        "key": "C",
+        "text": "Attempting to educate people about the dangers of drinking strong alcohol doesn't make sense. It would make more sense if people just couldn't buy it."
+      },
+      {
+        "key": "D",
+        "text": "Creating committees to look into the problems caused by drinking strong alcohol is pointless. A committee would seldom reach a unanimous decision."
+      },
+      {
+        "key": "E",
+        "text": "Creating committees to look into the problems caused by drinking alcohol is unnecessary. It would be more effective for alcohol manufacturers to put warning labels on their product."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Принцип: вместо того чтобы обучать людей рискам опасного продукта, проще и эффективнее вообще его не предлагать. C: вместо просвещения об опасности крепкого алкоголя — сделать так, чтобы его нельзя было купить. Тот же механизм «убрать продукт, а не учить».",
+    "whyWrong": {
+      "A": "Противоположно: просвещение вместо изъятия.",
+      "B": "Вывод «бесполезно» есть, но нет альтернативы «не продавать»; причина другая (игнорируют).",
+      "D": "Причина другая — комитеты не договорятся; нет идеи убрать продукт.",
+      "E": "Альтернатива — предупреждающие этикетки, то есть снова информирование, а не изъятие."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.26.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-18",
+    "type": "principle",
+    "passage": "The increasing use of mobile phones on trains and in restaurants shows a serious lack of consideration for other people. Yes, of course, it is very convenient to be able to conduct your business while travelling or waiting for your food, and, whether we like it or not, the technology is here to stay. But nobody really wants to listen to one end of someone else's boring conversations throughout a meal or a journey. The same phone user would soon object if I were to read aloud from the newspaper and disrupt his or her call. Therefore, given that people should treat others in the way they expect to be treated themselves, mobile phones should not be freely used on trains and in restaurants.",
+    "question": "Which of the following best illustrates the principle underlying the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "You would object if your children made you listen to their music so you should not inflict your choice of music on them."
+      },
+      {
+        "key": "B",
+        "text": "No one should try to turn the clock back, especially when it comes to technology; therefore you should accept some annoyances for the sake of progress and convenience."
+      },
+      {
+        "key": "C",
+        "text": "There should be no first class accommodation on trains on the grounds that all paying customers should be treated equally."
+      },
+      {
+        "key": "D",
+        "text": "One person's annoyance is another person's convenience; therefore we should be more tolerant of each other's behaviour."
+      },
+      {
+        "key": "E",
+        "text": "Calm and relaxation are the keys to a happy life; therefore we should avoid the unnecessary stresses that the modern technological world has brought with it."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Принцип назван прямо: относись к другим так, как хочешь, чтобы относились к тебе — ты бы возражал против X, значит не навязывай X другим. A: ты бы возражал, если бы дети заставляли слушать их музыку, значит не навязывай им свою.",
+    "whyWrong": {
+      "B": "Противоположно: терпи неудобства ради прогресса.",
+      "C": "Принцип равного обращения с клиентами, а не «как с собой».",
+      "D": "Противоположно: призыв к терпимости к чужому поведению.",
+      "E": "Принцип про спокойствие и стресс, а не про взаимность."
+    },
+    "difficulty": 1,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.38.png",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-19",
+    "type": "principle",
+    "passage": "There has recently been concern about people who have had blood transfusions. Some blood donors have gone on to develop CJD, the human form of BSE i.e. 'mad cow disease'. There is a small chance that people who have received this blood may also go on to develop CJD. However the risk is small, there is nothing that can be done about this disease, and informing the patient will cause anxiety. For all these reasons, the NHS should not take steps to inform those people who may be at risk.",
+    "question": "Which of the following applies the principle used in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Not informing air passengers during turbulence of the small risk of damage to the plane."
+      },
+      {
+        "key": "B",
+        "text": "Not informing patients that they are suffering from a terminal disease."
+      },
+      {
+        "key": "C",
+        "text": "Not informing passengers of the reason for a train being unavoidably delayed."
+      },
+      {
+        "key": "D",
+        "text": "Not informing adopted children as to the identity of their biological parents."
+      },
+      {
+        "key": "E",
+        "text": "Not informing young children of poor results in diagnostic educational tests."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Принцип: не сообщать людям о риске, если риск мал, сделать ничего нельзя, а информация вызовет только тревогу. A совпадает по всем трём условиям: риск повреждения самолёта мал, пассажиры ничего не могут сделать, сообщение вызовет панику.",
+    "whyWrong": {
+      "B": "Это не малый риск, а уже точный диагноз — условие «small risk» не выполнено.",
+      "C": "Причина задержки не риск и не вызывает тревоги.",
+      "D": "Это не риск вообще, а информация о происхождении.",
+      "E": "Не риск, а результат; и по плохим результатам можно что-то сделать."
+    },
+    "difficulty": 2,
+    "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.42.png",
+    "confidence": "high"
+  }
+]

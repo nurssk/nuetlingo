@@ -1,0 +1,665 @@
+[
+  {
+    "id": "mc-01",
+    "type": "main_conclusion",
+    "passage": "There is an increasing number of historical or significant buildings in the UK which are said to be 'At Risk'. Without a change in the law most of these buildings are doomed to crumble into the ground. This is because these buildings are no longer structurally sound. The exisiting strict renovation laws mean that they are too expensive or impractical for private individuals or developers to renovate or repair. There are certainly people out there who would be willing to maintain these buildings if they could use more modern and less expensive techniques and materials. Surely it is better to sacrifice some of the original building's character rather than lose the entire structure.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There is nothing wrong with changing the character of historic buildings."
+      },
+      {
+        "key": "B",
+        "text": "'At Risk' buildings need to be renovated according to strict rules."
+      },
+      {
+        "key": "C",
+        "text": "A change in the law is needed if we hope to preserve more 'At Risk' buildings."
+      },
+      {
+        "key": "D",
+        "text": "Existing laws make 'At Risk' buildings too expensive for most developers."
+      },
+      {
+        "key": "E",
+        "text": "Historians can learn more from buildings which have not been modernised by modern developers."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Главный вывод стоит во втором предложении: без изменения закона эти здания обречены разрушиться, то есть закон нужно менять. Всё остальное — premises: здания структурно ненадёжны, строгие законы делают ремонт слишком дорогим, есть люди, готовые чинить более дешёвыми методами, и лучше пожертвовать частью характера, чем потерять всё здание. Все эти причины работают на одну идею — нужен новый закон.",
+    "whyWrong": {
+      "A": "Слишком сильно: автор говорит «лучше пожертвовать частью характера», а не «в изменении характера нет ничего плохого».",
+      "B": "Противоречит тексту: автор как раз против строгих правил.",
+      "D": "Это premise (причина), а не вывод.",
+      "E": "Вне текста: про историков в аргументе ничего нет."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.21.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-02",
+    "type": "main_conclusion",
+    "passage": "Many people believe that foreign travel broadens the mind and that there is some inherent benefit in spending some time in a culture different from your own. Many students are taking 'gap' years where they spend time in another country. Whilst this may offer some benefits in terms of confidence and independence, it is wrong to assume that foreign travel alone can provide this. Global travel can have negative impacts on local cultures and the environment. Home country based 'gap' projects are often seen as unglamourous but the benefit of working with different groups and cultures within our own society can be equally rewarding.",
+    "question": "Which one of the following is the main conclusion of the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Foreign gap year projects must have an element of community work for them to be worthwhile."
+      },
+      {
+        "key": "B",
+        "text": "Foreign travel is not the only way to gain confidence and independence."
+      },
+      {
+        "key": "C",
+        "text": "Projects within our own society can be as rewarding as foreign travel."
+      },
+      {
+        "key": "D",
+        "text": "There is inherent benefit in spending some time abroad."
+      },
+      {
+        "key": "E",
+        "text": "It is important that gap year students consider the impact of their travel on the communities they work in."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Автор начинает с чужого мнения (поездки за границу полезны), частично соглашается («may offer some benefits»), а затем делает свой главный вывод: «it is wrong to assume that foreign travel alone can provide this» — то есть заграница не единственный путь к уверенности и самостоятельности. Утверждение, что проекты внутри страны «equally rewarding», — это premise, которая поддерживает этот вывод.",
+    "whyWrong": {
+      "A": "Вне текста: про обязательную общественную работу ничего не сказано.",
+      "C": "Это premise: она доказывает, что заграница — не единственный путь.",
+      "D": "Это мнение оппонентов, которое автор оспаривает.",
+      "E": "Вне текста / слишком узко: про негативное влияние сказано мимоходом, вывод не об этом."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.27.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-03",
+    "type": "main_conclusion",
+    "passage": "Ever since Uranus was discovered, astronomers have thought there might be more planets in the Solar System. Because of small deviations in the orbits of Uranus and Neptune – deviations which would occur if another planet existed – some astronomers think there must be an undiscovered planet – Planet X. But these deviations cannot tell us whether Planet X exists, because they would occur if the orbits had been wrongly predicted. Since Uranus and Neptune take many decades to circle the sun, astronomers rely on old data to calculate their orbits. As this is likely to be inaccurate, the calculated orbits are probably wrong, and so Uranus and Neptune will deviate from them even if there is no Planet X.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The use of old and inaccurate data indicates that Planet X cannot exist."
+      },
+      {
+        "key": "B",
+        "text": "Astronomers are right to think that there must be an undiscovered planet."
+      },
+      {
+        "key": "C",
+        "text": "The deviations in the orbits of Uranus and Neptune cannot tell us whether Planet X exists."
+      },
+      {
+        "key": "D",
+        "text": "The calculations of the orbits of Uranus and Neptune are probably wrong."
+      },
+      {
+        "key": "E",
+        "text": "Uranus and Neptune will deviate from the predicted orbits whether or not Planet X exists."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Сигнал «But» вводит позицию автора: отклонения орбит не могут сказать, существует ли Planet X. Дальше идёт цепочка: старые данные (premise) → рассчитанные орбиты, вероятно, неверны (intermediate) → планеты будут отклоняться и без Planet X (intermediate) → значит, отклонения ничего не доказывают (main conclusion). Хотя последнее предложение содержит «so», это промежуточный вывод, который поддерживает C.",
+    "whyWrong": {
+      "A": "Слишком сильно: автор не говорит, что Planet X не существует, — только что отклонения этого не доказывают.",
+      "B": "Противоречит позиции автора — это мнение оппонентов.",
+      "D": "Intermediate conclusion: поддерживает главный вывод, а не наоборот.",
+      "E": "Intermediate conclusion (со словом «so»), из него следует C."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.46.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-04",
+    "type": "main_conclusion",
+    "passage": "The low level of literacy among science undergraduates is an issue across all universities. One of the biggest problems is that pupils in school spend more time perfecting their SMS text messaging and emailing skills than they do writing grammatically correct pieces of literature. It is important to get across to undergraduates that good writing matters. Employers take on scientists believing they can communicate their findings fluently and accurately. We need to deliver science graduates with these skills.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Education is failing those who leave with poor writing skills."
+      },
+      {
+        "key": "B",
+        "text": "Students must be helped to recognise the importance of good literacy skills."
+      },
+      {
+        "key": "C",
+        "text": "Many science graduates are unable to write in a grammatically correct way."
+      },
+      {
+        "key": "D",
+        "text": "Employment often depends on good ability in literacy."
+      },
+      {
+        "key": "E",
+        "text": "Students do not concentrate properly in lessons in school."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Главная мысль — «It is important to get across to undergraduates that good writing matters»: студентам нужно помочь понять важность грамотности. Её поддерживают premises: уровень грамотности низкий, работодатели ждут, что учёные умеют ясно излагать результаты, и нам нужны выпускники с такими навыками. Спроси «почему важно донести это до студентов?» — ответом будут остальные предложения.",
+    "whyWrong": {
+      "A": "Вне текста / слишком сильно: автор не обвиняет систему образования.",
+      "C": "Это premise (проблема), а не вывод.",
+      "D": "Это premise про работодателей, к тому же обобщено («employment often depends»).",
+      "E": "Вне текста: про концентрацию на уроках ничего нет."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.56.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-05",
+    "type": "main_conclusion",
+    "passage": "A comparison has been made between fast food restaurants and factories. This is not as unrealistic as it might first appear. Fast food is mass-produced, as heavily processed as any other factory product, and restaurant workers have jobs which are just as routine and boring as those in manufacturing. So not only does fast food taste the same everywhere, but all workers involved are on low wages and have little power to improve their conditions.",
+    "question": "Which one of the following best expresses the conclusion of this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Workers who do routine and boring jobs are often poorly paid."
+      },
+      {
+        "key": "B",
+        "text": "Mass production in factories leads to poor working conditions."
+      },
+      {
+        "key": "C",
+        "text": "It is not unrealistic to compare fast food restaurants with factories."
+      },
+      {
+        "key": "D",
+        "text": "All fast food tastes the same because it is heavily processed."
+      },
+      {
+        "key": "E",
+        "text": "Working in a fast food restaurant is no different from working in a factory."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Автор упоминает сравнение и сразу даёт свою позицию: «This is not as unrealistic as it might first appear». Все следующие факты (массовое производство, переработка, рутинная работа) — premises, показывающие сходство с фабрикой. Последнее предложение со «So» лишь развивает следствия этого сравнения, а весь текст доказывает именно то, что сравнение обоснованно.",
+    "whyWrong": {
+      "A": "Обобщение, которого нет в тексте; к тому же это не то, что доказывает автор.",
+      "B": "Causality-ловушка: текст не говорит, что массовое производство вызывает плохие условия.",
+      "D": "Искажение: в тексте «tastes the same everywhere», а не «all fast food», и причина не указана.",
+      "E": "Слишком сильно: «not unrealistic to compare» ≠ «no different»."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.21.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "mc-06",
+    "type": "main_conclusion",
+    "passage": "The general public cannot understand laws and legal documents unless they are written in clear and simple language. Therefore, the traditional style in which laws and legal documents are written must change. Citizens in a democracy must be able to understand what their legal rights and duties are.",
+    "question": "Which one of the following best expresses the conclusion of this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There must be a change in the style in which laws and legal documents are written."
+      },
+      {
+        "key": "B",
+        "text": "It is necessary in a democracy for citizens to know their legal rights and duties."
+      },
+      {
+        "key": "C",
+        "text": "Many laws and legal documents are written in old-fashioned and complicated language."
+      },
+      {
+        "key": "D",
+        "text": "The general public can fully understand only those laws and documents written in simple language."
+      },
+      {
+        "key": "E",
+        "text": "If citizens can understand laws and legal documents, they will be able to play their proper role in a democracy."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Сигнальное слово «Therefore» прямо указывает на вывод: традиционный стиль законов должен измениться. Его поддерживают две premises: люди не понимают законы, если они написаны не простым языком, и граждане в демократии должны знать свои права и обязанности. Обрати внимание: вторая premise стоит после вывода — порядок предложений не важен, важна логика.",
+    "whyWrong": {
+      "B": "Это premise (последнее предложение), а не вывод.",
+      "C": "Это скрытое предположение (assumption), а не вывод.",
+      "D": "Перефраз первой premise.",
+      "E": "Вне текста: про «proper role in a democracy» ничего не сказано."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.33.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-07",
+    "type": "main_conclusion",
+    "passage": "Now, it might be thought an amazing coincidence if Earth were the only planet in the galaxy on which intelligent life evolved. If it happened here, the one planet we have studied closely, surely one would expect it to have happened on a lot of other planets in the galaxy – planets we have not yet had the chance to examine. This objection, however, rests on a fallacy: it overlooks what is known as an 'observation selection effect', so it wouldn't be such a coincidence. Whether intelligent life is common or rare, every observer is guaranteed to originate from a place where intelligent life did, in fact, arise. Since only the successes give rise to observers who can wonder about their existence, it would be a mistake to regard our planet as a randomly selected sample from all planets.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Our planet is not a randomly selected sample from all planets."
+      },
+      {
+        "key": "B",
+        "text": "However common intelligent life is, every observer will certainly originate from a place where intelligent life did, in fact, arise."
+      },
+      {
+        "key": "C",
+        "text": "If life had evolved here on Earth, it would probably have happened on a lot of other planets in the galaxy."
+      },
+      {
+        "key": "D",
+        "text": "There would be no amazing coincidence if we discovered that Earth were the only planet in the galaxy on which intelligent life evolved."
+      },
+      {
+        "key": "E",
+        "text": "It would be an amazing coincidence if Earth were the only planet in the galaxy on which intelligent life evolved."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Структура «чужое мнение → however → позиция автора»: возражение (это было бы удивительным совпадением) «rests on a fallacy… so it wouldn't be such a coincidence» — это главный вывод. Дальше premise (любой наблюдатель возникает там, где жизнь появилась) → intermediate conclusion (нашу планету нельзя считать случайной выборкой) → значит, никакого удивительного совпадения нет.",
+    "whyWrong": {
+      "A": "Intermediate conclusion: он поддерживает D, а не наоборот.",
+      "B": "Это premise (факт про наблюдателей).",
+      "C": "Это рассуждение оппонентов, которое автор отвергает.",
+      "E": "Противоположно позиции автора — это мнение, которое он опровергает."
+    },
+    "difficulty": 3,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.50.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-08",
+    "type": "main_conclusion",
+    "passage": "Although it is sometimes suggested that the congestion caused by the bunching of cars on motorways could be eased by increasing the speed limit to 150 km/hr, such an increase would not be a good thing. An estimated 35 per cent of drivers exceed the speed limit by 20 km/hr and would continue to do so if the limit were raised. Since bunching is caused by speeding drivers trying to pass those who observe the speed limit, raising the limit to 150 km/hr would result in the same amount of congestion, but at an increased speed. Moreover, a higher speed limit would encourage all drivers to drive faster, and thus would increase the existing danger from those who drive too close to the car in front.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Congestion on motorways is caused by speeding drivers trying to pass those who observe the speed limit."
+      },
+      {
+        "key": "B",
+        "text": "A higher speed limit on motorways would encourage all drivers to drive faster."
+      },
+      {
+        "key": "C",
+        "text": "An increase in the speed limit would increase the existing danger from those drivers who drive too close."
+      },
+      {
+        "key": "D",
+        "text": "Raising the speed limit to 150 km/hr would not reduce congestion on motorways."
+      },
+      {
+        "key": "E",
+        "text": "It would not be a good thing to increase the speed limit to 150 km/hr."
+      }
+    ],
+    "answer": "E",
+    "explanation": "«Although…» вводит чужое предложение, а вторая часть первого предложения — позиция автора: повышать лимит до 150 км/ч — плохая идея. Её поддерживают две линии: (1) пробок станет не меньше (intermediate conclusion D), (2) «Moreover» — опасность возрастёт (intermediate conclusion C). Оба промежуточных вывода работают на один главный — E.",
+    "whyWrong": {
+      "A": "Это premise (причина образования пробок).",
+      "B": "Premise для промежуточного вывода про опасность.",
+      "C": "Intermediate conclusion — одна из двух причин против повышения лимита.",
+      "D": "Intermediate conclusion — тоже поддерживает E, но не главный."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.50.09.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-09",
+    "type": "main_conclusion",
+    "passage": "Over 30 years ago, the smallpox virus was eradicated (removed) from the natural environment, but examples of it are still preserved in two laboratories. It is planned, however, to destroy these remaining viruses. Given that this will be the first example of a deliberate destruction of an entire species, we should think again before destroying these viruses. Years ago we thought we had the right to kill as many creatures as we liked, but now we realise we have no such right. Furthermore, we cannot know the future; we cannot justify destroying something that could be of enormous value to us one day, valuable in ways we cannot even think of now. And anyway, what possible harm can captive viruses do to us?",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "We cannot justify destroying something which may one day be valuable to us."
+      },
+      {
+        "key": "B",
+        "text": "Captive smallpox viruses are not going to harm us."
+      },
+      {
+        "key": "C",
+        "text": "The deliberate destruction of an entire species should never be allowed."
+      },
+      {
+        "key": "D",
+        "text": "The planned destruction of the smallpox virus should be given more thought."
+      },
+      {
+        "key": "E",
+        "text": "We do not have the right to destroy the smallpox virus."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Главный вывод: «we should think again before destroying these viruses» — план уничтожения нужно ещё раз обдумать. Его поддерживают несколько premises: это первое уничтожение целого вида, у нас нет права убивать сколько угодно, вирус может оказаться ценным («Furthermore»), а запертые вирусы вряд ли опасны («And anyway»). Слова «Furthermore» и «anyway» добавляют причины, а не вывод.",
+    "whyWrong": {
+      "A": "Это premise (одна из причин).",
+      "B": "Premise, поданная риторическим вопросом.",
+      "C": "Слишком сильно (never): автор говорит лишь «подумать ещё раз».",
+      "E": "Слишком сильно: автор не утверждает, что права точно нет, — только призывает подумать."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.20.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-10",
+    "type": "main_conclusion",
+    "passage": "Despite much opposition to the idea, modern musical trends such as hip-hop have a place in the world of opera. Traditional opera is a powerful musical experience. However, modern musicians should not necessarily stick with the traditional form. Modern musical forms which fuse staged drama, singing and contemporary or ethnic trends in music are also powerful musical experiences. Glydebourne's youth operas 'Misper' and 'Zoe', and its Mozart hiphopera, 'School 4 Lovers', enjoyed critical and box office success and attracted hip-hop audiences. Moving away from the snobbery of tradition gives a much wider audience access to transformative musical experience.",
+    "question": "Which one of the following best expresses the main conclusion of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Creating new operatic performances allows more people to access this exciting art form."
+      },
+      {
+        "key": "B",
+        "text": "Contemporary music forms have a place in performances of opera."
+      },
+      {
+        "key": "C",
+        "text": "Musicians are entitled to fuse new forms and old to create exciting musical experiences."
+      },
+      {
+        "key": "D",
+        "text": "Hip-hop is as powerful and dramatic as opera."
+      },
+      {
+        "key": "E",
+        "text": "Contemporary music has a place in the musical world in addition to traditional operatic performances."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Главный вывод стоит в первом предложении: несмотря на возражения, современные направления вроде хип-хопа имеют место в мире оперы. Дальше идут premises: смешанные формы тоже сильны, пример молодёжных опер Glydebourne с успехом у критиков и публики, отказ от снобизма расширяет аудиторию. Все они отвечают на вопрос «почему хип-хопу место в опере?».",
+    "whyWrong": {
+      "A": "Это premise (последнее предложение про более широкую аудиторию).",
+      "C": "Слишком общо и про «права» музыкантов — не то, что доказывается.",
+      "D": "Comparison-ловушка: «as powerful as» в тексте не утверждается.",
+      "E": "Сдвиг темы: вывод про оперу, а не про «музыкальный мир» вообще."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.35.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-11",
+    "type": "main_conclusion",
+    "passage": "If the media give publicity to certain types of crime, it may encourage criminals to carry out 'copy cat' offences. If, however, they were forbidden to divulge details of crimes, this would amount to censorship. The freedom of speech of the media is too important to sacrifice, so the media should be free to report crime even if this means some crimes are committed which would not otherwise be committed.",
+    "question": "Which one of the following expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Publicity about crimes can encourage others to commit similar offences."
+      },
+      {
+        "key": "B",
+        "text": "Censorship of the media would reduce the crime rate."
+      },
+      {
+        "key": "C",
+        "text": "The media should be permitted to report crimes even if other crimes sometimes result from this reporting."
+      },
+      {
+        "key": "D",
+        "text": "The media should not report all the details of a crime."
+      },
+      {
+        "key": "E",
+        "text": "Freedom of speech is a right that is too important to give up."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Сигнальное слово «so» ведёт к главному выводу: СМИ должны свободно сообщать о преступлениях, даже если из-за этого произойдут новые. Premises: запрет был бы цензурой, а свобода слова слишком важна. Первое предложение — уступка (признание контраргумента), а не вывод.",
+    "whyWrong": {
+      "A": "Это уступка/premise, которую автор признаёт, но не отстаивает.",
+      "B": "Вне текста и противоречит позиции автора.",
+      "D": "Противоречит выводу: автор за свободное освещение.",
+      "E": "Это premise прямо перед «so»."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.56.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-12",
+    "type": "main_conclusion",
+    "passage": "Children need to play in order to develop their thinking skills. When children play, they are merely going through scenarios, working out the consequences and implications of actions, puzzling out what might happen – the very same processes that adults have learned to do in their heads, the process more commonly known as 'thinking'! It follows that thinking and playing are really one and the same thing.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Children need to be taught how to think about the future."
+      },
+      {
+        "key": "B",
+        "text": "Children who do not play will not be good thinkers."
+      },
+      {
+        "key": "C",
+        "text": "Playing and thinking are essentially two forms of the same activity."
+      },
+      {
+        "key": "D",
+        "text": "Children need to be allowed to play in order to develop their thinking skills."
+      },
+      {
+        "key": "E",
+        "text": "Playing is just an early version of abstract thinking and reasoning."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ловушка: «It follows that» здесь вводит intermediate conclusion. Проверь направление поддержки: если игра и мышление — одно и то же, то из этого следует, что детям нужно играть, чтобы развивать мышление (C → D). Обратное не работает: из «детям нужно играть» не следует, что игра и мышление тождественны. Значит, главный вывод — первое предложение (D), а всё остальное его доказывает.",
+    "whyWrong": {
+      "A": "Вне текста: про обучение мыслить о будущем речи нет.",
+      "B": "Слишком сильно / обращение: текст не говорит, что без игры ребёнок не станет хорошо мыслить.",
+      "C": "Intermediate conclusion («It follows that»), который поддерживает D.",
+      "E": "Искажение: «early version of abstract thinking» в тексте нет."
+    },
+    "difficulty": 3,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.52.51.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "mc-13",
+    "type": "main_conclusion",
+    "passage": "Childhood obesity is still a problem. This is often blamed on the fact that children have easy access to a range of unhealthy foods and increasingly have more money available to them to spend on fattening and sugar-filled foods. A solution seems obvious – raise the prices of all these foods so that parents will have more control over what their children eat and will find it more economical to buy healthy foods. Unfortunately, this is unlikely to work as the problem is also caused by the fact that unhealthy foods tend to be more convenient and that is what many parents consider when deciding what foods to provide. A wider range of 'ready to eat' healthy food options would be a good start to solving the problem of child obesity.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Parents should have more control over the food that their children eat."
+      },
+      {
+        "key": "B",
+        "text": "The price of unhealthy foods should be raised."
+      },
+      {
+        "key": "C",
+        "text": "There should be more 'ready to eat' healthy meals available."
+      },
+      {
+        "key": "D",
+        "text": "Children have too much access to fattening and sugar-filled foods."
+      },
+      {
+        "key": "E",
+        "text": "Child obesity is still a problem."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Автор описывает проблему, отвергает «очевидное» решение (повысить цены — «unlikely to work»), объясняет причину (родители выбирают удобную еду) и в конце предлагает своё решение: больше готовой здоровой еды. Это и есть главный вывод — к нему ведут все предыдущие шаги.",
+    "whyWrong": {
+      "A": "Часть отвергнутого решения, не вывод автора.",
+      "B": "Это решение автор как раз отвергает.",
+      "D": "Это premise / чужое объяснение проблемы.",
+      "E": "Это фон (контекст), а не вывод."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.01.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-14",
+    "type": "main_conclusion",
+    "passage": "If people go to a foreign country, they should try to learn at least some of the language of that country because, while it is difficult to pick up a foreign language in a short time, learning just a little of a foreign language helps you to find out more about the country itself and its people's customs. As well as this, it means that you can do things much more easily, such as asking for directions or just being able to order what you want at a restaurant, which is much less embarrassing than pointing and arm-waving.",
+    "question": "Which one of the following is an expression of the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is easier to do things in a country if you have learnt the language of that country."
+      },
+      {
+        "key": "B",
+        "text": "You will find out more about a country if you learn the language of that country."
+      },
+      {
+        "key": "C",
+        "text": "It is difficult to learn a foreign language in a short time."
+      },
+      {
+        "key": "D",
+        "text": "When people visit a foreign country they should try to learn some of the language."
+      },
+      {
+        "key": "E",
+        "text": "Speaking a foreign language is easier than having to use sign language."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Слово «because» отделяет вывод от причин: всё, что до него, — conclusion (людям стоит выучить хотя бы немного языка страны), всё после — premises. Причины: узнаёшь больше о стране и обычаях, и («As well as this») легче делать бытовые вещи. Обрати внимание на «should» — вывод часто звучит как рекомендация.",
+    "whyWrong": {
+      "A": "Это premise (вторая причина).",
+      "B": "Это premise (первая причина).",
+      "C": "Это уступка («while it is difficult…»), а не вывод.",
+      "E": "Искажённая деталь из premise, не вывод."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.22.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-15",
+    "type": "main_conclusion",
+    "passage": "Leaders of enemy countries are often described by our own political leaders and by the media as \"mad\". But some of the features that we associate with madness can be useful assets in a political leader. Self-absorption, obsession, addiction to risk-taking and frenzied creativity all apply to some leaders agreed to have been \"great\", as well as to those described as \"mad\". People without some of those characteristics would be unlikely either to seek power or to be successful. The label \"mad\" is cynically used as a way of dehumanising and discrediting leaders of countries with whom we are in dispute.",
+    "question": "Which one of the following best expresses the main conclusion of the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People who seek power do so for their personal aggrandisement."
+      },
+      {
+        "key": "B",
+        "text": "There is agreement on which leaders are \"great\" or \"mad\"."
+      },
+      {
+        "key": "C",
+        "text": "A definition of a successful leader is one who can obtain and hold power."
+      },
+      {
+        "key": "D",
+        "text": "Political leaders have personality traits not normally found in the general population."
+      },
+      {
+        "key": "E",
+        "text": "The use of the word \"mad\" is a propaganda tool rather than a genuine description."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Главный вывод — последнее предложение: ярлык «mad» цинично используют, чтобы дегуманизировать и дискредитировать лидеров враждебных стран, то есть это инструмент пропаганды, а не реальное описание. Premises: «безумные» черты — полезные качества лидера, они есть и у «великих» лидеров, без них власть не получить. Раз эти черты есть и у «наших великих», ярлык «mad» — не описание, а пропаганда.",
+    "whyWrong": {
+      "A": "Вне текста: про личное возвеличивание ничего нет.",
+      "B": "Противоречит смыслу: автор показывает, что одни и те же черты есть у «great» и «mad».",
+      "C": "Вне текста: определения успешного лидера нет.",
+      "D": "Comparison-ловушка: про «general population» в тексте ничего нет."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-16",
+    "type": "main_conclusion",
+    "passage": "The Human Rights Act (HRA) should apply to soldiers in the UK and at their overseas bases but not to those fighting in the heat of battle. The concern is that the HRA could damage the effectiveness of the armed forces. Commanders making split-second decisions in battle may be paralysed by fear that those decisions will become the subject of legal actions.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The HRA should apply to British soldiers away from battle situations but not in them."
+      },
+      {
+        "key": "B",
+        "text": "The HRA could be a distraction to commanders in the heat of battle."
+      },
+      {
+        "key": "C",
+        "text": "The HRA should not be applied to the armed forces."
+      },
+      {
+        "key": "D",
+        "text": "The need to make split-second decisions in battle is incompatible with the HRA."
+      },
+      {
+        "key": "E",
+        "text": "The introduction of the HRA would undermine the efficiency of the armed forces."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Главный вывод стоит в начале: HRA должен действовать для солдат в Великобритании и на базах, но не в бою. Следующие предложения отвечают на вопрос «почему?»: HRA может снизить эффективность армии (intermediate), потому что командиры в бою могут бояться судебных исков (premise).",
+    "whyWrong": {
+      "B": "Это premise (причина), а не вывод.",
+      "C": "Слишком широко: автор исключает только боевые ситуации.",
+      "D": "Слишком сильно («incompatible») и это лишь premise.",
+      "E": "Перефраз premise, к тому же сильнее, чем «could damage»."
+    },
+    "difficulty": 1,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.54.08.png",
+    "confidence": "high"
+  },
+  {
+    "id": "mc-17",
+    "type": "main_conclusion",
+    "passage": "In the 1990s, there were two lines of argument against buying properties to let them out instead of living in them yourselves. One was the moral argument that you were driving the boom for your own profit and making houses unaffordable for everyone else; the other was the practical argument that houses were a risky investment. Despite these objections, the buy-to-let market continued to grow and now, twenty years later, the result is that the housing market is totally inaccessible to most of a generation. Rents in London have gone up eight times faster than wages. Plainly, no social good will come of this. Rents will continue to rise, and people who live in London will see their finances become more and more precarious.",
+    "question": "Which one of the following best expresses the main conclusion of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Buy-to-let has made housing unaffordable in London."
+      },
+      {
+        "key": "B",
+        "text": "Rent increases have exceeded wage increases in London."
+      },
+      {
+        "key": "C",
+        "text": "No social good will come of buy-to-let."
+      },
+      {
+        "key": "D",
+        "text": "Rents in London will continue to rise."
+      },
+      {
+        "key": "E",
+        "text": "Investing in buy-to-let is immoral."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Сигнал «Plainly» вводит главный вывод: от buy-to-let не будет никакой общественной пользы. Его поддерживают premises: рынок жилья недоступен целому поколению, аренда растёт в 8 раз быстрее зарплат, и прогноз (аренда продолжит расти, финансы людей станут ненадёжнее). Последнее предложение стоит после вывода, но тоже его поддерживает.",
+    "whyWrong": {
+      "A": "Это premise (результат роста buy-to-let).",
+      "B": "Это premise (статистика).",
+      "D": "Premise-прогноз, который поддерживает вывод.",
+      "E": "Это моральный аргумент 1990-х, который автор пересказывает, а не его вывод."
+    },
+    "difficulty": 2,
+    "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.54.25.png",
+    "confidence": "high"
+  }
+]

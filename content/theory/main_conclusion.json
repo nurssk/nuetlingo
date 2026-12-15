@@ -1,0 +1,38 @@
+{
+  "type": "main_conclusion",
+  "title": "Главный вывод (Main Conclusion)",
+  "cards": [
+    {
+      "heading": "Что такое аргумент",
+      "body": "Аргумент — это группа предложений, где одни утверждения (**premises**) поддерживают или доказывают другое (**conclusion**).\n\n**Argument = Reasons → Conclusion**\n\nЗачем: чтобы убедить кого-то с помощью логики, а не эмоций."
+    },
+    {
+      "heading": "Premise vs Conclusion",
+      "body": "- **Premise** — причины, доказательства, факты. Отвечает на вопрос «Почему автор так думает?» (“It causes pollution.”)\n- **Conclusion** — то, что автор хочет, чтобы ты принял. Отвечает на вопрос «Что автор хочет доказать?» (“We should use public transport.”)"
+    },
+    {
+      "heading": "Как узнать вывод",
+      "body": "- Если предложение **объясняет** что-то → Premise.\n- Если оно **утверждает, что нужно или верно** → Conclusion.\n- Если **другие предложения его поддерживают** → это Main Conclusion.\n\nПример: *Smoking causes cancer. Therefore, smoking should be banned.* Premise — Smoking causes cancer. Conclusion — Smoking should be banned."
+    },
+    {
+      "heading": "Сигнальные слова",
+      "body": "- Перед выводом: **therefore, so, consequently, thus, it follows that, plainly** — “Consequently” = следовательно.\n- Перед причиной: **because, since, as, given that** — то, что идёт после них, обычно premise.\n\n*People should drink more water **because** it helps the body function better.* → вывод стоит **до** «because».\n\n⚠ Сигнальное слово может вводить и промежуточный вывод — всегда проверяй, что что поддерживает."
+    },
+    {
+      "heading": "Simple и Complex аргумент",
+      "body": "**Simple:** Premise → Conclusion\n*Students should read more books because reading improves vocabulary.*\n\n**Complex:** Premise → Intermediate Conclusion → Main Conclusion\n*Reading improves vocabulary. Better vocabulary helps you write clearly. Therefore, students should read more books.*\n\nIntermediate conclusion — промежуточный вывод, который сам становится основанием для следующего вывода."
+    },
+    {
+      "heading": "Intermediate vs Main",
+      "body": "- Поддерживается чем-то: Intermediate ✅ Main ✅\n- Сам поддерживает другое утверждение: Intermediate ✅ Main ❌\n- Последнее звено рассуждения: Intermediate ❌ Main ✅\n\nЕсли убрать Main Conclusion — аргумент рассыпается. Неверные варианты в тесте часто — это premise или intermediate conclusion."
+    },
+    {
+      "heading": "Ловушка: позиция оппонента",
+      "body": "Автор часто начинает с чужого мнения (*Some people claim… / Many people argue…*), признаёт часть возражения (*It is true that… / While…*), а потом опровергает его (*However… / But…*). Главный вывод — позиция **автора**, а не оппонентов.\n\n*Some claim technology isolates people… However, social media allows people to maintain relationships… This connectivity helps people feel less lonely (intermediate). Therefore, technology can actually strengthen social connections (main).*"
+    },
+    {
+      "heading": "Алгоритм решения",
+      "body": "1. Найди сигнальные слова (therefore, so, consequently, because).\n2. Найди утверждение, которое **все остальные поддерживают**.\n3. Проверь: «Это верно, **потому что** …остальной текст»? Если звучит логично — это Main Conclusion.\n4. Отсей варианты: premise, intermediate, чужое мнение, слишком сильно, вне текста."
+    }
+  ]
+}

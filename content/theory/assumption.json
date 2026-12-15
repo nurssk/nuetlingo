@@ -1,0 +1,38 @@
+{
+  "type": "assumption",
+  "title": "Скрытое допущение (Assumption)",
+  "cards": [
+    {
+      "heading": "Что такое assumption",
+      "body": "**Assumption = implicit premise** — скрытая, НЕ написанная, но **необходимая** часть аргумента.\n\nЭто мысль, которую автор подразумевает, но не говорит прямо, и без неё его вывод не работает.\n\nP (то, что написано) → **мост** → C (вывод)\nВот этот мост = assumption. Без него логика ломается, вывод подвисает в воздухе, аргумент становится invalid."
+    },
+    {
+      "heading": "Explicit vs Implicit",
+      "body": "- **Explicit** — дано в тексте, очевидно (это premise).\n- **Implicit** — НЕ дано в тексте (это assumption).\n\nОсобенности assumption:\n- слишком очевидна для автора\n- неочевидна для читателя\n- не указана в тексте (unwritten)\n- необходима, чтобы вывод логично следовал\n\n**Формула:** Unstated + Necessary idea = Assumption.\nВажно: assumption ≠ предположение или мнение. Это обязательная логическая связка Premise → Conclusion."
+    },
+    {
+      "heading": "Примеры",
+      "body": "- Premise: Streets are wet. → Conclusion: It must have rained.\n  **Assumption:** если улицы мокрые, то обычно потому что прошёл дождь.\n- Premise: Exercise improves health. → Conclusion: You should exercise.\n  **Assumption:** всё, что улучшает здоровье, следует делать.\n- Premise: Plastic harms oceans. → Conclusion: We must ban plastic.\n  **Assumption:** если что-то вредит окружающей среде, это нужно запрещать.\n\nАвтор это не написал — но он ТАК думает. Иначе вывод бы не работал."
+    },
+    {
+      "heading": "Свойства implicit premise",
+      "body": "1. **General statements** — выражены в общей форме, а не как конкретный факт.\n2. **Not created by the author or reader** — не фантазия, она логически вытекает из текста.\n3. **Based on information in the text** — строится только на данных из аргумента.\n4. **Connected to the given premises** — продолжает посылки, а не вводит новую тему.\n5. **Supports the main conclusion** — делает аргумент валидным.\n\nКлючевой вопрос: **What must be true for the conclusion to logically follow from the premise?**"
+    },
+    {
+      "heading": "Как составить draft assumption",
+      "body": "Цели assumption:\n- **заполнить gap** — недостающий шаг между premises и main conclusion;\n- **обосновать новые идеи в выводе** — если в conclusion появились новые слова/понятия, assumption должен их связать с premise.\n\n**Шаг:** соедини keywords:\n1. из **Premise** (главная идея/действие) +\n2. из **Main Conclusion** (новая идея/требование)\n→ **«If … then …»** = draft assumption."
+    },
+    {
+      "heading": "Assumption в разных типах текста",
+      "body": "В одном тексте может быть больше одного assumption.\n\n- **They say — I say** (автор противопоставляет чужую позицию своей):\n  If (premise), then (main conclusion).\n- **Problem–Solution** (самый частый тип):\n  If (problem exists), then (solution works).\n- **Causality** (причина и следствие):\n  Only if this premise is true, the main conclusion follows."
+    },
+    {
+      "heading": "Алгоритм поиска assumption",
+      "body": "1. **Read** — пойми общий смысл и логику.\n2. **Identify the type of text** — They say/I say, Problem–Solution, Causality.\n3. **Find the Main Conclusion** — что автор хочет, чтобы ты принял.\n4. **Identify the Direct Premise** — ключевая причина, прямо поддерживающая вывод.\n5. **Draft the assumption** — keywords premise + conclusion → «If … then …».\n6. **Compare with answer choices** — выбери вариант с недостающей **необходимой** идеей."
+    },
+    {
+      "heading": "Мини-разбор (Prozac)",
+      "body": "Текст: депрессию лечат препаратами вроде Prozac, которые меняют химию мозга; есть и психотерапия — разговор с опытным специалистом. **MC:** те, кому не нравится идея изменения химии мозга, должны выбрать психотерапию.\n\n- Direct premise: Prozac меняет химию мозга.\n- Gap: а психотерапия?\n- Draft: **If** выбираешь психотерапию, **then** химия мозга не меняется.\n\nОтвет: **E. Psychotherapy does not alter the individual's brain chemistry.** Вариант A («более эффективна») — не нужен: вывод не про эффективность."
+    }
+  ]
+}

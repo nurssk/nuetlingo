@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "fl-01",
+    "type": "flaw",
+    "passage": "Only shareholders are eligible to vote on the proposed take-over of the company by a large multi-national. They can either vote for or against, or abstain by not voting at all and the side with the more votes wins. So, if the majority vote in favour, the take-over will be approved. However, less than half of the eligible voters are in favour of the proposal, which means that the take-over will not be approved.",
+    "question": "Which of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Some of those in favour might change their minds and vote against the take-over."
+      },
+      {
+        "key": "B",
+        "text": "The large multi-national could pull out of the take-over deal, whichever way the vote goes."
+      },
+      {
+        "key": "C",
+        "text": "Some voters may abstain, meaning that one side could win with less than half the votes."
+      },
+      {
+        "key": "D",
+        "text": "No-one can be sure how a ballot will turn out until after the votes have been counted."
+      },
+      {
+        "key": "E",
+        "text": "A majority of votes against the take-over would be enough to stop it being approved."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: побеждает сторона, набравшая больше голосов, причём можно воздержаться. Conclusion: раз «за» меньше половины всех избирателей, сделка не пройдёт. Assumption: все проголосуют, и «меньше половины» = поражение. Но если часть воздержится, «за» могут набрать больше голосов, чем «против», даже не имея половины от всех. Это insufficient reason: автор путает «большинство избирателей» с «большинством поданных голосов».",
+    "whyWrong": {
+      "A": "Возможное изменение мнений не касается логики вывода — вне аргумента.",
+      "B": "Отказ компании от сделки не связан с подсчётом голосов — irrelevant.",
+      "D": "Общая неопределённость любого голосования, не конкретная ошибка рассуждения.",
+      "E": "Это верно и не противоречит автору — не указывает на flaw."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.48.53.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-02",
+    "type": "flaw",
+    "passage": "In this Senior Management post we need someone who can keep a cool head in a crisis and react quickly to events. The applicant says he suffers from a phobia about flying, and panics especially when an aircraft is landing and that therefore he would prefer not to travel abroad on business if it could be avoided. He is obviously a very nervous type of person who would clearly go to pieces and panic in an emergency and fail to provide the leadership qualities necessary for the job. Therefore this person is not a suitable candidate for the post.",
+    "question": "Which of the following is the best statement of the flaw in the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes phobias are not treatable or capable of being eliminated."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that the person appointed to the job will need to travel abroad."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that a specific phobia indicates a general tendency to panic."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that people who stay cool in a crisis will be good leaders."
+      },
+      {
+        "key": "E",
+        "text": "It fails to take into account other qualities the person might have for the post."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: кандидат боится летать. Conclusion: он «очень нервный» и запаникует в любом кризисе → не подходит. Скачок: из одной конкретной фобии автор выводит общую черту характера. Это generalisation: частный страх ≠ общая склонность к панике.",
+    "whyWrong": {
+      "A": "Излечимость фобии не важна: автор вообще не делает вывод из её постоянства.",
+      "B": "Аргумент не держится на поездках — главный вывод про панику в кризисе.",
+      "D": "Это не assumption автора: он говорит, что спокойствие необходимо, а не достаточно.",
+      "E": "Другие качества не спасут, если панику в кризисе считать обязательной проблемой — не главный flaw."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.49.22.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-03",
+    "type": "flaw",
+    "passage": "Societies with a flourishing arts sector (including visual art, theatre, music and dance) tend to be more democratic, more egalitarian, economically more robust and to have more fulfilled, healthier citizens. So, if we want to live in the most democratic, egalitarian and economically robust society, we should demand that the Government subsidises the arts to a level which enables them to flourish.",
+    "question": "Which one of the following illustrates a flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There may be other important demands on government money."
+      },
+      {
+        "key": "B",
+        "text": "A flourishing arts sector may influence citizens' psychological health."
+      },
+      {
+        "key": "C",
+        "text": "A strong economy may be a precondition of a flourishing arts sector."
+      },
+      {
+        "key": "D",
+        "text": "Some of the arts (for example, opera) may be seen as non-egalitarian."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Тип текста — problem–solution на основе корреляции. Premise: общества с процветающим искусством «tend to be» богаче и демократичнее. Conclusion: субсидируйте искусство → получите такое общество. Это correlation ≠ causation: возможна обратная причинность — сильная экономика создаёт процветающее искусство, а не наоборот.",
+    "whyWrong": {
+      "A": "Конкуренция за бюджет — практическое возражение, не логическая ошибка вывода.",
+      "B": "Это скорее поддерживает автора, а не показывает flaw.",
+      "D": "Частный пример (опера) не разрушает связь, о которой говорит автор."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.25.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-04",
+    "type": "flaw",
+    "passage": "As examination results come out again there will undoubtedly be concerns about the state of the education system. If the results are good then we will hear that the examinations are becoming too easy. On the other hand, if the results are poor, then we will hear about the poor state of funding for the education sector. Since there will be negative stories in the press either way, we should ignore these stories and not worry about them.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The options are restricted to the results being either good or bad."
+      },
+      {
+        "key": "B",
+        "text": "It makes an unwarranted attack on the press."
+      },
+      {
+        "key": "C",
+        "text": "It makes a prediction about the future which is not supported by any evidence."
+      },
+      {
+        "key": "D",
+        "text": "It fails to establish that examinations are becoming easier."
+      },
+      {
+        "key": "E",
+        "text": "The fact that a negative story is inevitable does not mean that it should be ignored."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Premise: негативные статьи будут при любом результате. Conclusion: их надо игнорировать. Assumption: если критика неизбежна, она необоснованна. Но неизбежность негативной истории не значит, что в ней нет правды — insufficient reason, вывод не следует из premise.",
+    "whyWrong": {
+      "A": "Похоже на false dilemma, но даже при «средних» результатах главный скачок (неизбежно → игнорировать) остаётся.",
+      "B": "Автор не нападает на прессу, а лишь предсказывает её реакцию.",
+      "C": "Прогноз — premise, мы принимаем его как истинный; flaw в переходе к выводу.",
+      "D": "Автор и не утверждает, что экзамены стали легче — вне аргумента."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.34.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-05",
+    "type": "flaw",
+    "passage": "When defending the British Museum's stance on holding on to important historical artefacts that were taken from other countries, the tale of the Standard of Ur offers a huge case in support of the policy. Had Britain returned it to Iraq, it would have been lost along with so much of the country's history when the national museum was looted. Consequently, it would have been lost to all of us. By keeping these treasures at the British Museum, their safety is ensured for the whole world.",
+    "question": "Which one of the following is the best statement of the flaw in the argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "An artefact taken from another country has technically already been looted."
+      },
+      {
+        "key": "B",
+        "text": "An artefact taken from another country will always belong to that country."
+      },
+      {
+        "key": "C",
+        "text": "Because one museum overseas is looted it does not mean that others will be."
+      },
+      {
+        "key": "D",
+        "text": "If the British Museum returned all the artefacts to their homes, more people from other countries would get the chance to see them."
+      },
+      {
+        "key": "E",
+        "text": "Because the Standard of Ur is safe it doesn't mean all other artefacts are safe."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: один музей (в Ираке) разграбили, и Штандарт Ура там бы погиб. Conclusion: все сокровища безопаснее держать в Британском музее. Это generalisation по одному случаю: из того, что один зарубежный музей пострадал, не следует, что любые артефакты, возвращённые в любые страны, окажутся в опасности.",
+    "whyWrong": {
+      "A": "Моральная оценка изъятия, не касается логики аргумента.",
+      "B": "Вопрос права собственности — вне аргумента о безопасности.",
+      "D": "Новый довод против политики музея (доступность), а не ошибка в рассуждении.",
+      "E": "Автор не выводит безопасность БМ из безопасности Штандарта — обобщение идёт по зарубежным музеям."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.41.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "fl-06",
+    "type": "flaw",
+    "passage": "For there to be life elsewhere in the universe, there would have to be planets similar to Earth, i.e. small, rocky planets orbiting at the right distance from their star to ensure that they are not so hot that water boils and not so cold that it remains frozen. Until now techniques have not been sensitive enough to detect such planets. The new Kepler telescope is so sensitive that for the first time astronomers will be able to see if there are Earth-sized planets in the 'habitable zone' of their stars - the region where the temperature is right for liquid water to exist at the surface. So if the Kepler telescope finds that such planets exist, we can at last be confident that there is life on planets other than Earth.",
+    "question": "Which of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that Earth-sized planets will have life forms similar to those on Earth."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that the existence of Earth-sized planets in the 'habitable zone' is sufficient for life to exist."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that the Kepler telescope will find Earth-sized planets in the 'habitable zone' of their stars."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that it is necessary to have highly sensitive equipment to detect the existence of planets."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that the presence of liquid water on a planet is not sufficient for life to exist."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: для жизни НУЖНЫ (necessary) планеты земного типа. Conclusion: если такие планеты найдут — жизнь точно есть. Классическая ошибка: necessary condition принято за sufficient. Наличие условий для жизни не гарантирует саму жизнь.",
+    "whyWrong": {
+      "A": "Автор ничего не говорит о форме жизни — вне аргумента.",
+      "C": "Автор говорит «if … finds» — он не предполагает, что найдут.",
+      "D": "Это прямо сказано в тексте (premise), а не скрытое assumption.",
+      "E": "Наоборот: flaw в том, что автор считает условия достаточными, а не недостаточными."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.53.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-07",
+    "type": "flaw",
+    "passage": "Some disabled people find it difficult to gain access to some of our older public buildings because the entrances have steps. The problem is most often solved by installing ramps. All public buildings must be accessible to everyone therefore they must all install ramps.",
+    "question": "Which one of the following identifies the flaw in this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Disabled people must have access to all buildings not just public ones so all buildings should have ramps."
+      },
+      {
+        "key": "B",
+        "text": "Installing ramps in all public buildings would be extremely expensive."
+      },
+      {
+        "key": "C",
+        "text": "It is unreasonable to suggest that disabled people should be able to access all public buildings."
+      },
+      {
+        "key": "D",
+        "text": "Some older public buildings without ramps may be accessible to disabled people."
+      },
+      {
+        "key": "E",
+        "text": "Inaccessible public buildings should be replaced by buildings accessible to all."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Premise: проблема есть у НЕКОТОРЫХ старых зданий со ступеньками; пандус — обычное решение. Conclusion: ВСЕ общественные здания должны поставить пандусы. Generalisation: решение для части зданий распространено на все, хотя многие и без пандусов уже доступны.",
+    "whyWrong": {
+      "A": "Это расширение вывода, а не указание на ошибку.",
+      "B": "Стоимость — практическое возражение, не логический flaw.",
+      "C": "Спорит с premise, который мы принимаем как истинный.",
+      "E": "Альтернативное решение, но не показывает ошибку в переходе «некоторые → все»."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.05.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-08",
+    "type": "flaw",
+    "passage": "When mobile phones were introduced there were concerns about the microwaves produced and the effects that these could have on the brain, given that phones would be held close to the ear when being used. These concerns have been shown to be mistaken since mobile phones are used for sending text messages far more than for making phone calls. Sending a text message does not require the phone to be anywhere near to the brain so it cannot cause any problems.",
+    "question": "Which one of the following identifies the flaw in this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It ignores research showing that microwaves from the phones cannot penetrate far enough to reach the brain."
+      },
+      {
+        "key": "B",
+        "text": "It ignores evidence suggesting that text messaging is only popular in certain age groups."
+      },
+      {
+        "key": "C",
+        "text": "It does not consider uses of mobile phones other than making phone calls and sending text messages."
+      },
+      {
+        "key": "D",
+        "text": "It does not consider other technology such as wireless internet which could cause similar problems."
+      },
+      {
+        "key": "E",
+        "text": "It ignores the possible effects of the phone calls that are made."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Conclusion: опасения насчёт вреда для мозга ошибочны. Premise: телефоном чаще пишут SMS, чем звонят. Но «чаще» не значит «никогда»: звонки всё равно делаются, и телефон у уха. Insufficient reason — автор игнорирует ту часть, ради которой и возникли опасения.",
+    "whyWrong": {
+      "A": "Такое исследование усилило бы вывод автора, а не показало flaw.",
+      "B": "Возрастные группы не меняют того, что звонки всё равно совершаются.",
+      "C": "Другие функции телефона не связаны с риском у уха — irrelevant.",
+      "D": "Другие технологии — вне темы аргумента про телефоны."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.11.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-09",
+    "type": "flaw",
+    "passage": "Over the last twenty years the number of people, including children, classed as overweight, and therefore at risk of serious health problems, has risen alarmingly. This trend could be caused by an increase in the amount people eat or by a decrease in the amount of exercise they take. Most of us exercise less than people did twenty years ago, and the average number of calories consumed per person is now less than it was twenty years ago. So the increase in the number of overweight people is clearly caused by lack of exercise. Thus the government does not need to worry about trying to change people's diets.",
+    "question": "Which one of the following identifies the flaw in this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Some people may exercise more than the average."
+      },
+      {
+        "key": "B",
+        "text": "Some individuals may have increased their calorie intake."
+      },
+      {
+        "key": "C",
+        "text": "The government may need to worry about costs to the health service."
+      },
+      {
+        "key": "D",
+        "text": "Children may use up more calories through exercise than adults."
+      },
+      {
+        "key": "E",
+        "text": "Some individuals may have health problems which cause an increase in weight."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: СРЕДНЕЕ потребление калорий снизилось. Conclusion: рост ожирения вызван только нехваткой движения, диеты менять не нужно. Ошибка: среднее по всем не говорит о конкретной группе — люди с лишним весом могли есть больше, даже если среднее упало. Значит, исключать питание как причину нельзя (causality error).",
+    "whyWrong": {
+      "A": "Те, кто двигается больше среднего, не связаны с причиной ожирения у других.",
+      "C": "Расходы здравоохранения — вне логики вывода о причине.",
+      "D": "Сравнение детей и взрослых не затрагивает вывод о питании.",
+      "E": "Другая причина, но автор сам ограничил варианты едой и движением; главный скачок — про среднее."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.18.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-10",
+    "type": "flaw",
+    "passage": "In 2010 there were over 110,000 incidents of arson (deliberately setting fire to buildings) in the UK in which over 100 people were killed, usually in attacks on people's homes. Only a small percentage of homes have smoke alarms. If more homes had smoke alarms, the number of domestic fires would be significantly reduced. There should be a campaign to persuade people to install smoke alarms in their home as this would reduce the number of deaths.",
+    "question": "Which one of the following identifies the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that having smoke alarms will prevent fires."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that all deaths in fires are from arson attacks."
+      },
+      {
+        "key": "C",
+        "text": "It overlooks the fact that smoke alarms may not work."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that people will be willing to install smoke alarms."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that all arson attacks are on people's homes."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Intermediate conclusion: больше датчиков дыма → меньше пожаров в домах. Но датчик лишь предупреждает о пожаре, а не предотвращает его, тем более поджог. Assumption «датчик предотвращает пожар» ложно → flaw (causality error). Сокращение смертей ещё можно обосновать, но не сокращение числа пожаров.",
+    "whyWrong": {
+      "B": "Автор говорит о смертях при поджогах, но не утверждает, что все смерти от поджогов.",
+      "C": "Поломка датчиков — мелкое возражение, не главный логический скачок.",
+      "D": "Кампания как раз нужна, чтобы убедить людей — это не assumption.",
+      "E": "В тексте сказано «usually» — автор не считает, что все поджоги в домах."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.36.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-11",
+    "type": "flaw",
+    "passage": "The National Farmer's Union (NFU) approves of controlled killing of badgers to reduce their numbers, saying that it is needed to help farming. Badgers are animals believed to be responsible for the spread of bovine tuberculosis which results in large numbers of cows having to be destroyed every year. Animal rights supporters have criticised the proposal, but it is clear that the lives of more cattle can be saved by destroying a smaller number of badgers. This controlled killing should be allowed to go ahead.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It attacks the animal rights supporters rather than their argument."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that the animal rights supporters believe that animals that are living freely have a greater right to life than those that are being bred on farms."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that the animal rights supporters believe that badgers have a greater right to life than cows."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that the arguments from the animal rights supporters are about the number of deaths."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that animal rights supporters always disagree with the NFU."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Тип They say – I say. They say: защитники животных против. I say: погибнет меньше животных (барсуков меньше, чем спасённых коров). Автор отвечает так, будто критика была только о числе смертей. Но защитники могут возражать по другим причинам (сама идея убийства, сомнения в роли барсуков) → слабое опровержение, игнорирует часть аргумента оппонента.",
+    "whyWrong": {
+      "A": "Автор не нападает на личности — он отвечает (пусть плохо) на позицию.",
+      "B": "О правах диких и фермерских животных в тексте нет — вне аргумента.",
+      "C": "Автор не приписывает им такое мнение; его ответ про количество жизней.",
+      "E": "Нигде не сказано «always» — вне текста."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.42.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-12",
+    "type": "flaw",
+    "passage": "One of the fastest-growing beauty treatments in Britain, fish pedicures - where tiny toothless fish called garra rufa smooth feet by eating dead skin - has come under scrutiny from animal rights campaigners. One campaigner said, 'Fish are covered by the Animal Welfare Act. They need a stable environment and clean water, uncontaminated by perfume or lotions.' A spa in London's West End was closed recently by the local council when many of the fish in its pedicure pool died. There should be a complete ban on this type of pedicure, or else there will soon be no garra rufa.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beauty spas which offer fish pedicures are not especially numerous at present."
+      },
+      {
+        "key": "B",
+        "text": "It would be less harmful if people washed their feet before using the spa."
+      },
+      {
+        "key": "C",
+        "text": "Fish in the wild are likely to die if their environment changes."
+      },
+      {
+        "key": "D",
+        "text": "The death of the fish in the London spa may not be a typical occurrence."
+      },
+      {
+        "key": "E",
+        "text": "The public does not immediately associate fish with the Animal Welfare Act."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Premise: в одном спа в Лондоне погибло много рыб. Conclusion: нужен полный запрет, иначе вид исчезнет. Это generalisation / anecdotal evidence: один случай может быть нетипичным и не доказывает угрозу всем garra rufa.",
+    "whyWrong": {
+      "A": "Наоборот, в тексте процедура «fastest-growing»; число спа не показывает ошибку.",
+      "B": "Предлагает альтернативное решение, но не указывает на flaw в рассуждении.",
+      "C": "Про диких рыб — вне аргумента о педикюре.",
+      "E": "Восприятие публики не связано с логикой вывода."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-13",
+    "type": "flaw",
+    "passage": "A restaurant owner who has put grey squirrel on the menu has called it the 'ultimate ethical food'. The grey squirrel, a small, tree-dwelling rodent introduced to Britain over a century ago, is breeding so rapidly that the native red squirrel is disappearing. Encouraging the consumption of the grey species as food may help protect the red one, in her view. The owner added that squirrel meat was free range, low fat and low on air miles. However, we can challenge this, as it is all just a cheap publicity stunt to increase business in the restaurant. Squirrels should not be on the menu!",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It attacks the owner's motive rather than her reasons."
+      },
+      {
+        "key": "B",
+        "text": "It assumes the disappearance of the red squirrel justifies eating the grey squirrel."
+      },
+      {
+        "key": "C",
+        "text": "It attacks the whole notion of an ethical food."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that eating grey squirrels will protect the red squirrel."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that red squirrels don't need protecting."
+      }
+    ],
+    "answer": "A",
+    "explanation": "They say: владелица приводит доводы (защита рыжей белки, free range, low fat). I say: это рекламный трюк → белок не должно быть в меню. Автор не опровергает ни одного довода, а атакует мотив человека (ad hominem). Даже если мотив — реклама, доводы могут быть верными.",
+    "whyWrong": {
+      "B": "Это позиция владелицы, а не assumption автора.",
+      "C": "Автор не спорит с идеей этичной еды в целом.",
+      "D": "Это тоже мысль владелицы; автор её не принимает.",
+      "E": "Автор нигде не говорит о том, что рыжих белок не надо защищать."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.55.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-14",
+    "type": "flaw",
+    "passage": "After looking at interviews conducted with a number of adult learners, our research suggested that the learners who felt they were most successful were all highly motivated. We noticed that early success had heightened motivation in some cases and saw that both success and motivation may be due to a special aptitude for learning. We also noticed that many of those who felt they were most motivated were also learning in favourable conditions or for fun, which meant they may have become motivated since starting their classes. Though these conditions seemed persuasive, the results led us to the same conclusion. It's impossible to learn anything without motivation.",
+    "question": "Which one of the following is NOT a flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that those who felt they were successful actually were."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that those who felt they were motivated actually were."
+      },
+      {
+        "key": "C",
+        "text": "The research does not establish that there are no successful learners who lacked motivation."
+      },
+      {
+        "key": "D",
+        "text": "The research is only concerned with adult learners."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that in order to be motivated you have to have a special aptitude for learning."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Вопрос NOT: ищем то, что аргумент НЕ делает. Conclusion «без мотивации невозможно учиться» опирается на самоощущения взрослых студентов — отсюда flaws A и B (ощущения ≠ факт), C (не доказано, что нет успешных без мотивации) и D (generalisation со взрослых на всех). А про способности автор лишь упоминает как альтернативное объяснение («may be due to»), он не предполагает, что без способностей нет мотивации → E не flaw.",
+    "whyWrong": {
+      "A": "Это реальный flaw: «felt successful» ≠ действительно успешны.",
+      "B": "Это реальный flaw: «felt motivated» ≠ действительно мотивированы.",
+      "C": "Это реальный flaw: вывод «impossible» требует, чтобы не было исключений.",
+      "D": "Это реальный flaw: generalisation со взрослых на всех («anything»)."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.13.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-15",
+    "type": "flaw",
+    "passage": "A nationwide survey showed that the majority of people would not be willing to give up their car in favour of public transport. However, in a recent survey of people living in an area with heavy traffic problems, 76% stated that they would prefer to travel to work by public transport if the system was made more reliable. This shows that the previous findings were wrong. We should, therefore, restrict car use and start a programme of improving the nation's public transport network as soon as possible.",
+    "question": "Which one of the following is the best statement of the flaw in the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It fails to specify which types of public transport are to be improved."
+      },
+      {
+        "key": "B",
+        "text": "The counter arguments are not explained in detail."
+      },
+      {
+        "key": "C",
+        "text": "The statistic presented may not be representative of the whole population."
+      },
+      {
+        "key": "D",
+        "text": "It does not consider the 24% who would not prefer to use public transport."
+      },
+      {
+        "key": "E",
+        "text": "It fails to explain how the public transport system can be improved."
+      }
+    ],
+    "answer": "C",
+    "explanation": "They say: общенациональный опрос — большинство не откажется от машины. I say: опрос в районе с пробками (76%) доказывает, что тот вывод неверен. Ошибка — нерепрезентативная выборка: жители одного проблемного района не отражают всю страну (generalisation). Местный опрос не может опровергнуть национальный.",
+    "whyWrong": {
+      "A": "Детали реализации — не логический flaw.",
+      "B": "Подробность изложения не влияет на логику вывода.",
+      "D": "24% — меньшинство; их игнорирование не главная ошибка.",
+      "E": "Отсутствие плана — не ошибка в переходе от данных к выводу."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.24.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-16",
+    "type": "flaw",
+    "passage": "According to a recent analysis of university entrance records, you are more likely to go to university if your name is John than if it is Wayne. Therefore, if you want your child to go to university, you are better off calling him John than Wayne.",
+    "question": "Which one of the following is the best statement of the flaw in the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It draws a general conclusion from specific evidence."
+      },
+      {
+        "key": "B",
+        "text": "It confuses a necessary condition with a sufficient one."
+      },
+      {
+        "key": "C",
+        "text": "It jumps to a conclusion without any evidence."
+      },
+      {
+        "key": "D",
+        "text": "It confuses a correlation with a cause."
+      },
+      {
+        "key": "E",
+        "text": "It fails to consider other names than Wayne or John."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Premise: среди Джонов больше студентов, чем среди Уэйнов (корреляция). Conclusion: назовите сына Джоном — шансы вырастут (причинность). Correlation ≠ causation: имя может быть связано с третьим фактором (социальный класс, образование родителей), который и влияет на поступление.",
+    "whyWrong": {
+      "A": "Данные взяты из анализа записей, а не из единичного случая.",
+      "B": "Автор не говорит о необходимых/достаточных условиях.",
+      "C": "Доказательство есть (анализ записей), проблема в его интерпретации.",
+      "E": "Другие имена не меняют сравнения Джона и Уэйна."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-17",
+    "type": "flaw",
+    "passage": "Research reveals that, in a given period of the 20th century, top footballers (defined as those who had played for their country's team) lived, on average, almost 5 years longer than middle ranking footballers. We can conclude therefore that for the top footballers, success had a beneficial effect on their lifespan.",
+    "question": "Which one of the following is the best statement of the flaw in the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Life expectancy increased generally in the 20th century."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that the longer lifespan could not be explained by other factors."
+      },
+      {
+        "key": "C",
+        "text": "Living longer is not necessarily a good thing."
+      },
+      {
+        "key": "D",
+        "text": "Playing football regularly may have health benefits which contribute to longer lifespan."
+      },
+      {
+        "key": "E",
+        "text": "The study was limited to footballers in a given period of time."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: топ-футболисты жили в среднем на 5 лет дольше. Conclusion: причина — успех. Causality error / ignoring alternatives: разницу могут объяснить другие факторы (лучшая медицина, доход, изначально крепкое здоровье, благодаря которому они и стали топ-игроками).",
+    "whyWrong": {
+      "A": "Общий рост продолжительности жизни касается обеих групп — не объясняет разницу.",
+      "C": "Ценность долгой жизни — вне логики аргумента.",
+      "D": "Футболом занимались обе группы — это не объясняет разницу между ними.",
+      "E": "Ограничение периодом не мешает выводу о том же периоде."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.41.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-18",
+    "type": "flaw",
+    "passage": "We constantly split our attention between the people we are with and what's happening on our mobile phone screens. On-screen multi-tasking makes us less efficient as well as less emotionally engaged with others. It takes 64 seconds to recover our train of thought after interruption by a message (that's 8.5 hours a week wasted if we check our screens every five minutes) and when we've sent an email or SMS text message, the brain goes through a series of semi-conscious calculations as we wonder when and how the recipient will reply. The result is that we're not 'present' for several minutes afterwards. In order to function effectively in the workplace, we need to switch off our communication hardware.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People may be unwilling to make less use of their mobile phones."
+      },
+      {
+        "key": "B",
+        "text": "We may need to have some 'down time' in order to recharge our mental batteries."
+      },
+      {
+        "key": "C",
+        "text": "In many work environments you may not be allowed to use personal mobile phones."
+      },
+      {
+        "key": "D",
+        "text": "Without the means to send and receive information instantly, our effectiveness may be compromised."
+      },
+      {
+        "key": "E",
+        "text": "It may only be the younger workers who use mobile phone technology to excess."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Problem–solution. Premise: отвлечения на телефон снижают эффективность. Solution: выключить средства связи для эффективной работы. Автор учитывает только минусы связи и игнорирует, что без мгновенного обмена информацией эффективность тоже может упасть → insufficient reason, решение не обязательно приведёт к цели.",
+    "whyWrong": {
+      "A": "Нежелание людей — практическая трудность, не логический flaw.",
+      "B": "«Перерыв» не связан с выводом об отключении связи.",
+      "C": "Если телефоны и так запрещены, это не ослабляет логику автора.",
+      "E": "Кто именно злоупотребляет — не меняет вывода о необходимости отключения."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-19",
+    "type": "flaw",
+    "passage": "When we listen to music, electrical waves in our brains tend to synchronise to the tempo. In a recent study scientists recorded the brain waves of musicians and non-musicians as they listened to music. Although the brain waves of both groups synchronised to many rhythms, those of non-musicians did not synchronise to particularly slow music. The non-musicians reported that they could not keep track of the tempo in slow music. This shows that becoming a musician requires an innate tendency for the brain to synchronise to the tempo of any speed of music.",
+    "question": "Which one of the following identifies a flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The tempo of slow music may be the most difficult tempo for listeners to follow."
+      },
+      {
+        "key": "B",
+        "text": "Musical training may develop the tendency for the brain to synchronise to music."
+      },
+      {
+        "key": "C",
+        "text": "Some of the non-musicians may decide to undertake musical training in the future."
+      },
+      {
+        "key": "D",
+        "text": "Becoming a musician may depend on a number of different abilities."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: у музыкантов мозг синхронизируется с медленной музыкой, у немузыкантов — нет. Conclusion: чтобы стать музыкантом, нужна ВРОЖДЁННАЯ способность. Correlation ≠ causation (обратная причинность): возможно, сама музыкальная подготовка развивает эту способность, а не наоборот.",
+    "whyWrong": {
+      "A": "Это согласуется с данными, но не показывает ошибку в выводе о врождённости.",
+      "C": "Планы немузыкантов на будущее не влияют на вывод.",
+      "D": "Автор говорит «requires» (необходимо), а не «достаточно» — другие способности не противоречат ему."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.30.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-20",
+    "type": "flaw",
+    "passage": "The sale of self-help books that claim to reveal the secret of happiness generated $10 billion in 2009. But if you want to become more contented with life, you shouldn't read these books, because reading them will have the opposite effect. Researchers at the University of Montreal found that those who had read such books were more likely to be anxious and depressed than those who had never read them.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Becoming more contented with life may be an unrealistic goal."
+      },
+      {
+        "key": "B",
+        "text": "Being anxious and depressed may prompt people to read self-help books."
+      },
+      {
+        "key": "C",
+        "text": "Some of those who have never read self-help books may be anxious and depressed."
+      },
+      {
+        "key": "D",
+        "text": "Some people who are anxious and depressed may never read self-help books."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: читатели книг по самопомощи чаще тревожны и подавлены (корреляция). Conclusion: чтение этих книг делает людей несчастнее (причинность). Correlation ≠ causation — обратная причинность: люди могут браться за такие книги именно потому, что уже тревожны и подавлены.",
+    "whyWrong": {
+      "A": "Реалистичность цели не касается логической связи книги → настроение.",
+      "C": "Речь о «more likely», исключения среди нечитающих не вредят выводу.",
+      "D": "То же: отдельные исключения не опровергают статистическую связь."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.36.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-21",
+    "type": "flaw",
+    "passage": "People wonder whether or not machines could ever become conscious, but it's obvious that one day they will. After all, if consciousness is just the result of the working of the brain, and if the brain is just a complicated machine, then what's to stop machines becoming complex enough to be conscious? Every year machines get more and more complex. It's only a matter of time before they acquire consciousness.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is impossible for a machine ever to become conscious."
+      },
+      {
+        "key": "B",
+        "text": "The argument does not specify what 'a matter of time' entails."
+      },
+      {
+        "key": "C",
+        "text": "The argument confuses science fiction with the reality of technological progress."
+      },
+      {
+        "key": "D",
+        "text": "The argument depends on unwarranted claims about the mind and the brain."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Conclusion: «очевидно», что машины станут сознательными. Но вся опора — два условия: «IF сознание — лишь работа мозга» и «IF мозг — лишь сложная машина». Автор их не доказывает, а затем делает уверенный вывод, будто они истинны. Assumption не обоснован → insufficient reason.",
+    "whyWrong": {
+      "A": "Это просто противоположное утверждение, а не описание ошибки.",
+      "B": "Неточность сроков не главное: проблема в недоказанных посылках.",
+      "C": "О научной фантастике в тексте ничего нет — вне аргумента."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.41.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-22",
+    "type": "flaw",
+    "passage": "It is common practice to look online for a loan or a mortgage. This has led to a large number of 'comparison websites' where you type in your details and they search a range of companies for you based on these details. Night after night, there are adverts on television emphasising how much time and money comparison sites could save you. The experience of one user should make you consider the wisdom of using such sites. She gave her details to a comparison website and received no useful results. However, for weeks afterwards she was bombarded with emails and phone calls from companies she had never heard of.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes using the internet is the only way to get a loan."
+      },
+      {
+        "key": "B",
+        "text": "It attacks the website and not what the company does."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that comparison websites save customers money."
+      },
+      {
+        "key": "D",
+        "text": "It assumes everyone uses comparison websites."
+      },
+      {
+        "key": "E",
+        "text": "It draws a conclusion based on one example of how a company operates."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Premise: опыт ОДНОЙ пользовательницы. Conclusion: стоит усомниться в разумности использования таких сайтов вообще. Классический anecdotal evidence: единичный случай не может доказать правило о всех сайтах сравнения.",
+    "whyWrong": {
+      "A": "Автор не утверждает, что интернет — единственный путь.",
+      "B": "Нет атаки на сайт вместо аргумента — это не ad hominem.",
+      "C": "Это утверждают рекламы, а автор как раз сомневается в этом.",
+      "D": "Сказано «common practice», но не «все» — вне аргумента."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-23",
+    "type": "flaw",
+    "passage": "Widespread underage drinking in certain countries prompted their governments to place restrictions on selling alcohol to young people. The aim was to protect young people's health, but the result was not as intended. Soon after the restrictions were in place, hospitals saw several cases of young people becoming ill as a result of drinking alcohol-based liquids such as medical spirits, ethanol solutions and perfumes. The young people claimed that the restriction on legal alcohol was the main reason they were drinking other substances. If the restrictions were abolished, the health risk would be reduced.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that restrictions encourage young people to drink alcohol."
+      },
+      {
+        "key": "B",
+        "text": "It ignores the role of education in encouraging young people to drink alcohol responsibly."
+      },
+      {
+        "key": "C",
+        "text": "It ignores the problem of people drinking dangerous substances because they cannot afford to buy alcohol legally."
+      },
+      {
+        "key": "D",
+        "text": "It does not take into account the social and cultural importance of drinking alcohol."
+      },
+      {
+        "key": "E",
+        "text": "It ignores the fact that if there had been no restrictions more young people would have suffered from drinking alcohol."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Problem–solution. Premise: после ограничений было несколько случаев отравления суррогатами. Solution: отменить ограничения → риск для здоровья снизится. Автор смотрит только на новый вред и игнорирует, что без ограничений больше молодёжи пострадало бы от обычного алкоголя (ради этого их и вводили). Insufficient reason: «несколько случаев» не доказывают, что общий вред вырос.",
+    "whyWrong": {
+      "A": "Автор говорит, что ограничения толкают к суррогатам, а не к алкоголю.",
+      "B": "Роль образования — другая тема, вне аргумента.",
+      "C": "Цена алкоголя не обсуждается — вне текста.",
+      "D": "Культурное значение алкоголя не связано с выводом о здоровье."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.02.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-24",
+    "type": "flaw",
+    "passage": "Researchers have found that middle-aged men with bigger waist measurements have an increased risk of developing prostate cancer. They found that, for every extra ten centimetres a man had on his waist, his risk of developing the most aggressive form of prostate cancer was raised by 13 per cent. Early results suggest the increased risk is linked with the disruption to testosterone and other hormones that occurs with weight gain. This shows that middle-aged men can prevent the development of prostate cancer by eating a healthy diet and taking regular exercise.",
+    "question": "Which one of the following best expresses a flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It ignores the fact that weight gain is a factor in other forms of cancer."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that major changes to diet and exercise are achievable by all men."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that losing weight is sufficient to avoid developing prostate cancer."
+      },
+      {
+        "key": "D",
+        "text": "It fails to note the role of hormone disruption in other forms of cancer."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: большая талия ПОВЫШАЕТ РИСК рака. Conclusion: здоровым питанием и спортом мужчины МОГУТ ПРЕДОТВРАТИТЬ рак. Вывод сильнее данных: снижение одного фактора риска уменьшает риск, но не гарантирует, что рака не будет. Автор путает «снижает риск» с «достаточно, чтобы избежать» (necessary/sufficient, insufficient reason).",
+    "whyWrong": {
+      "A": "Другие виды рака — вне вывода о раке простаты.",
+      "B": "Автор говорит «can prevent», а не что все смогут — это не ключевой flaw.",
+      "D": "Гормоны и другие виды рака — irrelevant для этого вывода."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.16.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-25",
+    "type": "flaw",
+    "passage": "We often hear about childhood stars having breakdowns in later life. Celebrity gossip magazines regularly feature stories revelling in the decline of a once innocent and adored child actor into a troubled twenty-something going through painful relationship break-ups and battles with drug addictions. Their fate is inevitable given the moral bankruptcy of show business: the industry is steeped in sex, alcohol and drugs. Parents choosing to expose their children to these evils at such a vulnerable age must take the blame for their struggles with them in later life. Given the lasting damage, I would argue that it is actually child abuse to place a minor into such an environment. As part of our policy of child protection, it should be illegal to let your child work in show business.",
+    "question": "Which of the following expresses a flaw in the above argument?\n\n1 Break-ups and mental breakdowns do not occur only to childhood stars; they can happen to anyone.\n\n2 Being adored as a child is not an adequate explanation for addictions or broken relationships in later life.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "both 1 and 2"
+      },
+      {
+        "key": "D",
+        "text": "neither 1 nor 2"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Conclusion: шоу-бизнес неизбежно ломает детей → запретить детям там работать. Утверждение 1 — flaw: расставания и срывы бывают у кого угодно, значит, автор приписывает их шоу-бизнесу, не рассматривая других причин (causality error; плюс опора на истории из жёлтой прессы). Утверждение 2 — не flaw: автор нигде не утверждает, что причина — то, что ребёнка обожали; он винит среду шоу-бизнеса.",
+    "whyWrong": {
+      "B": "Утверждение 2 спорит с тезисом, которого у автора нет (он винит среду, а не обожание).",
+      "C": "Утверждение 2 не описывает ошибку автора, поэтому «оба» неверно.",
+      "D": "Утверждение 1 действительно указывает на игнорирование альтернативных причин."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.22.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "fl-26",
+    "type": "flaw",
+    "passage": "Two hundred years ago the average woman in a rich nation could expect to give birth to 8.5 children and to die around her fifty-fifth birthday. By 1920 the birth rate had halved to 4.2 children and women's life expectancy had risen to almost seventy years. We can conclude, therefore, that the heavy biological toll of childbirth on women means that the more times they give birth, the faster they age and the more likely they are to die early.",
+    "question": "Which one of the following best expresses the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that, historically, women were ignorant of the toll childbirth takes."
+      },
+      {
+        "key": "B",
+        "text": "It draws conclusions which relate only to women in rich nations."
+      },
+      {
+        "key": "C",
+        "text": "It fails to note falling infant mortality rates in the given time period."
+      },
+      {
+        "key": "D",
+        "text": "It implies that all women who have multiple pregnancies will die early."
+      },
+      {
+        "key": "E",
+        "text": "It fails to consider other factors that might have improved women's life expectancy."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Premise: за 100+ лет рождаемость упала вдвое, а продолжительность жизни женщин выросла. Conclusion: роды ускоряют старение и раннюю смерть. Два тренда совпали по времени → correlation ≠ causation. Автор игнорирует другие причины роста продолжительности жизни: медицина, гигиена, питание.",
+    "whyWrong": {
+      "A": "Осведомлённость женщин не играет роли в аргументе.",
+      "B": "Данные и так про богатые страны — это не ошибка вывода.",
+      "C": "Детская смертность — не о продолжительности жизни матерей.",
+      "D": "Автор говорит «more likely» — о вероятности, а не о всех женщинах."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.28.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-27",
+    "type": "flaw",
+    "passage": "Functional magnetic resonance imaging (fMRI) is a neuroimaging procedure that maps brain activity by detecting blood flow changes. One recent finding of fMRI research relates to variation amongst individuals with respect to patterns of connectivity across regions of the brain. People with strong brain region connectivity were found more likely to exhibit various 'positive' lifestyle traits, including high educational attainment and high levels of life satisfaction. People with weaker connectivity were more likely to exhibit 'negative' qualities, including higher levels of mental illness and substance abuse issues. A beneficial use of fMRI technology would be to conduct 'brain training' for those with weaker connectivity. If exercises were developed to help people learn to regulate their brain activity so that their brain connectivity was improved, they too could benefit from more 'positive' lifestyle attributes.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that everyone considers high educational attainment levels to constitute a 'positive' lifestyle trait."
+      },
+      {
+        "key": "B",
+        "text": "It ignores the more critical health care needs that could be addressed through the use of fMRI technology."
+      },
+      {
+        "key": "C",
+        "text": "It assumes that just because 'positive' traits are associated with strong brain connectivity these traits are caused by the strong connectivity."
+      },
+      {
+        "key": "D",
+        "text": "It ignores the fact that some people whose brain connectivity has been damaged through injury are still able to lead productive lives."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: сильная связность мозга СВЯЗАНА с «позитивными» чертами. Solution: тренировать связность → получим позитивные черты. Correlation ≠ causation: возможно, образование и удовлетворённость жизнью сами укрепляют связность, или обе вещи вызваны третьим фактором.",
+    "whyWrong": {
+      "A": "Спор о том, что считать «позитивным», не влияет на логику вывода.",
+      "B": "Другие медицинские приоритеты — вне аргумента.",
+      "D": "Отдельные исключения не опровергают связь «more likely»."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.33.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-28",
+    "type": "flaw",
+    "passage": "One of the populations with the highest life expectancy is Iceland. The people there are very healthy, as indicated by the low incidence of diabetes, obesity, heart disease and diet related cancers. Their diet is rich in good quality local fish, and meat and dairy products from grass fed animals. The fish and meat is all caught, produced and processed on a small scale. If we want to live long and healthy lives we should adopt the Icelanders' diet.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There may be other reasons for the Icelanders' health and longevity."
+      },
+      {
+        "key": "B",
+        "text": "People may not like being told what they should eat."
+      },
+      {
+        "key": "C",
+        "text": "The Icelandic diet may be prohibitively expensive elsewhere."
+      },
+      {
+        "key": "D",
+        "text": "There may be insufficient space in many countries to raise grass fed animals."
+      },
+      {
+        "key": "E",
+        "text": "Vegetarians may not be able to live on an Icelandic diet."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Premise: исландцы здоровы и долго живут; у них такая-то диета. Conclusion: переймём диету — будем жить долго. Автор предполагает, что причина именно в еде, игнорируя альтернативы: генетика, экология, медицина, образ жизни (ignoring alternative explanations / correlation ≠ causation).",
+    "whyWrong": {
+      "B": "Нежелание людей — практическое возражение, не flaw.",
+      "C": "Стоимость — практическая трудность, не логическая ошибка.",
+      "D": "Нехватка места — проблема реализации, а не логики.",
+      "E": "Касается лишь части людей и не затрагивает причинную связь."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.45.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-29",
+    "type": "flaw",
+    "passage": "Recent research in the USA has found that areas with more dentists per person have much lower rates of obesity than neighbouring areas of similar population size. Clearly, public health authorities concerned with obesity rates should focus more resources on the provision of dental care. Dentists are a neglected asset in the struggle against the serious health problems associated with obesity.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes dental care in the USA is somewhat similar to that found elsewhere."
+      },
+      {
+        "key": "B",
+        "text": "It assumes that obesity rates should be a priority concern for public health authorities."
+      },
+      {
+        "key": "C",
+        "text": "It ignores factors that might prevent public health authorities from spending more on obesity and related conditions."
+      },
+      {
+        "key": "D",
+        "text": "It ignores the fact that help and advice concerning obesity can be delivered in a variety of ways."
+      },
+      {
+        "key": "E",
+        "text": "It assumes that a higher number of dentists causes lower obesity rates."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Premise: где больше стоматологов, там меньше ожирения (корреляция). Solution: вкладываться в стоматологию для борьбы с ожирением. Correlation ≠ causation: оба явления могут объясняться третьим фактором — например, более высоким доходом района.",
+    "whyWrong": {
+      "A": "Автор говорит только про США — сравнение с другими странами не нужно.",
+      "B": "Вывод условный («concerned with obesity») — приоритетность не предполагается.",
+      "C": "Бюджетные ограничения — практическая трудность, а не flaw.",
+      "D": "Наличие других способов не отменяет предложения автора."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.51.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-30",
+    "type": "flaw",
+    "passage": "It never fails. The only time both political parties are willing to work together in the US Congress is when they're cooking up really bad ideas. If they've found a new way to cause trouble, reduce freedom, or generally damage the health of the nation, they work together just fine. This time, the brilliant idea is a sales tax on goods bought on the internet, similar to the current sales tax imposed upon goods bought in physical stores. If the economy is to get stronger, charging consumers more is not a wise move. A tremendous number of people buy online, and if the cost of buying online increases, internet sales will go down, and companies will sell fewer products and have lower profits. Net tax receipts will therefore be less, which means that states and the federal government will collect less revenue, and have less to spend on things like education and healthcare. This is why an internet sales tax is such an unbelievably bad idea.",
+    "question": "Which one of the following best expresses the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It attacks the people who came up with the idea rather than the idea itself."
+      },
+      {
+        "key": "B",
+        "text": "It fails to take into account the possibility that people who would have bought online will buy from physical stores instead."
+      },
+      {
+        "key": "C",
+        "text": "It wrongly proceeds on the basis that the economy will suffer only if sales fall."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that, if internet sales fall after introducing an internet sales tax, then the introduction of an internet sales tax will have been the cause of the falling sales."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Цепочка: налог → онлайн-продажи падают → компании продают меньше → меньше налогов. Слабое звено — переход «онлайн-продажи упали» → «компании продают меньше вообще». Автор игнорирует альтернативу: покупатели могут просто перейти в обычные магазины, и общие продажи (и налоги) не упадут → ignoring alternatives.",
+    "whyWrong": {
+      "A": "Нападки на Конгресс есть, но вывод опирается на доводы о самой идее — это не главный flaw.",
+      "C": "Автор не говорит, что экономика страдает ТОЛЬКО при падении продаж.",
+      "D": "Аргумент — прогноз; он не делает вывод о причине уже случившегося падения."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.22.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-31",
+    "type": "flaw",
+    "passage": "Increasingly, the quality of a teacher, and of his or her lessons, is to be judged by feedback from their pupils. This is dangerous, as pupils have a tendency to focus too much on whether or not they enjoyed the lesson, in other words, on how much 'fun' they found it. The purpose of education, however, is not to keep children entertained; it is not to make their lives more fun. Arguably, it is not even to make them happier, per se. The purpose of schools is to make their pupils better, more educated people. This is all that matters, and therefore it is whether the teacher succeeds at this - not at being a children's entertainer - that counts.",
+    "question": "Which one of the following is a flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "By simply asserting that the purpose of education is not even to make people happier, the argument rests on a questionable contention."
+      },
+      {
+        "key": "B",
+        "text": "It doesn't specify precisely what it means by making someone a better, more educated person."
+      },
+      {
+        "key": "C",
+        "text": "The comparison with being a children's entertainer is an unfair exaggeration of what a teacher tries to do by making lessons more fun."
+      },
+      {
+        "key": "D",
+        "text": "It fails to consider that enjoying lessons could result in pupils ending up better educated."
+      },
+      {
+        "key": "E",
+        "text": "It patronises young people by thinking that their judgement will be based solely on how much fun they found the lesson."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Автор противопоставляет «весёлые уроки» и «образование», как будто это несовместимые цели (false dilemma). Conclusion: отзывы учеников о «fun» опасны для оценки учителя. Но интересный урок может как раз помогать лучше учиться — автор не рассматривает эту связь, значит отзыв о «fun» не обязательно противоречит цели образования.",
+    "whyWrong": {
+      "A": "Сказано «arguably» и это не опора вывода — главный flaw в другом.",
+      "B": "Отсутствие точного определения — мелочь, не ломает логику.",
+      "C": "Сравнение — риторика, вывод от него не зависит.",
+      "E": "Автор говорит «tendency to focus too much», а не «solely» — искажение текста."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.53.png; drawing ex/Снимок экрана 2025-11-03 в 18.25.10.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-32",
+    "type": "flaw",
+    "passage": "Anyone who lends money to anyone else without a licence is committing an offence under UK law. Some unlicensed money lenders charge excessive rates of interest, and many use threats and violence to enforce payment. It is important to protect poor and vulnerable people from being exploited in this way. So anyone convicted of this offence should be sent to prison.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It appeals to the reader's emotions by describing some people as 'poor and vulnerable'."
+      },
+      {
+        "key": "B",
+        "text": "It draws a conclusion about all unlicensed money lenders on the basis of evidence about some of them."
+      },
+      {
+        "key": "C",
+        "text": "It makes a personal attack on the unlicensed money lenders."
+      },
+      {
+        "key": "D",
+        "text": "It restricts the options between licensed and unlicensed money lenders."
+      },
+      {
+        "key": "E",
+        "text": "It wrongly assumes that licensed money lenders do not charge excessive rates of interest."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premise: НЕКОТОРЫЕ нелицензированные кредиторы берут грабительские проценты, многие угрожают. Conclusion: ЛЮБОГО осуждённого — в тюрьму. Generalisation: вывод о всех сделан по части группы. Под закон попадает и тот, кто просто одолжил деньги другу без процентов и угроз.",
+    "whyWrong": {
+      "A": "Описание «poor and vulnerable» уместно и не является ошибкой рассуждения.",
+      "C": "Описание реальных действий — не ad hominem.",
+      "D": "Ложной дилеммы нет — выбор не ограничивается.",
+      "E": "Про лицензированных кредиторов аргумент ничего не предполагает."
+    },
+    "difficulty": 1,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.08.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-33",
+    "type": "flaw",
+    "passage": "Television has had an adverse effect on family communication. Why? Because instead of talking together, as they did in the past, families now tend to sit round the small, or not-so-small, screen. They watch and listen rather than discuss. They are passive rather than active. Instead of participating, they are content to be entertained. Consequently, television dampens people's ability to think for themselves.",
+    "question": "Which one of the following identifies a flaw in the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The initial assertion is contradicted by the conclusion."
+      },
+      {
+        "key": "B",
+        "text": "The reasons are not relevant to the stated conclusion."
+      },
+      {
+        "key": "C",
+        "text": "It makes a generalisation on the basis of a particular example."
+      },
+      {
+        "key": "D",
+        "text": "It assumes that what was right in the past is right for the present."
+      },
+      {
+        "key": "E",
+        "text": "The argument is circular in that it assumes what it sets out to conclude."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Все доводы — о том, что семьи меньше общаются: смотрят вместо того, чтобы обсуждать, пассивны во время просмотра. Но итоговый conclusion совсем о другом — что ТВ снижает способность думать самостоятельно. Пассивность во время просмотра и меньше разговоров не показывают, что люди хуже думают → доводы не относятся к заявленному выводу (insufficient reason / jump to conclusion).",
+    "whyWrong": {
+      "A": "Начальное утверждение и вывод не противоречат друг другу — они просто про разное.",
+      "C": "Частного примера в тексте нет — речь о семьях в целом.",
+      "D": "Автор не говорит, что прошлое было «правильным» — вне аргумента.",
+      "E": "Вывод о мышлении нигде не заложен в доводах — круговой логики нет."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.14.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "fl-34",
+    "type": "flaw",
+    "passage": "It is all very well for Europeans to expect African farmers and villagers to show the same enthusiasm for lion protection schemes as 'wildlife tourists' and armchair conservationists who deplore the killing or even the fencing-in of these noble and celebrated creatures. But it is estimated that the average farm in Tanzania loses the equivalent of £600 a year in livestock due to lions straying outside the boundaries of the national parks where they are protected and growing in numbers. When out hunting, lions do not respect the difference between another wild animal and a domesticated beast that is owned by someone and often of priceless value to that person. Most European countries would not tolerate the presence of huge, wild, man-eating cats roaming wild in the countryside, decimating their profits and killing their children. They have proved this by hunting many native species perceived as dangerous - wolves, bears, boar - to extinction, or by destroying their habitats. Why should Africa be different?",
+    "question": "Which one of the following identifies a flaw in the above reasoning?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The fact that other countries have failed to protect their wildlife heritage does not make it right."
+      },
+      {
+        "key": "B",
+        "text": "Farmers in the UK are strong advocates of the culling of badgers to protect cattle from TB."
+      },
+      {
+        "key": "C",
+        "text": "Many rural African communities are very poor and lions are a serious threat to their economic survival."
+      },
+      {
+        "key": "D",
+        "text": "Without protection lions would soon become an endangered species in the wild."
+      },
+      {
+        "key": "E",
+        "text": "Tourism has already suffered in Africa due to the scarcity of many large game animals."
+      }
+    ],
+    "answer": "A",
+    "explanation": "They say: европейцы ждут от африканцев защиты львов. I say: сами европейцы истребили своих опасных зверей → почему Африка должна быть другой? Implied conclusion: африканцы тоже вправе не защищать львов. Flaw: то, что другие поступили плохо, не делает такой поступок правильным («two wrongs don't make a right») — insufficient reason.",
+    "whyWrong": {
+      "B": "Это ещё один пример, поддерживающий автора, а не ошибка.",
+      "C": "Это усиливает позицию автора, а не указывает на flaw.",
+      "D": "Это контраргумент по сути, но не показывает ошибку в логике сравнения с Европой.",
+      "E": "Влияние на туризм — новый факт вне аргумента."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.28.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-35",
+    "type": "flaw",
+    "passage": "When it comes to genius, the only possibilities are that it is something innate in people, or it is something to do with their upbringing. It is hard to imagine how simply bringing someone up in a certain way would be enough to turn them into a Mozart or a Shakespeare or an Einstein. Mozart after all was writing complex music as a young child; it is difficult to explain how environment could have had such a significant influence by the age of five. It must therefore be the case that genius is something that is wholly innate.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It assumes that genius has to be evident at an early age."
+      },
+      {
+        "key": "B",
+        "text": "It is impossible to draw conclusions about questions of nature and nurture with such certainty."
+      },
+      {
+        "key": "C",
+        "text": "Just because genius cannot be wholly explained by upbringing, this does not mean that upbringing is not an important factor."
+      },
+      {
+        "key": "D",
+        "text": "The argument does not specify exactly what is meant by 'genius'."
+      },
+      {
+        "key": "E",
+        "text": "The fact that something is hard to imagine does not mean that it is not true."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: трудно представить, что одного воспитания ДОСТАТОЧНО, чтобы получился гений. Conclusion: гениальность ПОЛНОСТЬЮ врождённая. Скачок: из «воспитание не объясняет всё» автор делает «воспитание не играет роли». Это false dilemma — игнорируется вариант, что работают оба фактора вместе.",
+    "whyWrong": {
+      "A": "Пример с Моцартом — иллюстрация, автор не утверждает, что гениальность всегда видна рано.",
+      "B": "Слишком общее утверждение, не называет конкретную ошибку.",
+      "D": "Отсутствие определения — мелочь, не главный логический скачок.",
+      "E": "Тоже слабость, но даже если признать, что одного воспитания мало, вывод «wholly innate» всё равно не следует — главный flaw в C."
+    },
+    "difficulty": 3,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.36.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "fl-36",
+    "type": "flaw",
+    "passage": "When mobile phones first became relatively inexpensive many parents bought them for their teenage children on the grounds that having access to a phone would keep them safe. High profile cases of abduction at the time underscored the need to improve safety for young people. But today mobile phones invariably have access to the internet, which has made young people vulnerable to stalking and cyberbullying. Since the stated case for buying teenagers mobile phones was to keep them safe, we should now restrict their access to them.",
+    "question": "Which one of the following is the best statement of the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The incidence of cyberbullying and stalking does not undermine the respects in which mobile phones keep teenagers safe."
+      },
+      {
+        "key": "B",
+        "text": "If you restrict young people's access to mobile phones they will continue to bully one another on other devices."
+      },
+      {
+        "key": "C",
+        "text": "Access to mobile phones has not stopped teenagers from being attacked while out alone at night."
+      },
+      {
+        "key": "D",
+        "text": "The majority of teenagers are not affected by the problems of stalking and cyberbullying."
+      },
+      {
+        "key": "E",
+        "text": "It ignores the fact that there are other ways of keeping children safe."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Premise: телефоны покупали ради безопасности, но интернет добавил новые риски. Conclusion: ограничить подросткам доступ к телефонам. Автор игнорирует, что телефон по-прежнему защищает в тех ситуациях, ради которых его покупали (связь при угрозе похищения). Новый риск не отменяет старую пользу → insufficient reason.",
+    "whyWrong": {
+      "B": "Это про эффективность ограничения для буллинга, но не про логику «безопасность → ограничить».",
+      "C": "Это скорее поддерживает автора (телефон не всегда защищает).",
+      "D": "Даже если большинство не страдает, вывод о риске может оставаться — не главный flaw.",
+      "E": "Другие способы защиты не показывают ошибку в рассуждении автора."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-37",
+    "type": "flaw",
+    "passage": "Welfare benefits create a culture of dependency and an unproductive workforce. There are people who stay on welfare benefits for years and never look for employment. Two years ago the government introduced tougher restrictions on the eligibility to receive benefits and the number of recipients has now fallen by 20%. The government should therefore toughen these restrictions even more to further reduce the number of welfare claimants.",
+    "question": "Which one of the following identifies the flaw in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It rests on the false assumption that people are happy to stay on benefits and not look for work."
+      },
+      {
+        "key": "B",
+        "text": "It gives the impression that the benefits are undeserved."
+      },
+      {
+        "key": "C",
+        "text": "It ignores the possibility of other causes for the fall in the number of welfare recipients."
+      },
+      {
+        "key": "D",
+        "text": "It equates the recipients of benefits with an unproductive workforce."
+      },
+      {
+        "key": "E",
+        "text": "It implies that welfare recipients are in this situation due to their own fault."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise: ввели ограничения → через два года получателей стало на 20% меньше. Conclusion: ужесточить ещё. Автор считает, что снижение вызвано именно ограничениями (post hoc), игнорируя альтернативы: рост экономики, новые рабочие места. Causality error / ignoring alternative explanations.",
+    "whyWrong": {
+      "A": "Автор говорит лишь о «некоторых» людях, а не обо всех получателях.",
+      "B": "Оценочное впечатление, не логическая ошибка в выводе.",
+      "D": "Это premise автора, мы принимаем его как данное.",
+      "E": "Вопрос вины — вне логики перехода «ограничения → снижение»."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.53.png",
+    "confidence": "high"
+  },
+  {
+    "id": "fl-38",
+    "type": "flaw",
+    "passage": "Many countries are experimenting with legalising previously illegal substances, including marijuana and heroin. The rationale for the legalisation movement includes concerns about the financial and social burden of the so-called 'war on drugs', which is widely considered to be a failure, anyway. But what drug legalisation advocates forget is why certain substances were made illegal in the first place: taking them leads to behaviours that are harmful both to users and to the people around them. For evidence of such effects, we only need to look to Colorado in the USA. Following the state's recent legalisation of marijuana, the rates of murder and of violent crime overall increased. This example shows that the drug legalisation movement is as dangerous as it is misguided.",
+    "question": "Which of the following describe(s) flaws in the reasoning of the above argument?\n\n1 It assumes that because the crime rise in Colorado occurred after marijuana was legalised, the rise was caused by this change in law.\n\n2 It fails to acknowledge the problems associated with other substances which are already legal and more socially acceptable.\n\n3 It concludes that drug legalisation has negative effects based just on the evidence from one place.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "key": "D",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "E",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "F",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "G",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Premise: после легализации марихуаны в Колорадо выросло число убийств и насильственных преступлений. Conclusion: всё движение за легализацию опасно. Утверждение 1 — flaw: «после» ≠ «вследствие» (correlation ≠ causation), рост преступности мог иметь другие причины. Утверждение 3 — flaw: вывод обо всех странах и всех наркотиках сделан по одному штату (generalisation). Утверждение 2 — не flaw: проблемы легальных веществ не касаются логики этого аргумента.",
+    "whyWrong": {
+      "A": "Не учтено 3: generalisation по одному штату — тоже реальный flaw.",
+      "B": "2 не flaw: легальные вещества — вне аргумента.",
+      "C": "Не учтено 1: «после» ≠ «из-за» — главный causal flaw.",
+      "D": "2 не flaw, а 3 пропущено.",
+      "F": "2 не flaw, а 1 пропущено.",
+      "G": "2 лишнее: проблемы легальных веществ не ослабляют логику автора."
+    },
+    "difficulty": 2,
+    "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.35.png",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,553 @@
+[
+  {
+    "id": "ps-01",
+    "passage": "Sally owns a small business which produces hand-crafted jewellery. The materials used to create a necklace cost €1.50 on average. She pays her staff €5.40 an hour. For a standard piece of jewellery she charges 70% more than it costs to produce.\n\nTo make a particular Italian-style glass necklace it takes 30 minutes.",
+    "question": "How much does she sell this single necklace for?",
+    "options": [
+      {
+        "key": "A",
+        "text": "€11.73"
+      },
+      {
+        "key": "B",
+        "text": "€2.94"
+      },
+      {
+        "key": "C",
+        "text": "€7.14"
+      },
+      {
+        "key": "D",
+        "text": "€11.34"
+      },
+      {
+        "key": "E",
+        "text": "€5.40"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Себестоимость = материалы + оплата труда за 30 минут: 1.50 + 5.40 × 0.5 = 1.50 + 2.70 = €4.20. Наценка 70% означает цену = 4.20 × 1.7 = €7.14. Ловушки: взять полный час работы или умножить на 0.7 вместо 1.7.",
+    "whyWrong": {
+      "A": "посчитали труд за целый час: (1.50 + 5.40) × 1.7",
+      "B": "взяли только наценку 70% (4.20 × 0.7), забыли прибавить себестоимость",
+      "D": "умножили на 2.7 вместо 1.7 (4.20 × 2.7)",
+      "E": "это просто почасовая ставка, а не цена ожерелья"
+    },
+    "difficulty": 1,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.43.46.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-02",
+    "passage": "Tessa makes bracelets. She works five days each week, from Monday to Friday. Her contract requires her to make a minimum of 150 bracelets every working day, for which she is paid a basic wage of $320 per week. She can also earn a bonus of $3 per bracelet for every one above 175 that she makes on any particular day.\n\nLast week, Tessa earned $515 in total. On Friday she made 205 bracelets, the most she has ever made in one day.",
+    "question": "What is the minimum number of bracelets that Tessa made last week?",
+    "options": [
+      {
+        "key": "A",
+        "text": "940"
+      },
+      {
+        "key": "B",
+        "text": "805"
+      },
+      {
+        "key": "C",
+        "text": "890"
+      },
+      {
+        "key": "D",
+        "text": "865"
+      },
+      {
+        "key": "E",
+        "text": "815"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Бонус = 515 − 320 = $195 → 195 / 3 = 65 браслетов сверх 175. В пятницу 205 → 30 сверх нормы, на Пн–Чт остаётся 35. Чтобы общее число было минимальным, бонусные браслеты собираем в как можно меньше дней, но ни в один день нельзя сделать ≥ 205 (пятница — рекорд), т.е. максимум 29 сверх 175 в день → нужно 2 дня: 2 × 175 + 35 = 385. Остальные 2 дня — минимум по 150 = 300. Итого 205 + 385 + 300 = 890.",
+    "whyWrong": {
+      "A": "считали, что все четыре дня были выше 175 (4 × 175 + 35 + 205)",
+      "B": "забыли бонус: 4 × 150 + 205",
+      "D": "уложили все 35 бонусных в один день (210 браслетов) — это больше рекордных 205",
+      "E": "начисляли бонус сверх 150, а не сверх 175 (5 × 150 + 65)"
+    },
+    "difficulty": 3,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.43.55.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-03",
+    "passage": "The owner of a hotel needs to decorate 20 rooms. He has found prices for four different types of interior wood paint and calculated the volume of paint he needs for each room. He will use the same type of paint for all the rooms.\n\nType of paint | 375 ml | 750 ml | 1.25 l | 2.5 l | Volume needed per room\nNon Drip Gloss | €4.50 | €8.00 | €10.00 | €16.00 | 1.4 litres\nSatinwood | €5.00 | €8.00 | €11.00 | €20.00 | 1.1 litres\nQuick Dry Gloss | N/A | €10.00 | N/A | €20.00 | 1.0 litres\nOnce Gloss | €4.50 | €8.00 | €12.00 | €18.00 | 0.8 litres",
+    "question": "What is the least amount he needs to spend on paint?",
+    "options": [
+      {
+        "key": "A",
+        "text": "€116"
+      },
+      {
+        "key": "B",
+        "text": "€120"
+      },
+      {
+        "key": "C",
+        "text": "€126"
+      },
+      {
+        "key": "D",
+        "text": "€112"
+      },
+      {
+        "key": "E",
+        "text": "€108"
+      }
+    ],
+    "answer": "B",
+    "image": "img/ps-03.png",
+    "explanation": "Считаем общий объём на 20 комнат и покупаем в основном самыми выгодными банками 2.5 л. Non Drip: 28 л = 11 × 2.5 (€176) + 0.75 л (€8) = €184. Satinwood: 22 л = 8 × 2.5 (€160) + 1.25 л + 0.75 л (€19) = €179. Quick Dry: 20 л = 8 × 2.5 = €160. Once Gloss: 16 л = 6 × 2.5 (€108) + 1 л → дешевле всего банка 1.25 л (€12) → €120. Минимум — €120 (Once Gloss).",
+    "whyWrong": {
+      "A": "докупили 750 мл вместо 1.25 л: 15.75 л — краски не хватает",
+      "C": "купили 7 банок по 2.5 л (€126) — дороже, чем 6 × 2.5 л + 1.25 л",
+      "D": "неверный подсчёт (например, 6 × 2.5 л + 375 мл — объёма всё равно не хватает)",
+      "E": "6 банок по 2.5 л = 15 л, а нужно 16 л — забыли про недостающий литр"
+    },
+    "difficulty": 3,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.09.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-04",
+    "passage": "The diagram below shows the layout of a game playing board with the square board numbered as indicated. The numbers on the board start with 1 on the bottom left and finish with 25 at the top right.\n\n21 22 23 24 25\n20 19 18 17 16\n11 12 13 14 15\n10 9 8 7 6\n1 2 3 4 5\n\nA larger, square playing board is numbered in a similar way and divided into pieces which fit together to make the whole board. One piece of this larger board is shown below (27 is above 16, 26 is above 17, 18 is to the right of 17, 12 is below 17):\n\n27 26\n16 17 18\n   12",
+    "question": "How many squares are there on this larger board?",
+    "options": [
+      {
+        "key": "A",
+        "text": "49"
+      },
+      {
+        "key": "B",
+        "text": "81"
+      },
+      {
+        "key": "C",
+        "text": "25"
+      },
+      {
+        "key": "D",
+        "text": "121"
+      },
+      {
+        "key": "E",
+        "text": "64"
+      }
+    ],
+    "answer": "A",
+    "image": "img/ps-04.png",
+    "explanation": "Нумерация идёт «змейкой»: ряды по очереди слева направо и справа налево. Тогда для клетки в ряду «слева направо» разность с соседом сверху плюс разность с соседом снизу всегда равна 2n (n — длина стороны): на малой доске для 13: (18 − 13) + (13 − 8) = 10 = 2 × 5. На куске: 17 − 12 = 5 и 26 − 17 = 9, сумма 14 = 2n → n = 7. Проверка: 17 в 3-м ряду, 3-й столбец (2 × 7 + 3); над 16 стоит 27 ✓. Клеток 7 × 7 = 49.",
+    "whyWrong": {
+      "B": "неверно определили сторону доски (9 × 9) — разности 5 и 9 не подходят",
+      "C": "это малая доска 5 × 5, а спрашивают про большую",
+      "D": "неверный подсчёт стороны (11 × 11)",
+      "E": "доска 8 × 8 — неверный подсчёт; при n = 8 сумма разностей была бы 16, а не 14"
+    },
+    "difficulty": 3,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.27.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-05",
+    "passage": "A café owner makes 50 mini pizzas and 50 flapjacks for sale during the day. The pizzas are sold for $2.00 each and the flapjacks are sold for $1.00 each. However, by the end of lunchtime there are 10 mini pizzas still unsold and 15 flapjacks unsold, so the price of each is halved for the afternoon. At the end of the day there are still 2 mini pizzas and 1 flapjack left which are given away free to the last customer.\n\nIf the original 50 mini pizzas and 50 flapjacks had a combined production cost of $30.00,",
+    "question": "How much profit is made on the sale of the mini pizzas and flapjacks for the day?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$100.00"
+      },
+      {
+        "key": "B",
+        "text": "$102.50"
+      },
+      {
+        "key": "C",
+        "text": "$115.00"
+      },
+      {
+        "key": "D",
+        "text": "$120.00"
+      },
+      {
+        "key": "E",
+        "text": "$130.00"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Утро: пиццы 40 × $2 = $80, флэпджеки 35 × $1 = $35 → $115. После обеда (цена пополам): пиццы 8 × $1 = $8, флэпджеки 14 × $0.50 = $7 → $15. Выручка $130, минус себестоимость $30 → прибыль $100.",
+    "whyWrong": {
+      "B": "забыли, что 2 пиццы и 1 флэпджек отдали бесплатно (посчитали их по сниженной цене)",
+      "C": "это выручка только за утро (и без вычета затрат)",
+      "D": "посчитали, будто всё продано по полной цене: 150 − 30",
+      "E": "это выручка — забыли вычесть себестоимость $30"
+    },
+    "difficulty": 1,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.58.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-06",
+    "passage": "A picture 40 cm high by 30 cm wide is to be framed. There will be a mount between the edge of the picture and the frame. This mount will be 6 cm wide at the top and sides, and 9 cm wide at the bottom. The width of the wood used for the frame is 2 cm.",
+    "question": "What is the overall height of the framed picture?",
+    "options": [
+      {
+        "key": "A",
+        "text": "46 cm"
+      },
+      {
+        "key": "B",
+        "text": "49 cm"
+      },
+      {
+        "key": "C",
+        "text": "56 cm"
+      },
+      {
+        "key": "D",
+        "text": "59 cm"
+      },
+      {
+        "key": "E",
+        "text": "62 cm"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Высота = картина + паспарту сверху + паспарту снизу + рама сверху и снизу: 40 + 6 + 9 + 2 + 2 = 59 см. Ширина 30 см здесь нерелевантна — нужно только то, что идёт по вертикали.",
+    "whyWrong": {
+      "A": "прибавили только верхнее паспарту (40 + 6)",
+      "B": "прибавили только нижнее паспарту (40 + 9)",
+      "C": "взяли 6 см и снизу тоже (40 + 6 + 6 + 2 + 2)",
+      "E": "взяли 9 см и сверху тоже (40 + 9 + 9 + 2 + 2)"
+    },
+    "difficulty": 1,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.06.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-07",
+    "passage": "There are two ways of scoring points in a ball game: a 'major' scores 5 points and a 'minor' scores 3 points.\n\nIn a match played yesterday, the Reds beat the Blues 77–52 despite the fact that the Blues scored exactly twice as many majors as minors, whilst the Reds scored exactly half as many majors as minors.",
+    "question": "How many majors were scored altogether in yesterday's match?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "18"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Blues: minors = m, majors = 2m → 3m + 10m = 13m = 52 → m = 4, majors = 8. Reds: majors = x, minors = 2x → 5x + 6x = 11x = 77 → x = 7 majors. Всего majors: 8 + 7 = 15.",
+    "whyWrong": {
+      "A": "неверный подсчёт",
+      "B": "это всего голов Blues (8 majors + 4 minors), а не majors обеих команд",
+      "D": "это общее число minors (4 + 14), а не majors",
+      "E": "это всего голов Reds (7 + 14)"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.15.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-08",
+    "passage": "The following ingredient and nutrition information (rounded to the nearest 0.1 g or 1 kcal) appears on a 300 g packet of oatcakes.\n\nEach oatcake provides:\nenergy 53 kcal\nfat 2.2 g\nsaturated fat 0.6 g\nsalt 0.2 g\nsugars 0.3 g\n\nIngredients: oatmeal (77%), vegetable oils, wheat flour, sugar, salt, raising agent: sodium hydrogen carbonate.\n\nTypical values per 100 g: energy 1792 kJ, 427 kcal; protein 10.7 g; carbohydrate 56.45 g of which sugars 2.4 g, starch 53.7 g; fat 17.6 g of which saturates 5.0 g, mono-unsaturates 7.9 g, polyunsaturates 4.5 g; fibre 8.9 g; salt 1.4 g of which sodium 0.6 g.",
+    "question": "How many oatcakes are there in a packet?",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "27"
+      }
+    ],
+    "answer": "D",
+    "image": "img/ps-08.png",
+    "explanation": "Берём самый точный показатель (меньше всего страдает от округления) — энергию: в пачке 427 × 3 = 1281 kcal, 1281 / 53 ≈ 24.2 → 24. Проверка жиром: 17.6 × 3 = 52.8 g, 52.8 / 2.2 = 24 ✓. Соль (0.2 g) и насыщенные жиры округлены слишком грубо, поэтому по ним получаются 21 или 25.",
+    "whyWrong": {
+      "A": "посчитали по соли на 100 g (1.4 / 0.2) — забыли, что пачка 300 g",
+      "B": "посчитали на 100 g, а не на 300 g (427 / 53 или 17.6 / 2.2)",
+      "C": "посчитали по соли (4.2 / 0.2) — 0.2 g сильно округлено",
+      "E": "неверный подсчёт"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.25.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-09",
+    "passage": "Joan has a cat called Tibber.\n\nEvery day Tibber is fed 2 sachets of wet food and 25 grams of dry food.\n\nFor some time, Joan has bought the cat food from the local pet shop where one box of 12 sachets costs £12.00 and one 400 gram packet of dry food costs £4.00.\n\nJoan has now decided to buy all of the cat food from an online distributor.\n\nFour boxes, each of 24 sachets of wet food, will cost £62.40, and one 2 kilogram packet of dry food will cost £16.00.",
+    "question": "How much money will Joan save each day on cat food when she buys it from the online distributor rather than the local pet shop?",
+    "options": [
+      {
+        "key": "A",
+        "text": "40p"
+      },
+      {
+        "key": "B",
+        "text": "75p"
+      },
+      {
+        "key": "C",
+        "text": "93p"
+      },
+      {
+        "key": "D",
+        "text": "£1.50"
+      },
+      {
+        "key": "E",
+        "text": "£2.25"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Магазин: пакетик 12 / 12 = £1.00 → 2 в день = £2.00; сухой корм 4 / 400 = 1p за грамм → 25 g = 25p. Итого £2.25 в день. Онлайн: 4 × 24 = 96 пакетиков, 62.40 / 96 = 65p → 2 в день = £1.30; сухой корм 16 / 2000 = 0.8p за грамм → 25 g = 20p. Итого £1.50. Экономия 2.25 − 1.50 = 75p.",
+    "whyWrong": {
+      "A": "считали экономию на одном пакетике (35p + 5p), забыли, что в день их 2",
+      "C": "неверный подсчёт",
+      "D": "это дневные расходы онлайн, а не экономия",
+      "E": "это дневные расходы в магазине, а не экономия"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.34.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-10",
+    "passage": "A particular computer game involves the capturing of three types of mythical creatures: Arps, Orps and Urps.\n\nArps have 6 legs, 3 horns and a tail.\nOrps have 4 legs and 2 horns, but no tail.\nUrps have 3 legs and a tail, but no horns.\n\nThe last time Billy played this game he captured 45 creatures with a total of 222 legs, 99 horns and 33 tails.",
+    "question": "How many of the 45 creatures that Billy captured were Urps?",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      },
+      {
+        "key": "E",
+        "text": "25"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Хвосты есть только у Arps и Urps: A + U = 33 → Orps = 45 − 33 = 12. Рога: 3A + 2 × 12 = 99 → 3A = 75 → A = 25. Urps = 33 − 25 = 8. Проверка ногами: 6 × 25 + 4 × 12 + 3 × 8 = 150 + 48 + 24 = 222 ✓.",
+    "whyWrong": {
+      "B": "это число Orps",
+      "C": "неверный подсчёт",
+      "D": "это Orps + Urps (45 − 25), а не только Urps",
+      "E": "это число Arps"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.39.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-11",
+    "passage": "I have booked a flight from London to Auckland, which is in a time zone 12 hours ahead of GMT. I am due to leave London at 17:30 GMT on 19 August and will arrive in Auckland at 06:15 on 21 August (local time). My journey includes a 1-hour stop in Los Angeles and a 1.5-hour stop in Hawaii.",
+    "question": "How many hours am I due to spend in the air?",
+    "options": [
+      {
+        "key": "A",
+        "text": "12¾"
+      },
+      {
+        "key": "B",
+        "text": "22¼"
+      },
+      {
+        "key": "C",
+        "text": "23¼"
+      },
+      {
+        "key": "D",
+        "text": "24¾"
+      },
+      {
+        "key": "E",
+        "text": "34¼"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Переводим прибытие в GMT: 06:15 21 августа − 12 ч = 18:15 GMT 20 августа. Вся поездка: от 17:30 19.08 до 18:15 20.08 = 24 ч 45 мин. Вычитаем остановки 1 + 1.5 = 2.5 ч → 22 ч 15 мин = 22¼ ч.",
+    "whyWrong": {
+      "A": "вычли разницу часовых поясов дважды и забыли про остановки",
+      "C": "вычли только остановку на Гавайях (1.5 ч), забыли про Лос-Анджелес",
+      "D": "это вся длительность поездки — забыли вычесть остановки",
+      "E": "не учли разницу часовых поясов (36¾ − 2.5)"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.59.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-12",
+    "passage": "As a treat for my sixth birthday I am going swimming with my family next Saturday afternoon. My mum is a nurse and my dad is unemployed. My sister is three years younger than me and my brother is two years older but they will both enjoy the treat too. Grandma is coming but she will watch rather than swim. Grandpa loves swimming even though he is nearly 72 years old, so he will be in the pool enjoying the swim.\n\nThe charges at the local swimming centre are shown below (Peak / Off-Peak):\nAdult: £3.80 / £2.90\nUnemployed Adult: £2.10 / £1.50\nChild/Senior Citizen (over 65 years): £1.90 / £1.50\nFamily ticket (2 adults and 2 children): £9.50 / £7.10\n*Concession family ticket (2 adults and 2 children): £4.80 / £3.60\nFamily ticket (1 adult and 2 children): £5.70 / £4.30\n*Concession family ticket (1 adult and 2 children): £3.60 / £2.85\nSpectators: £0.70 / £0.50\nUnder 4s: free / free\n\n*Adults must be Unemployed or Senior Citizens\nOff-peak – Monday to Friday 9 am to 5 pm\nPeak – all other times and school holidays",
+    "question": "What is the lowest price that we could pay for our tickets?",
+    "options": [
+      {
+        "key": "A",
+        "text": "£7.00"
+      },
+      {
+        "key": "B",
+        "text": "£9.10"
+      },
+      {
+        "key": "C",
+        "text": "£9.30"
+      },
+      {
+        "key": "D",
+        "text": "£12.10"
+      },
+      {
+        "key": "E",
+        "text": "£12.30"
+      }
+    ],
+    "answer": "C",
+    "image": "img/ps-12.png",
+    "explanation": "Суббота → Peak. Кто плавает: я (6), брат (8), сестра (3 — under 4, бесплатно), мама (обычный взрослый), папа (безработный), дедушка (72 — senior citizen); бабушка — зритель. Выгоднее всего Concession family ticket (2 adults + 2 children): папа + дедушка + я + брат = £4.80. Мама — Adult £3.80, бабушка — Spectator £0.70. Итого 4.80 + 3.80 + 0.70 = £9.30.",
+    "whyWrong": {
+      "A": "взяли цены Off-Peak, а суббота — Peak",
+      "B": "неверный подсчёт",
+      "D": "купили обычный Family ticket (мама + папа + 2 детей) и отдельно дедушку — не заметили льготный concession-билет",
+      "E": "купили все билеты по отдельности"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.12.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-13",
+    "passage": "A company is producing a one-page flysheet 24 cm high by 18 cm wide. It will have a text area in the centre which has a margin of the same width all the way around. The text must occupy exactly half of the total area (see diagram: text area in the centre, margin around it).",
+    "question": "What is the width of the margin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.00 cm"
+      },
+      {
+        "key": "B",
+        "text": "4.50 cm"
+      },
+      {
+        "key": "C",
+        "text": "5.25 cm"
+      },
+      {
+        "key": "D",
+        "text": "6.00 cm"
+      },
+      {
+        "key": "E",
+        "text": "12.00 cm"
+      }
+    ],
+    "answer": "A",
+    "image": "img/ps-13.png",
+    "explanation": "Площадь листа 24 × 18 = 432, текст должен занимать 216. Если поле = m, текст (24 − 2m) × (18 − 2m) = 216. Подставляем варианты: m = 3 → 18 × 12 = 216 ✓. Поле есть с обеих сторон, поэтому вычитаем 2m.",
+    "whyWrong": {
+      "B": "неверный подсчёт (при 4.5: 15 × 9 = 135 ≠ 216)",
+      "C": "неверный подсчёт",
+      "D": "это суммарное поле с двух сторон (2m), а не ширина одного поля",
+      "E": "неверный подсчёт — при 12 см на текст вообще не остаётся места"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.22.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  },
+  {
+    "id": "ps-14",
+    "passage": "Anna buys potatoes in the local market. She has noticed that the price on Saturday morning is 5p per kilo more than the normal weekday price. However, an hour before the stall closes on a Saturday afternoon, the price drops to 5p per kilo below the weekday price. She spends £3.00 a week on potatoes. This will buy her 3 kilos less in weight on a Saturday morning than on a weekday, but 5 kilos more in weight at the low Saturday afternoon price than on a weekday.",
+    "question": "What is the weekday price of potatoes per kilo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "12p"
+      },
+      {
+        "key": "B",
+        "text": "15p"
+      },
+      {
+        "key": "C",
+        "text": "20p"
+      },
+      {
+        "key": "D",
+        "text": "25p"
+      },
+      {
+        "key": "E",
+        "text": "30p"
+      }
+    ],
+    "answer": "C",
+    "explanation": "£3.00 = 300p. Проверяем варианты: при 20p в будни 300 / 20 = 15 кг; утром в субботу 300 / 25 = 12 кг (на 3 меньше ✓); вечером 300 / 15 = 20 кг (на 5 больше ✓). Оба условия выполняются только для 20p.",
+    "whyWrong": {
+      "A": "неверный подсчёт (при 12p вечерняя цена 7p даёт не +5 кг)",
+      "B": "при 15p утром на 5 кг меньше, а не на 3 — проверили не оба условия",
+      "D": "при 25p утром на 2 кг меньше (12 → 10), а не на 3",
+      "E": "неверный подсчёт (300/30 = 10, 300/35 — не целое)"
+    },
+    "difficulty": 2,
+    "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.33.png",
+    "confidence": "high",
+    "type": "problem_solving"
+  }
+]

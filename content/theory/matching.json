@@ -1,0 +1,30 @@
+{
+  "type": "matching",
+  "title": "Параллельные аргументы (Matching Arguments)",
+  "cards": [
+    {
+      "heading": "Что это за задание",
+      "body": "Matching arguments — найти аргумент с **той же логической структурой**, что и в исходном тексте.\n\n- Содержание не важно, важна **форма рассуждения**.\n- Структуры должны быть на **100% идентичны**.\n- Если структура отличается хотя бы в одном шаге — вариант неверный."
+    },
+    {
+      "heading": "Базовая форма: If A, then B",
+      "body": "Почти всегда работаем с логикой «если — то».\n\n**If A, then B** — если происходит A → обязательно происходит B.\n\nСлова, которые вводят условие (A):\n- if, when, once\n- unless (= if not), until (= if not)\n- to + verb (to pass, to succeed)\n\nСлова результата (B): will happen, must happen, necessarily happens, need to, mandatory."
+    },
+    {
+      "heading": "Necessary vs Sufficient",
+      "body": "**Necessary condition** — без этого результата не будет.\nПример: *To pass the exam, you must study.*\n\n**Sufficient condition** — этого достаточно, но не обязательно.\nПример: *If you study well, you will pass the exam.*\n\nВ matching важно, какое условие в тексте: necessary или sufficient — и в правильном варианте оно должно быть таким же."
+    },
+    {
+      "heading": "Важно для экзамена",
+      "body": "- **Не смотри на тему текста.**\n- Ищи только схему: что должно произойти (A) → что из этого следует (B).\n- Если можешь переписать предложение как **If A, then B** — значит, ты правильно нашёл структуру.\n- Перепиши так исходный текст и каждый вариант буквами и сравни шаг за шагом."
+    },
+    {
+      "heading": "Пример 1: Either A or B",
+      "body": "*Either young people are getting cleverer or examinations are becoming easier. There is little evidence that young people are more intelligent, so exams are easier.*\n\nСкелет: **Either A or B; not A → B.**\n\nПравильный вариант — сурикаты: звонок — либо приветствие (A), либо тревога (B); это не приветствие (not A) → тревога (B). Тема совсем другая, схема та же."
+    },
+    {
+      "heading": "Пример 2: цепочка условий",
+      "body": "*If the company continues to make losses, workers will lose jobs. If many are made redundant, the town's economy will suffer. So if losses continue, the economy will be badly affected.*\n\nСкелет: **If A → B; if B → C; значит, if A → C.**\n\nПравильный вариант: засуха не закончится (A) → нормирование воды (B); нормирование (B) → жалобы на счета (C); значит, unless rain (= if not rain) → жалобы (C).\n\nЛовушка: вариант про жару, где в выводе появляется новый элемент (дешёвые туры), — лишний шаг, структура уже не та."
+    }
+  ]
+}

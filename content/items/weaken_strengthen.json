@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "ws-01",
+    "type": "weaken",
+    "passage": "According to a recent survey, people believe that about a quarter of the population will become victims of a violent crime in the next year, whereas crime statistics show that it is only about 1 per cent. Furthermore, those with the greatest fear of crime are the least likely to be affected. The elderly are the most fearful, although victims are most likely to be young males. Over the last few years there has been an increase in the number of television programmes which show re-enactments of crimes. Though they are often done with the best of motives, these re-enactments add to people's fears about violent crime by making it look more common than it is. It is time that we stopped making such programmes.",
+    "question": "Which of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crime re-enactments are made to look more realistic than they used to be."
+      },
+      {
+        "key": "B",
+        "text": "Most elderly people are unaware of the statistics of violent crime."
+      },
+      {
+        "key": "C",
+        "text": "Some types of violent crime have declined over the last few years."
+      },
+      {
+        "key": "D",
+        "text": "The elderly are the group least likely to watch crime re-enactments on television."
+      },
+      {
+        "key": "E",
+        "text": "Attempts have been made to ensure that statistics of violent crime are accurate."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Тип текста: Causality. MC: такие программы пора перестать снимать. Reason: реконструкции преступлений усиливают страх перед насилием, а больше всех боятся пожилые. Assumption: те, кто боится, — это те, кто эти программы смотрит. D рвёт этот мост: самая испуганная группа реже всех смотрит реконструкции, значит, их страх вызван чем-то другим — причинность X → Y под вопросом.",
+    "whyWrong": {
+      "A": "Реалистичность только усиливает версию автора — это strengthen.",
+      "B": "Объясняет, почему пожилые ошибаются в оценке риска, но не снимает вину с программ.",
+      "C": "Про реальный уровень преступности, а не про источник страха — irrelevant.",
+      "E": "Точность статистики не касается связи «программы → страх»."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 17.59.38.png; Weak:str arguments/Снимок экрана 2025-12-15 в 18.01.34.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-02",
+    "type": "weaken",
+    "passage": "Modern industrialised countries use far greater quantities per head of metals, water, petroleum, coal, and wood-products than developing countries, much of it being imported from the developing countries. This is the natural consequence of the higher general standard of living in present-day industrialised countries. Even assuming that the population of developing countries remains fixed at present levels, it follows that, if the standard of living in these countries is to reach those of present-day industrialised countries, a considerable increase in production and hence considerably higher consumption of resources will be unavoidable.",
+    "question": "Which of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The population of developing countries is likely to increase substantially over the next decade."
+      },
+      {
+        "key": "B",
+        "text": "Many of the resources needed for industrial production are increasingly expensive to produce."
+      },
+      {
+        "key": "C",
+        "text": "New technological developments in industrial processes are likely to reduce the need for high consumption of resources."
+      },
+      {
+        "key": "D",
+        "text": "The population of modern industrialised countries is increasing at a much slower rate than that of developing countries."
+      },
+      {
+        "key": "E",
+        "text": "The gap between the standard of living in modern industrialised countries and that in developing countries has increased in the last twenty years."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: чтобы развивающиеся страны достигли уровня жизни индустриальных, значительно большее потребление ресурсов неизбежно. Reason: сегодня высокий уровень жизни = высокое потребление ресурсов. Assumption: так будет и в будущем — рост производства всегда требует столько же ресурсов. C атакует именно этот мост: новые технологии снизят потребность в ресурсах, значит, рост уровня жизни возможен без «неизбежного» роста потребления.",
+    "whyWrong": {
+      "A": "Рост населения только увеличит потребление — это strengthen.",
+      "B": "Дороговизна ресурсов не значит, что их понадобится меньше.",
+      "D": "Сравнение темпов роста населения — irrelevant (автор и так взял население фиксированным).",
+      "E": "Растущий разрыв не опровергает, что для его сокращения нужно больше ресурсов."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 17.59.43.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-03",
+    "type": "strengthen",
+    "passage": "During the trial of a 10 year old accused of frequent violent crimes, privacy laws meant that he could only be referred to in the media as 'Child B'. One newspaper, however, continually referred to the boy as the 'Devil Child'. Despite many media sources reporting the difficult and violent upbringing the boy himself had had, calling for understanding and leniency, many letters sent to newspapers and comments posted on internet forums showed strong public anger and calls for the harshest possible sentence. Almost all of those calling for tough measures used the term 'Devil Child'. This shows that the name alone had influenced public opinion and prevented members of the public having sympathy for the child.",
+    "question": "Which one of the following statements, if true, would strengthen the argument above?\n\n1 The newspaper that used the term 'Devil Child' reported the case and the child's upbringing accurately.\n2 The editors of the newspaper that used the term 'Devil Child' also called for the harshest possible punishment.\n3 The newspaper that used the term 'Devil Child' had also continually referred to his victims as 'innocent' and 'defenceless'.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "key": "D",
+        "text": "1 and 2"
+      },
+      {
+        "key": "E",
+        "text": "1 and 3"
+      },
+      {
+        "key": "F",
+        "text": "2 and 3"
+      }
+    ],
+    "answer": "A",
+    "explanation": "MC: именно одно прозвище («name alone») повлияло на общественное мнение. Assumption: кроме прозвища, у этой газеты не было других способов настроить читателей против мальчика. (1) — газета писала о деле и о трудном детстве точно, т.е. содержание было таким же, как у других СМИ; отличалось только имя → strengthen. (2) и (3) наоборот дают альтернативные причины гнева (призывы редакторов, «невинные» жертвы) → это weaken для «name alone».",
+    "whyWrong": {
+      "B": "(2) даёт другую причину влияния — призыв редакции, значит, не «name alone».",
+      "C": "(3) — ещё один эмоциональный приём газеты, альтернативное объяснение → weaken.",
+      "D": "(1) верно, но (2) ослабляет «name alone».",
+      "E": "(1) верно, но (3) ослабляет «name alone».",
+      "F": "Оба утверждения дают альтернативные причины — это weaken, а не strengthen."
+    },
+    "difficulty": 3,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.02.27.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-04",
+    "type": "weaken",
+    "passage": "A magic pill that makes you slim with no side effects would be the 21st century's 'goose that laid the golden egg'. With 13 million people forecast to be obese by 2010, the market for a miracle cure is huge. Consumer groups are concerned, however, that \"slimming pills\" are at best expensive and useless, as they will not have any effect unless people also reduce their intake of food. At worst they can cause side effects and be addictive. People who are worried about their weight often fail to be cautious about what looks like a miracle cure. So why are manufacturers allowed to sell these pills and make grand claims for their effectiveness? Because most slimming pills are not licensed as medicines and so are not subject to strict controls: they are controlled by food regulations. The government should act now to protect people from their own ignorance, and make slimming pills subject to the same strict controls as medicines.",
+    "question": "Which of the following, if true, most weakens the argument in the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People waste their money on many products besides slimming pills."
+      },
+      {
+        "key": "B",
+        "text": "The government is introducing legislation for slimming pills to carry clear warning labels."
+      },
+      {
+        "key": "C",
+        "text": "The demand for slimming pills is likely to grow as people get fatter."
+      },
+      {
+        "key": "D",
+        "text": "Subjecting slimming pills to strict regulation would be a cost to the taxpayer."
+      },
+      {
+        "key": "E",
+        "text": "Most people who take slimming pills do not also control their food intake."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: Problem — Solution. Проблема: люди по незнанию покупают бесполезные/опасные таблетки. Решение (MC): правительство должно сделать их предметом таких же строгих проверок, как лекарства. Assumption: только строгий контроль как для лекарств может защитить людей от их «ignorance». B показывает более подходящую альтернативу: обязательные предупреждающие этикетки уже вводятся и напрямую лечат незнание — значит, жёсткий контроль не обязателен.",
+    "whyWrong": {
+      "A": "То, что деньги тратят и на другое, не отменяет проблему таблеток — irrelevant.",
+      "C": "Растущий спрос делает проблему острее — это скорее strengthen.",
+      "D": "Затраты — побочный вопрос; защита здоровья может их оправдывать, мост не затронут.",
+      "E": "Значит, таблетки бесполезны для большинства — это strengthen."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.02.38.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ws-05",
+    "type": "weaken",
+    "passage": "87% of the world population are right-handed. The human world is organised to make success in life easier for the majority. Left-handed people should therefore be considered as having a disability and receive appropriate support.",
+    "question": "Which one of the following, if true, weakens this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amongst top scientists, sportsmen, actors, musicians and politicians the percentage of left-handed people is much higher than 13%."
+      },
+      {
+        "key": "B",
+        "text": "Left-handed people have poorer spatial skills which makes them more likely to have car crashes and other serious accidents."
+      },
+      {
+        "key": "C",
+        "text": "Left-handed people are more likely to have health problems such as allergies, depression, epilepsy and sleeping disorders."
+      },
+      {
+        "key": "D",
+        "text": "Hand tools, musical instruments and scissors are designed for use by the majority."
+      },
+      {
+        "key": "E",
+        "text": "Many left-handed people were forced to write with their right hand when they were at school."
+      }
+    ],
+    "answer": "A",
+    "explanation": "MC: левшей надо считать людьми с инвалидностью и поддерживать. Reason: мир устроен так, чтобы успех давался легче большинству (правшам). Assumption: левши реально менее успешны в жизни. A бьёт прямо в мост: среди самых успешных людей доля левшей намного выше 13% — значит, их шансы на успех не хуже, а то и лучше.",
+    "whyWrong": {
+      "B": "Ещё один минус левшей — это strengthen.",
+      "C": "Проблемы со здоровьем только поддерживают идею поддержки — strengthen.",
+      "D": "Повторяет premise (мир сделан под большинство) — strengthen.",
+      "E": "Пример трудностей левшей — скорее strengthen, к тому же в прошлом."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.03.15.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-06",
+    "type": "weaken",
+    "passage": "Recent research suggests that people are becoming less inclined to follow medical advice about how to prevent ill-health. They say that there is too much advice and it is often contradictory. However the general population is living longer and is healthier. This suggests that people are more aware of what is good for their own health and wellbeing than the medical profession is.",
+    "question": "Which one of the following, if true, weakens this argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Advances in medicine have meant that doctors give advice on a wider range of issues."
+      },
+      {
+        "key": "B",
+        "text": "People now have easy access to websites giving information on health."
+      },
+      {
+        "key": "C",
+        "text": "People believe that they know better than doctors how to improve their own health and wellbeing."
+      },
+      {
+        "key": "D",
+        "text": "The health improvements are in areas that exactly match the medical advice given by doctors."
+      },
+      {
+        "key": "E",
+        "text": "Doctors prefer to give advice rather than medication."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Тип текста: Causality. MC: люди лучше врачей знают, что хорошо для их здоровья. Reason: советам следуют меньше, а здоровье населения улучшается. Assumption: улучшение здоровья вызвано собственными решениями людей, а не медицинскими советами. D даёт обратное объяснение: здоровье улучшилось именно там, где врачи давали советы, — значит, работают советы врачей.",
+    "whyWrong": {
+      "A": "Широта советов не объясняет, откуда улучшение здоровья — irrelevant.",
+      "B": "Доступ к сайтам может даже поддерживать идею, что люди сами разбираются.",
+      "C": "Мнение людей о себе ≠ факт; это скорее повторяет вывод — strengthen.",
+      "E": "Совет vs лекарство — вне линии аргумента."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.03.22.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-07",
+    "type": "weaken",
+    "passage": "Any company that wishes to sell a new drug must provide the government with details of research about its safety and possible side effects. At present, this information is confidential, but there are plans to make it available to the public. While patients are surely entitled to more information about the drugs they are prescribed, this will also inevitably make public vital details about the ingredients of certain drugs and how they are manufactured. Drug companies are naturally reluctant to release this information to their competitors. Therefore, through fear of imitators, drug companies will no longer introduce new and important drugs into the country.",
+    "question": "Which one of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There are sufficient drugs already on the market and so there is no necessity to introduce new ones."
+      },
+      {
+        "key": "B",
+        "text": "The drug industry is a very competitive business and secrecy is vital if companies are to survive."
+      },
+      {
+        "key": "C",
+        "text": "People may be reluctant to use certain drugs when they have fuller information about them."
+      },
+      {
+        "key": "D",
+        "text": "People are better informed about the side effects of drugs abroad than they are in this country."
+      },
+      {
+        "key": "E",
+        "text": "Strong patent laws prevent companies from using the information to create rival drugs."
+      }
+    ],
+    "answer": "E",
+    "explanation": "MC: из-за страха перед подражателями компании перестанут вводить в страну новые лекарства. Reason: публикация данных раскроет состав и технологию производства конкурентам. Assumption: конкуренты смогут реально использовать эту информацию для копирования. E разрушает мост: строгие патентные законы не дают создавать на её основе конкурирующие препараты — бояться нечего.",
+    "whyWrong": {
+      "A": "Нужны ли новые лекарства — другой вопрос; вывод о поведении компаний не затронут.",
+      "B": "Подчёркивает важность секретности — это strengthen.",
+      "C": "Про пациентов, а не про страх компаний перед копированием — irrelevant.",
+      "D": "Сравнение с заграницей не касается страха перед imitators."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.28.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-08",
+    "type": "weaken",
+    "passage": "There is concern at the moment about the way in which football referees are treated by players during games. The Football Association and the Referees' Association feel that there is too much verbal (and physical) abuse directed at referees. Various solutions have been suggested such as only allowing the captain of each team to approach and talk to the referee. The major difficulty is how such new rules should be introduced. The preferred suggestion seems to be that the rules should be changed first in the amateur game, the aim being to improve discipline in the game from the bottom upwards, until the whole game is improved.",
+    "question": "Which one of the following, if true, would most weaken the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "By introducing it first to amateur players, it reaches those who spend the least time playing football."
+      },
+      {
+        "key": "B",
+        "text": "Not many professional players start out in the amateur leagues."
+      },
+      {
+        "key": "C",
+        "text": "Amateur players are more likely to abuse referees than are professionals."
+      },
+      {
+        "key": "D",
+        "text": "Referees should use their existing powers to control abusive players."
+      },
+      {
+        "key": "E",
+        "text": "Referees in the amateur game are less proficient than those in the professional games."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: Problem — Solution. Решение: вводить новые правила сначала в любительском футболе, чтобы дисциплина улучшалась «снизу вверх» до всего футбола. Assumption: игроки из любительских лиг потом переходят в профессиональные и приносят туда привычки. B рвёт этот мост: мало профессионалов начинают в любителях, значит, «снизу вверх» ничего не дойдёт.",
+    "whyWrong": {
+      "A": "Время игры любителей не мешает им усвоить правила — слабая, побочная атака.",
+      "C": "Если любители хуже себя ведут, начинать с них логично — strengthen.",
+      "D": "Предлагает другое решение, но не показывает, что план «снизу вверх» не сработает.",
+      "E": "Квалификация судей не касается механизма распространения дисциплины."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.43.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-09",
+    "type": "weaken",
+    "passage": "In many countries shocking images of the damage smoking can do to the body are displayed on cigarette packets. Images of rotting teeth, mouth tumours and cancerous lungs are among the grim pictures. A review concluded that shocking pictures of the damage smoking can do are a cost effective way to help smokers to quit and discourage others from starting. All countries should introduce these kinds of images to discourage smoking.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pictures that arouse emotions are especially effective."
+      },
+      {
+        "key": "B",
+        "text": "Smokers are likely to die younger than non-smokers."
+      },
+      {
+        "key": "C",
+        "text": "The USA is planning to display shocking images on cigarette packets."
+      },
+      {
+        "key": "D",
+        "text": "Governments receive a significant amount of revenue from taxes on tobacco products."
+      },
+      {
+        "key": "E",
+        "text": "In countries using the images there are high taxes on tobacco and a ban on advertising."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Тип текста: Causality. MC: все страны должны ввести шокирующие картинки. Reason: обзор показал, что картинки помогают бросить курить. Assumption: снижение курения в этих странах вызвано именно картинками. E даёт альтернативное объяснение: там же высокие налоги и запрет рекламы — эффект мог дать не X, а другие факторы.",
+    "whyWrong": {
+      "A": "Эмоциональные картинки эффективны — это strengthen.",
+      "B": "Вред курения — общий фон, поддерживает борьбу с курением.",
+      "C": "То, что США планируют, не доказывает и не опровергает эффект картинок.",
+      "D": "Налоговые доходы — побочный интерес правительств, связь «картинки → меньше курения» не затронута."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.49.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-10",
+    "type": "strengthen",
+    "passage": "Although the Earth supports life, it has a mysterious carbon deficit. Compared with other bodies in the solar system the Earth has far less carbon than would be expected for a planet that supports life. Originally it was thought that in the inner region of the dust disc where the Earth formed, temperatures soared high enough for the carbon to boil away. However, observations of developing solar systems have now suggested that the temperature would not have been high enough. It is more likely that fire is to blame. Hot oxygen atoms would have readily combined with carbon, burning to produce carbon dioxide. There would have been fewer of these oxygen atoms further away from the Sun.",
+    "question": "Which one of the following, if true, would most strengthen the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The carbon that is present on the Earth could have arrived at a later date from an asteroid."
+      },
+      {
+        "key": "B",
+        "text": "The abundance of carbon in the asteroid belt surrounding the inner planets increases the further away you get from the Sun."
+      },
+      {
+        "key": "C",
+        "text": "There is no theoretical reason why life has to be carbon-based."
+      },
+      {
+        "key": "D",
+        "text": "There are other solar systems with Earth-like planets that have an abundance of carbon."
+      },
+      {
+        "key": "E",
+        "text": "At temperatures that are high enough for carbon to boil away, oxygen would also have boiled away."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: Causality. MC: в дефиците углерода на Земле, скорее всего, виноват «огонь» — горячий кислород сжёг углерод. Ключевая premise: дальше от Солнца таких атомов кислорода было меньше. Если теория верна, углерода должно становиться больше по мере удаления от Солнца. B подтверждает именно это предсказание — strengthen причинности.",
+    "whyWrong": {
+      "A": "Откуда взялся имеющийся углерод — не объясняет, куда делся недостающий.",
+      "C": "Углеродная ли жизнь — irrelevant к причине дефицита.",
+      "D": "Другие системы с обилием углерода не говорят о причине дефицита у Земли.",
+      "E": "Касается старой теории кипения, а не подтверждает версию с огнём."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.11.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-11",
+    "type": "weaken",
+    "passage": "Children are being encouraged to take up gardening through special events at shows and activities in schools. It is hoped that an interest in gardening, and particularly growing one's own food, will make children more interested in learning about their food and they will therefore be deterred from eating junk food. The initiative should be supported and spread to more schools as quickly as possible.",
+    "question": "Which one of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The practical experience of gardening is not a traditional academic subject."
+      },
+      {
+        "key": "B",
+        "text": "The events to encourage children to garden also included stands where junk food was for sale."
+      },
+      {
+        "key": "C",
+        "text": "Some schools do not have a garden."
+      },
+      {
+        "key": "D",
+        "text": "It tends to be older people who are interested in gardening and growing their own food."
+      },
+      {
+        "key": "E",
+        "text": "Most children have enjoyed the events provided, but have not gained an interest in gardening itself."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Тип текста: Problem — Solution. Цепочка: мероприятия → интерес к садоводству → интерес к еде → меньше junk food; MC: инициативу надо поддержать и распространить. Assumption: мероприятия действительно вызывают интерес к садоводству. E рвёт первое звено: детям понравилось, но интереса к садоводству не появилось — решение не работает.",
+    "whyWrong": {
+      "A": "Академичность предмета не важна для цели инициативы — irrelevant.",
+      "B": "Ларьки с junk food — побочная деталь, не показывает, что сама идея не работает.",
+      "C": "Практическое препятствие для части школ, но не опровергает пользу инициативы.",
+      "D": "Общая тенденция у взрослых не говорит, увлекутся ли дети после мероприятий."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.20.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-12",
+    "type": "strengthen",
+    "passage": "The government is considering changing the law to assume consent for the donation of organs after death. People opposed to the idea would have to deliberately 'opt out' of the scheme, although relatives would still be consulted. The supply of healthy organs available for transplant would be vastly increased under this scheme. If the government really wants to improve the lives of people with long-term health problems, this is a measure it must take.",
+    "question": "Which one of the following, if true, would most strengthen the argument in the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bereaved relatives find donation decisions very distressing."
+      },
+      {
+        "key": "B",
+        "text": "The number of voluntary organ donors is small and not increasing."
+      },
+      {
+        "key": "C",
+        "text": "Not all of the organs donated are suitable for transplant."
+      },
+      {
+        "key": "D",
+        "text": "There would be opposition by civil liberties groups to this measure."
+      },
+      {
+        "key": "E",
+        "text": "It is not known how many people would 'opt out' of the compulsory scheme."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: Problem — Solution. MC: правительство обязано («must») ввести презумпцию согласия. Reason: схема сильно увеличит число органов. Assumption: при нынешней добровольной системе органов не хватит, и сама по себе она не исправится. B подтверждает: добровольных доноров мало и их число не растёт — альтернатива хуже, значит, мера нужна.",
+    "whyWrong": {
+      "A": "Страдания родственников — довод против или irrelevant, не поддержка.",
+      "C": "Часть органов непригодна — это ослабляет выгоду схемы.",
+      "D": "Оппозиция — weaken (или побочный вопрос), не strengthen.",
+      "E": "Неизвестность числа opt-out ставит под сомнение «vastly increased» — weaken."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.36.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-13",
+    "type": "strengthen",
+    "passage": "In recent years there has been increased concern that fashion models reflect an unrealistic and unattainable image of femininity and that this has a negative effect on the self-esteem of many young women. Many major designers continue to design for an exceptionally tall and flat-chested female frame. It should be no surprise therefore that there have been several cases recently when designers have favoured male models on their catwalks to model their womenswear. Rather than being a cause of surprise or concern, this should be welcomed as a recognition of the fact that these designs are unsuitable for most women and it draws attention to the major differences between catwalk fashion and clothing for the real world.",
+    "question": "Which one of the following statements, if true, would most strengthen the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Some designers have favoured male models simply to generate more media attention for their collections."
+      },
+      {
+        "key": "B",
+        "text": "Some female models struggle to maintain the necessary physique for catwalk modelling."
+      },
+      {
+        "key": "C",
+        "text": "Some designers are recognising that the physique of many catwalk models represents an unhealthy ideal for most women."
+      },
+      {
+        "key": "D",
+        "text": "Very few observers noticed initially that the male models were not in fact women."
+      },
+      {
+        "key": "E",
+        "text": "Surveys of young women have suggested that the use of male models makes the typical model physique less desirable to attain."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Тип текста: They say — I say. They say: мужчины-модели в женской одежде — повод для удивления и беспокойства. I say (MC): это надо приветствовать, т.к. это показывает, что такие модели одежды не для большинства женщин, и подчёркивает разрыв между подиумом и реальной одеждой. Проблема в начале — самооценка молодых женщин. E показывает, что эффект реально полезен: девушки меньше стремятся к недостижимому телу — значит, это действительно стоит приветствовать.",
+    "whyWrong": {
+      "A": "Мотив — просто пиар, а не «recognition» — это weaken.",
+      "B": "Трудности моделей не связаны с тем, почему появление мужчин-моделей стоит приветствовать.",
+      "C": "Про «нездоровый идеал» в целом, а не про то, что выбор мужчин-моделей приносит пользу; связь с выводом косвенная.",
+      "D": "Что зрители не заметили подмену, скорее значит, что разница НЕ привлекла внимания — weaken/irrelevant."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.44.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ws-14",
+    "type": "weaken",
+    "passage": "Children born in Japan today can expect to live five years longer than their American counterparts. Life expectancy has been rising in all countries, but the slowest rate of increase has been in the USA. What could account for this, given that the percentage of people who smoke is roughly the same in all rich countries? Of course, the USA is the birthplace of fast food restaurants that sell unhealthy food. Moreover, a recent survey of American lifestyles has found that overeating and failure to exercise are widespread amongst the population. So we must assume that obesity and lack of exercise have caused the USA to lag behind in the increase in life expectancy.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Most rich countries have the same standard of medical expertise."
+      },
+      {
+        "key": "B",
+        "text": "The USA spends more money on fast food than any other nation."
+      },
+      {
+        "key": "C",
+        "text": "Japanese children had a healthier diet in the 1960s than they do today."
+      },
+      {
+        "key": "D",
+        "text": "In the 1960s and 1970s the USA had the highest percentage of smokers."
+      },
+      {
+        "key": "E",
+        "text": "American fast food restaurants are now found in most rich countries."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Тип текста: Causality. MC: отставание США по продолжительности жизни вызвано ожирением и нехваткой спорта. Автор исключает курение, потому что СЕЙЧАС процент курящих везде одинаков. Assumption: прошлое курение не влияет на нынешнюю продолжительность жизни. D вводит альтернативную причину: в 60–70-х в США курили больше всех — последствия этого могут объяснять отставание.",
+    "whyWrong": {
+      "A": "Одинаковая медицина исключает ещё одну причину — это strengthen.",
+      "B": "Больше трат на фастфуд поддерживает версию автора — strengthen.",
+      "C": "Про питание японцев в прошлом — не объясняет отставание США.",
+      "E": "Рестораны теперь везде, но опрос о плохом образе жизни американцев остаётся в силе — слабее, чем D."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.57.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-15",
+    "type": "weaken",
+    "passage": "While some animal rights activists have long accepted that there is a link between bovine tuberculosis (TB in cattle) and badgers, others have argued that it was not proven. They felt that the culling of badgers to stop the spread of TB in cattle was not justified if a link was unproven. But direct evidence of the transmission of TB between badgers and cattle has now been found. DNA sequencing of the TB bacteria in cattle and in badgers has shown that the disease crosses species barriers. This latest discovery completely undermines the case of those who have opposed badger culling. To protect farmers from severe loss of their cattle and hence their livelihoods - and to protect one of our primary sources of meat and milk - the badger population should be culled.",
+    "question": "Which one of the following, if true, would most weaken the argument in the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Animal rights activists are interested in the protection of badgers per se, whatever risk they pose."
+      },
+      {
+        "key": "B",
+        "text": "There may be factors other than badgers, such as the movement of cattle, which contribute to the spread of TB in cattle."
+      },
+      {
+        "key": "C",
+        "text": "It is too expensive and logistically difficult to vaccinate all cattle against TB."
+      },
+      {
+        "key": "D",
+        "text": "Badger culling would be unpopular with a substantial number of people."
+      },
+      {
+        "key": "E",
+        "text": "Not all farmers are convinced that the culling of badgers would stop the spread of TB."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: They say — I say + Problem — Solution. MC: популяцию барсуков надо сократить, чтобы защитить фермеров. Reason: доказано, что TB передаётся между барсуками и коровами. Assumption: барсуки — главный источник болезни, и их отстрел остановит распространение. B показывает другие причины (перемещение скота) — значит, отстрел может не решить проблему.",
+    "whyWrong": {
+      "A": "Мотивы активистов не влияют на то, поможет ли отстрел фермерам.",
+      "C": "Вакцинировать коров трудно — значит, альтернатив меньше, это strengthen.",
+      "D": "Непопулярность — побочный вопрос, не про эффективность меры.",
+      "E": "Мнение «не всех фермеров» — слабое, ничего не доказывает о реальном эффекте."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.04.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ws-16",
+    "type": "weaken",
+    "passage": "A brisk 30-minute walk five days a week is more effective than any other form of exercise for keeping weight down regardless of age, a major study has concluded. The effectiveness of 'high impact' walking in keeping weight down is greater than that from keep-fit activities including running, swimming and working out in the gym. Men who walked briskly for 30 minutes five days a week for four weeks had a BMI one unit lower than average; for women the difference was 1.8 units. For those who exercised or participated in sporting activities over similar periods, however, the results were less marked: men's BMI was 0.3 units lower and women's about one unit lower. The explanation for this is likely to be that calorie burning is optimised when walking because it is a constant, uninterrupted activity, unlike games such as tennis which are more stop-start.",
+    "question": "Which one of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "'High impact' walking as a form of exercise is typically preferred by older people."
+      },
+      {
+        "key": "B",
+        "text": "There are ways of playing tennis that make it less stop-start."
+      },
+      {
+        "key": "C",
+        "text": "People who play sport often drink beers together afterwards."
+      },
+      {
+        "key": "D",
+        "text": "Keeping weight down is seldom cited as the principal reason why people play sport."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Тип текста: Causality. MC (объяснение): ходьба эффективнее, потому что это непрерывная активность и калории сжигаются оптимально. Assumption: разница в BMI вызвана самим видом нагрузки, а не чем-то другим. C даёт альтернативную причину: спортсмены часто пьют пиво после игры — лишние калории объясняют меньшее снижение BMI.",
+    "whyWrong": {
+      "A": "Предпочтения пожилых не объясняют разницу в BMI (вывод и так «regardless of age»).",
+      "B": "Отдельные способы играть в теннис не меняют общий результат исследования.",
+      "D": "Мотивы спортсменов не влияют на то, сколько калорий они сжигают."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-17",
+    "type": "strengthen",
+    "passage": "Over-prescription of antibiotics by doctors who respond to patients' demands has raised the drug resistance of harmful bacteria. Drug-resistant bacteria can make routine surgery and minor cuts fatal if infections take hold. We could introduce penalties for doctors who over-prescribe, but this would not be enough. Given the scale and escalation of antibiotic resistance, we need to discover a new class of antibiotics. In the past, pharmaceutical companies have not regarded research on antibiotics as potentially profitable. Governments should give financial incentives to the pharmaceutical industry to intensify work on finding new classes of antibiotics which could be kept in reserve for emergencies such as a global epidemic. This would make it more attractive for pharmaceutical companies to carry out the necessary research.",
+    "question": "Which one of the following, if true, most strengthens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Governments will not allow routine sales of a new antibiotic, except in an emergency."
+      },
+      {
+        "key": "B",
+        "text": "In some countries antibiotics can be bought without a prescription from a doctor."
+      },
+      {
+        "key": "C",
+        "text": "Antibiotics are useless against viruses and often unnecessary against mild bacterial infections."
+      },
+      {
+        "key": "D",
+        "text": "Use of antibiotics in livestock production has increased bacterial resistance to several antibiotics."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Тип текста: Problem — Solution. MC: правительства должны давать фармкомпаниям финансовые стимулы для поиска новых антибиотиков. Reason: исследования антибиотиков не считались прибыльными. Assumption: без внешних денег компании не будут этим заниматься. A усиливает мост: новый антибиотик нельзя будет продавать в обычном режиме (только в экстренных случаях) — продажи не окупят исследования, значит, стимулы от государства действительно необходимы.",
+    "whyWrong": {
+      "B": "Ещё одна причина резистентности — не про то, нужны ли стимулы.",
+      "C": "Про лишние назначения, т.е. про другое решение проблемы — не поддерживает вывод.",
+      "D": "Новая причина резистентности (животноводство) — irrelevant к стимулам для фармы."
+    },
+    "difficulty": 3,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.39.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-18",
+    "type": "weaken",
+    "passage": "Next week the European Parliament will vote on whether to ban trawling, a method of fishing that involves pulling large fishing nets behind boats. The fishing industry is opposed to a ban and has argued strongly against it. Trawling is not as damaging to ecosystems as environmentalists claim. Trawling the seabed doesn't always create 'dead zones' in the ocean. It can boost fish numbers, since the species that are more resistant to the effects of trawling can proliferate. So trawling on flat sandy beds in shallow areas can benefit marine life.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trawling creates new habitats by making parts of the sea more habitable."
+      },
+      {
+        "key": "B",
+        "text": "Trawling in deep waters is expensive and an ineffective use of fishing resources."
+      },
+      {
+        "key": "C",
+        "text": "Trawling in shallow waters can damage the bottom of fishermen's boats."
+      },
+      {
+        "key": "D",
+        "text": "Trawling in shallow waters can alter the ecology in beneficial ways."
+      },
+      {
+        "key": "E",
+        "text": "Trawling nets have a destructive impact on many endangered species."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Тип текста: They say — I say. They say (экологи): траление разрушает экосистемы. I say (MC): траление не так вредно и может приносить пользу морской жизни. Assumption: рост числа устойчивых видов = польза для морской жизни в целом. E атакует это: сети уничтожают многие редкие виды — значит, вред экосистеме есть.",
+    "whyWrong": {
+      "A": "Новые места обитания — это strengthen.",
+      "B": "Глубокие воды и экономика — вне темы (вывод про мелководье и экологию).",
+      "C": "Повреждение лодок — irrelevant к вреду для морской жизни.",
+      "D": "Повторяет вывод автора — strengthen."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-19",
+    "type": "weaken",
+    "passage": "Over the last ten years there has been a huge increase in the number of television programmes involving the work of forensic scientists. This media attention has been matched by a massive increase in the number of courses and qualifications available in this field. Although this new attention has led to greater public awareness, it has not led to the creation of more jobs in this field. The work of forensics professionals has continued unchanged. Therefore, those who choose to study these courses will find that there is fierce competition for difficult and unpleasant work.",
+    "question": "Which one of the following, if true, would most weaken the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Each year around 1500 graduates in forensic science compete for 200 jobs in the sector."
+      },
+      {
+        "key": "B",
+        "text": "Many students of forensic science go on to pursue careers in other areas."
+      },
+      {
+        "key": "C",
+        "text": "New technologies have brought about a decrease in the number of forensics staff required in laboratories."
+      },
+      {
+        "key": "D",
+        "text": "The number of university courses in forensic science has grown at an unprecedented rate."
+      },
+      {
+        "key": "E",
+        "text": "Salaries for forensic scientists compare well with those in other scientific fields."
+      }
+    ],
+    "answer": "B",
+    "explanation": "MC: те, кто идёт на эти курсы, столкнутся с жёсткой конкуренцией за трудную работу. Reason: курсов стало намного больше, а рабочих мест — нет. Assumption: все (или почти все) выпускники будут претендовать на работу именно в судебной экспертизе. B рвёт этот мост: многие выпускники уходят в другие сферы — конкуренция за места в forensics меньше, а сами студенты с ней не столкнутся.",
+    "whyWrong": {
+      "A": "1500 человек на 200 мест — прямое подтверждение, strengthen.",
+      "C": "Рабочих мест ещё меньше — strengthen.",
+      "D": "Рост курсов уже есть в premise — strengthen.",
+      "E": "Зарплата не касается конкуренции и характера работы — irrelevant."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.59.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-20",
+    "type": "weaken",
+    "passage": "Nuclear power is often suggested as a 'cleaner' or 'greener' alternative to power production using fossil fuels such as coal and oil. Nuclear power may be less air-polluting than fossil fuels, but it still poses an unacceptable risk to the environment and to humanity. The expansion of all nuclear power production should therefore be stopped and existing plants shut down. Despite what the nuclear industry tells us, building enough nuclear power stations to make a meaningful reduction in greenhouse gas emissions would create tens of thousands of tons of lethal, high-level radioactive waste. Instead, we need an energy system that can fight climate change, based on a mix of renewable energy sources (such as wind, solar and tidal) and energy efficiency. Nuclear power already delivers less energy globally than renewable energy.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There are established procedures for managing and safely storing nuclear waste, funded by electricity users."
+      },
+      {
+        "key": "B",
+        "text": "The share of global energy delivered by nuclear power will continue to decrease in the coming years."
+      },
+      {
+        "key": "C",
+        "text": "Wind power typically costs much more than nuclear power and cannot provide power on demand."
+      },
+      {
+        "key": "D",
+        "text": "Currently, nuclear energy saves the emission of 2.5 billion tonnes of CO2 relative to coal."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Тип текста: They say — I say. They say: атомная энергия «чище». I say (MC): расширение атомной энергетики надо остановить, а станции закрыть. Главный reason: «unacceptable risk», подкреплённый огромным количеством смертельных радиоактивных отходов. A бьёт прямо в этот reason: есть отработанные и профинансированные процедуры безопасного хранения отходов — значит, риск не «неприемлемый».",
+    "whyWrong": {
+      "B": "Падение доли атомной энергии скорее поддерживает отказ от неё.",
+      "C": "Атакует предложенную альтернативу, но не главный довод о неприемлемом риске; ветер — лишь один из возобновляемых источников.",
+      "D": "Автор уже признал, что атомная энергия чище по выбросам — это не снимает риск отходов."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.21.38.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ws-21",
+    "type": "weaken",
+    "passage": "A leaking undersea oil well in the USA caused massive damage to wildlife and was extremely expensive to clear up. Worst of all, it destroyed the livelihoods of poor people living in the area. Despite this, in the developed world we still don't take seriously the risks of deepwater drilling. Until we can be satisfied that regulation is effective and that oil companies are operating safely, deepwater drilling should be banned.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The risks of deepwater drilling were known prior to the accident in the USA."
+      },
+      {
+        "key": "B",
+        "text": "Oil companies involved in the accident in the USA paid money to compensate the victims."
+      },
+      {
+        "key": "C",
+        "text": "A ban on deepwater drilling would cause oil prices to rise, which would affect poor people most."
+      },
+      {
+        "key": "D",
+        "text": "Oil companies will operate more safely in future than they did before the accident in the USA."
+      },
+      {
+        "key": "E",
+        "text": "Alternatives to fossil fuels may eventually be able to meet our energy needs."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Тип текста: Problem — Solution. MC: глубоководное бурение надо запретить, пока нет уверенности в безопасности. Reason: авария нанесла огромный ущерб, хуже всего — бедным людям. Assumption: запрет защитит людей и не принесёт большего вреда. C показывает, что решение ударит по тем же бедным ещё сильнее (рост цен на нефть) — запрет хуже проблемы.",
+    "whyWrong": {
+      "A": "Риски были известны — это скорее поддерживает тезис, что их не принимают всерьёз.",
+      "B": "Компенсация после аварии не отменяет риск будущих аварий.",
+      "D": "Вывод условный: «пока мы не убедимся» — обещание безопасности в будущем не даёт этой уверенности сейчас.",
+      "E": "Альтернативы облегчают запрет — это скорее strengthen."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.02.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-22",
+    "type": "strengthen",
+    "passage": "Action has to be taken now to stop the spread of bovine tuberculosis (TB). Experts agree that reducing the number of badgers in the most heavily infected areas will help to break the cycle of infection between badgers and cattle and begin to reduce TB in both species. Although badgers can be vaccinated, there is no vaccine available to protect our cattle, and best estimates suggest it will be ten years before one is available. The only way to stop bovine TB spreading is to kill badgers.",
+    "question": "Which one of the following, if true, most strengthens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Five annual vaccinations are necessary to protect a badger fully against bovine TB."
+      },
+      {
+        "key": "B",
+        "text": "Less than ten per cent of the dairy cows destroyed each year are destroyed because of bovine TB."
+      },
+      {
+        "key": "C",
+        "text": "In a trial, killing ten thousand badgers reduced the TB rate in cattle by only fifteen per cent."
+      },
+      {
+        "key": "D",
+        "text": "Shooting large numbers of badgers is more expensive than vaccinating them."
+      },
+      {
+        "key": "E",
+        "text": "When efforts are made to remove badgers, many are injured rather than killed outright."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Тип текста: Problem — Solution. MC: единственный способ остановить bovine TB — убивать барсуков. Но сам текст упоминает альтернативу: барсуков можно вакцинировать. Assumption: вакцинация барсуков — непрактичный путь. A подтверждает: нужно пять ежегодных прививок — альтернатива хуже, значит, «only way» выглядит убедительнее.",
+    "whyWrong": {
+      "B": "Масштаб проблемы меньше — это ослабляет срочность, weaken.",
+      "C": "Отстрел даёт лишь 15% — эффективность решения под вопросом, weaken.",
+      "D": "Вакцинация дешевле — альтернатива лучше, weaken.",
+      "E": "Жестокость отстрела — довод против, weaken."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.24.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-23",
+    "type": "strengthen",
+    "passage": "The rise of the internet-connected smartphone and similar devices poses a risk to the ties that bind us together within society. It is true that for many people, these devices provide ready access to a wealth of information and help them to maintain existing interpersonal relationships and to develop new ones. Yet the devices can also act as a significant obstacle within one of the most important relationships of all: that between a young child and his or her caregivers. With many users of smartphones checking them hundreds of times a day, psychologists are increasingly worried about the potential 'cyber effect' of parents and others shifting more of their attention away from the young children around them. Eye contact and other features of face-to-face 'real world' interaction are essential for the social and emotional development of young children.",
+    "question": "Which one of the following, if true, most strengthens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "In previous generations, families across the world tended to have larger numbers of children."
+      },
+      {
+        "key": "B",
+        "text": "Internet-connected devices help some people who find face-to-face interactions difficult cope better with day-to-day life."
+      },
+      {
+        "key": "C",
+        "text": "More young children are now being entertained with videos and other content on smartphones rather than being encouraged to interact with people around them."
+      },
+      {
+        "key": "D",
+        "text": "In a hundred years or so, many households in both poor and rich countries will own robots that are capable of interacting with us as if they were human."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: смартфоны угрожают связям, которые держат общество. Reason: они мешают отношениям ребёнка и взрослых, а живое общение необходимо для развития детей. C добавляет ещё одно подтверждение того же механизма: детей всё чаще развлекают видео на смартфоне вместо общения с людьми — меньше face-to-face, больше риск.",
+    "whyWrong": {
+      "A": "Размер семей в прошлом — irrelevant к влиянию смартфонов.",
+      "B": "Плюс устройств — это скорее weaken.",
+      "D": "Роботы через сто лет — вне текста."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-24",
+    "type": "weaken",
+    "passage": "Once again it has become fashionable for householders to replace their carpets with wooden floors. Sales of laminate and solid floors, such as oak, have seen a massive increase in the last ten years. This trend seems more in tune with our eco-friendly aspirations: carpets are often plastic-based and use vast quantities of underlying material, or underlay, made from petrochemicals. For this reason, it seems unlikely that wooden floors will go out of fashion in the near future.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carpets can harbour dust mites and allergens."
+      },
+      {
+        "key": "B",
+        "text": "Not all wooden floors need a layer of underlay."
+      },
+      {
+        "key": "C",
+        "text": "Most types of laminate and wood floors use petrochemicals in their manufacture."
+      },
+      {
+        "key": "D",
+        "text": "Wooden floors may look longer-lasting but can be more easily damaged than carpets."
+      },
+      {
+        "key": "E",
+        "text": "Sales of carpets made of synthetic materials have decreased in the last ten years while woollen carpets have seen an increase."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: деревянные полы вряд ли скоро выйдут из моды. Reason: они больше подходят под эко-стремления, т.к. ковры делаются из пластика и нефтехимии. Assumption: деревянные полы и правда экологичнее ковров. C разрушает это: большинство ламината и деревянных полов тоже используют нефтехимию — экологического преимущества нет.",
+    "whyWrong": {
+      "A": "Минус ковров — это strengthen.",
+      "B": "Деревянным полам меньше нужна подложка — strengthen.",
+      "D": "Прочность — другой критерий, не эко-аргумент автора.",
+      "E": "Рост шерстяных ковров слегка намекает на альтернативу, но не опровергает эко-преимущество дерева."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.23.00.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-25",
+    "type": "weaken",
+    "passage": "Studies of fossilised remains indicate that, every 20 to 30 million years, life on Earth experiences a sudden and mass extinction of all or most of its dominant species. Yet, in each case, within some 5 to 10 million years the diversity of species on the planet is as great, if not greater, than it had been previously, since the demise of the dominant species allows more minority species to flourish. Whatever disasters we may wreak on the planet, life in the long term will not only survive but actually increase in richness and diversity.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The consequences of a global nuclear holocaust are not known."
+      },
+      {
+        "key": "B",
+        "text": "It can be difficult to draw precise conclusions about dates from fossil records."
+      },
+      {
+        "key": "C",
+        "text": "Human technology will soon be advanced enough to prevent most natural catastrophes."
+      },
+      {
+        "key": "D",
+        "text": "Some species are able to withstand the most extreme forms of environmental change."
+      },
+      {
+        "key": "E",
+        "text": "Some species have died out due to dramatic changes in climate."
+      }
+    ],
+    "answer": "A",
+    "explanation": "MC: какие бы катастрофы мы ни устроили, жизнь выживет и станет разнообразнее. Reason: после прошлых (природных) массовых вымираний разнообразие всегда восстанавливалось. Assumption: катастрофы, созданные человеком, похожи на прошлые, и прошлое можно переносить на «whatever disasters». A показывает, что последствия ядерной катастрофы неизвестны — нет оснований утверждать, что жизнь восстановится после ЛЮБОЙ катастрофы.",
+    "whyWrong": {
+      "B": "Неточные даты не меняют главного: разнообразие восстанавливалось.",
+      "C": "Про природные катастрофы, а вывод — про катастрофы, созданные нами.",
+      "D": "Устойчивые виды — это strengthen.",
+      "E": "Вымирания из-за климата — часть premise, не атакует восстановление."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.23.48.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-26",
+    "type": "strengthen",
+    "passage": "We live in an information-rich world where communication is quicker and easier than ever before. We don't have to wait for journalists and photographers to report news to us. Anyone can talk about or take photographs of significant events and share them immediately. Traditional ways of reporting meant that news could be effectively censored, but this is no longer the case. Similarly, incorrect information cannot be removed from the public domain without great difficulty. Governments and the traditional media will therefore need to find new ways to cope with these challenges and adapt to new technology.",
+    "question": "Which one of the following, if true, most strengthens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Some governments have successfully restricted the information available on the internet in their countries."
+      },
+      {
+        "key": "B",
+        "text": "Journalists occasionally film material on their mobile phones."
+      },
+      {
+        "key": "C",
+        "text": "Information can be posted anonymously on the internet, thus avoiding possible prosecution."
+      },
+      {
+        "key": "D",
+        "text": "Legal proceedings have been brought against those publishing false and incriminating material on the internet."
+      },
+      {
+        "key": "E",
+        "text": "In the past, individuals often took photographs that they then sold to the press."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: правительствам и традиционным СМИ нужно искать НОВЫЕ способы справляться с вызовами. Reason: цензура больше не работает, ложную информацию трудно удалить. Assumption: старые методы контроля бессильны. C усиливает: информацию можно публиковать анонимно и уходить от уголовного преследования — традиционный (юридический) контроль не работает, нужны новые подходы.",
+    "whyWrong": {
+      "A": "Цензура удалась — значит, старые методы работают, weaken.",
+      "B": "Журналисты с телефонами — мелочь, не про вызовы для правительств.",
+      "D": "Суды против авторов — старые методы работают, weaken.",
+      "E": "Про прошлое: тогда снимки всё равно шли через прессу — не поддерживает вывод."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.02.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-27",
+    "type": "weaken",
+    "passage": "Some say that religion is crucial for providing us with a moral framework, for giving clear strong moral guidance. Without religion, some say, people might lose their sense of morality altogether. But those who argue this ought to consider the Ancient Greeks. The Greeks pondered obsessively the question of what makes a good life and how to live well. In fact the word 'ethics' comes from them. And although they had their own set of gods, those gods were hardly moral role models (Zeus himself was a serial adulterer). Moreover, there was nothing by way of an agreed religious text from which to obtain their moral rules. There was even an atheist movement in Ancient Greece. The Greeks alone are proof that if we are to lose our faith in God, this does not mean we must also lose our faith in morality.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Some Greek gods were capable of great and heroic deeds."
+      },
+      {
+        "key": "B",
+        "text": "The Ancient Greeks took their moral guidance as much from poetry and drama as from religion."
+      },
+      {
+        "key": "C",
+        "text": "Many Ancient Greeks questioned the value or purpose of being moral."
+      },
+      {
+        "key": "D",
+        "text": "In many parts of the world faith in God is currently getting stronger."
+      },
+      {
+        "key": "E",
+        "text": "Believers often disagree about how best to interpret their own religious text."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: They say — I say. They say: без религии люди потеряют мораль. I say (MC): греки доказывают, что без веры в Бога мораль сохраняется. Assumption: мораль греков НЕ опиралась на религию (боги — не пример, священного текста нет). B бьёт в этот мост: греки брали моральные ориентиры из религии не меньше, чем из поэзии и драмы — значит, их мораль всё-таки была связана с религией, и пример не доказывает тезис.",
+    "whyWrong": {
+      "A": "Героические подвиги ≠ моральный пример; не меняет premise о «неморальных» богах.",
+      "C": "Сомневаться в ценности морали — это часть философского обсуждения этики, а не доказательство, что мораль держалась на религии.",
+      "D": "Современная вера — irrelevant к примеру греков.",
+      "E": "Споры верующих о текстах — вне линии аргумента."
+    },
+    "difficulty": 3,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.12.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "ws-28",
+    "type": "weaken",
+    "passage": "There has been a significant rise in the number of children with rickets. This has resulted from the airless, indoor world we have created for ourselves. Rickets is caused by a deficiency of vitamin D, which is produced in response to sunlight on the skin. Where children used to play outside they mostly stay indoors immersed in virtual realities via various electronic media. Instead of long summer evenings outdoors, we close the curtains to prevent sunlight falling on our screens. The lure of technology is compounded by adult fears of the risks to children if they are left to roam free in the outside world; in any case there are fewer accessible public spaces for open air activity. Curing this will require an awful lot more than vitamin pills.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There has been a large growth in areas designated as national parks and in urban parkland."
+      },
+      {
+        "key": "B",
+        "text": "Diet has a much more significant effect on vitamin D intake than sunlight."
+      },
+      {
+        "key": "C",
+        "text": "The incidence of rickets is confined to a few hundred cases a year."
+      },
+      {
+        "key": "D",
+        "text": "In the 19th century, when the incidence of rickets was much higher, terrible air pollution and smog affected the large population of city dwellers."
+      },
+      {
+        "key": "E",
+        "text": "Many people can't afford or be relied on to take vitamin D supplements."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Тип текста: Causality. MC: чтобы вылечить рахит, понадобится гораздо больше, чем витамины. Reason: рост рахита вызван жизнью в помещении без солнца. B вводит другую причину: питание влияет на витамин D гораздо сильнее солнца — значит, дело не в «indoor world», и проблему можно решить через питание/витамины.",
+    "whyWrong": {
+      "A": "Больше парков слегка задевает одну premise, но не причинность «нет солнца → рахит».",
+      "C": "Масштаб проблемы не опровергает её причину и способ лечения.",
+      "D": "Смог в XIX веке тоже блокировал солнце — это скорее strengthen.",
+      "E": "Витаминам нельзя доверять — это strengthen вывода."
+    },
+    "difficulty": 2,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.28.png",
+    "confidence": "high"
+  },
+  {
+    "id": "ws-29",
+    "type": "weaken",
+    "passage": "The financial circumstances of many young people make it difficult for them to forego paid employment for an extended period in order to undertake unpaid internships or work experience placements. In many industries, it is unlikely that a young person will gain entry-level paid employment unless he or she has held one of these temporary unpaid positions. Therefore, the current system of unpaid internships creates an unfair advantage for individuals from more affluent backgrounds.",
+    "question": "Which one of the following, if true, most weakens the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unpaid internships and work experience placements often provide young people with an important opportunity for gaining references."
+      },
+      {
+        "key": "B",
+        "text": "The highest proportion of unpaid internships and work experience placements are based in a few central locations, such as London."
+      },
+      {
+        "key": "C",
+        "text": "Unpaid internships and work experience placements come in various lengths of duration from one to two days up to a number of months."
+      },
+      {
+        "key": "D",
+        "text": "Some young people find themselves moving from one unpaid position to another without being able to land a paid job."
+      },
+      {
+        "key": "E",
+        "text": "Some schools and other organisations have programmes in place to help match young people with internships or work experience placements."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: система неоплачиваемых стажировок даёт несправедливое преимущество обеспеченным. Reason: небогатым трудно отказаться от зарплаты на «extended period». Assumption: стажировки длятся долго. C разрушает этот мост: многие стажировки длятся всего 1–2 дня — их может позволить себе и небогатый человек.",
+    "whyWrong": {
+      "A": "Рекомендации делают стажировки ещё важнее — strengthen.",
+      "B": "Жить в Лондоне дорого — это strengthen.",
+      "D": "Цепочка неоплачиваемых мест ещё сильнее бьёт по бедным — strengthen.",
+      "E": "Помощь в поиске стажировок не решает проблему денег на время стажировки."
+    },
+    "difficulty": 1,
+    "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.35.png",
+    "confidence": "high"
+  }
+]

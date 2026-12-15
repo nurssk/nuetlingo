@@ -1,0 +1,38 @@
+{
+  "type": "weaken",
+  "title": "Усиление и ослабление аргумента (Strengthen / Weaken)",
+  "cards": [
+    {
+      "heading": "Strengthen vs Weaken",
+      "body": "**Strengthen** — дополнительная информация, которая **поддерживает связь** между причинами (Reasons) и выводом (Main Conclusion).\n- ✔ Делает вывод более убедительным.\n- ✔ Подтверждает или усиливает Assumption.\n\n**Weaken** — дополнительная информация, которая **подрывает связь** между Reasons и Conclusion.\n- ✘ Делает вывод менее вероятным.\n- ✘ Атакует или опровергает Assumption, даёт альтернативное объяснение."
+    },
+    {
+      "heading": "Куда бьёт новая информация",
+      "body": "В аргументе есть **Premise → (Assumption) → MC**.\nНовое утверждение из варианта ответа может:\n- поддержать мост → **Strengthen**\n- разрушить мост → **Weaken**\n- не касаться моста → **Irrelevant**\n\nСамый сильный ответ бьёт именно в связь (assumption), а не в побочную деталь."
+    },
+    {
+      "heading": "Тип 1: They say — I say",
+      "body": "Автор критикует чужую позицию или защищает свою.\n- **Strengthen:** усиливает позицию автора или ослабляет позицию оппонента.\n- **Weaken:** усиливает оппонента или ослабляет автора."
+    },
+    {
+      "heading": "Тип 2: Problem — Solution",
+      "body": "Структура: **Проблема → Предложенное решение → Assumption:** решение действительно решает проблему.\n- **Strengthen:** показывает, что решение работает или альтернативы хуже.\n- **Weaken:** показывает, что решение не работает или есть более подходящая альтернатива."
+    },
+    {
+      "heading": "Тип 3: Causality",
+      "body": "Структура: **X вызывает Y**.\n- **Strengthen:** подтверждает причинность, показывает отсутствие альтернатив.\n- **Weaken:** вводит новую причину Y, отрицает влияние X, показывает случайность."
+    },
+    {
+      "heading": "Алгоритм решения",
+      "body": "1. **Read** — понять общий смысл текста.\n2. **Type** — определить тип: They say—I say / Problem–Solution / Causality.\n3. **Main Conclusion** — найти главное утверждение автора (не путать с промежуточными выводами!).\n4. **Assumption** — найти скрытый мост между R и C.\n5. **Impact (+ / – / 0)** — проверить влияние нового доказательства:\n- поддерживает мост → Strengthen\n- разрушает мост → Weaken\n- не связано → Irrelevant\n\n⚠ Не путать Strengthen/Weaken с Flaw-задачами — flaw в этих задачах мы не ищем."
+    },
+    {
+      "heading": "Мини-пример: + / – / 0",
+      "body": "Argument: Increasing funding for public libraries will improve literacy rates.\n- A) Many people now prefer to read digital content rather than borrow physical books. → **–** (решение может не сработать)\n- B) In a city where library funding increased, literacy rates improved significantly. → **+** (решение работает)\n- C) School libraries are more commonly used by students than public libraries. → **–** (финансируем не то, чем пользуются)"
+    },
+    {
+      "heading": "Пример из TSA: folic acid",
+      "body": "MC: UK должна обязать обогащать муку фолиевой кислотой (Problem — Solution). Проблема: женщины не принимают добавки в первые месяцы беременности.\n\nStrengthen: **B — Women may not realise they are pregnant until after the first months of the pregnancy have passed.** → добавки в нужный момент часто невозможны, а обогащённая мука даёт фолиевую кислоту всем — решение работает лучше альтернативы.\n\nA (многие женщины не едят мучное) — наоборот, ослабляет; C, D, E мост не затрагивают."
+    }
+  ]
+}

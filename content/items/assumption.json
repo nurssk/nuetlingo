@@ -1,0 +1,972 @@
+[
+  {
+    "id": "as-01",
+    "type": "assumption",
+    "passage": "There is a lot more to interpreting and recognising faces than you might think. Forgetting people we used to know is not that uncommon, and is something we are in fact all guilty of. But next time you're standing in the supermarket having a conversation with someone you don't recognise but act like you remember them, take heed that the likelihood is that they will know you are lying. Lying is a lot harder than most people realise, and hiding the fact we are lying is harder still. This is because we all make brief, involuntary facial expressions when we try to conceal or repress something, such as trying to remember someone. These have been termed micro-expressions. So when someone you don't recognise starts talking to you, you should just confess straight away because your micro-expressions will probably give you away anyway.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "When someone that you don't recognise starts to talk to you, it is never because they have mistaken you for someone else."
+      },
+      {
+        "key": "B",
+        "text": "People are able to recognise the micro-expressions that show that someone is lying."
+      },
+      {
+        "key": "C",
+        "text": "People would prefer to know that they have not been recognised rather than have someone pretend to know them."
+      },
+      {
+        "key": "D",
+        "text": "The person talking to you will not be embarrassed that you did not recognise them."
+      },
+      {
+        "key": "E",
+        "text": "People who are talking to someone that they know never lie."
+      }
+    ],
+    "answer": "B",
+    "explanation": "MC: если вас не узнали — признайтесь сразу, ведь micro-expressions вас всё равно выдадут. Direct premise: когда мы что-то скрываем, у нас появляются невольные micro-expressions. Gap: то, что выражения появляются, ещё не значит, что собеседник их ЗАМЕТИТ. Draft: «If у лжеца есть micro-expressions, then собеседник их распознает». Это и есть B. Проверка: если люди не умеют распознавать micro-expressions, ничего вас не «выдаст» — вывод рушится.",
+    "whyWrong": {
+      "A": "Слишком сильно (never) и не связано с micro-expressions.",
+      "C": "Про предпочтения людей — автор опирается на «выдадут», а не на желание собеседника.",
+      "D": "Смущение собеседника в аргументе не участвует — вне текста.",
+      "E": "Слишком сильно (never) и не про ситуацию, когда вы кого-то не узнали."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.55.41.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-02",
+    "type": "assumption",
+    "passage": "Political legitimacy, the moral right to use state power, can only be derived from the consent of the governed. So, in democracies that uphold this principle, regular elections are held to ensure that political power is legitimate. Therefore, in these cases, the more voters participate in elections, the more legitimate the democratic political system is.",
+    "question": "Which one of the following is an assumption underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Electoral turnout is always higher in democratic political systems."
+      },
+      {
+        "key": "B",
+        "text": "Voting at elections implies consent to the political system as a whole."
+      },
+      {
+        "key": "C",
+        "text": "There is always a need for a government."
+      },
+      {
+        "key": "D",
+        "text": "The more people who vote, the more the common interests are met."
+      },
+      {
+        "key": "E",
+        "text": "Non-democratic political systems rely on coercion as a basis of state power."
+      }
+    ],
+    "answer": "B",
+    "explanation": "MC: чем больше людей голосует, тем легитимнее демократическая система. Premise: легитимность берётся только из consent (согласия) управляемых. Gap: в выводе появляется новое понятие «голосование», а в premise — «согласие». Draft: «If человек голосует, then он даёт согласие на систему». Это B. Если голосование не означает согласия, рост явки ничего не говорит о легитимности.",
+    "whyWrong": {
+      "A": "Сравнение явки в разных системах — вне аргумента.",
+      "C": "Нужно ли правительство вообще — другой вопрос, вывод на этом не держится.",
+      "D": "Common interests — новое понятие, не связано с consent и legitimacy.",
+      "E": "Про недемократические системы — вне текста, вывод только о демократиях."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.56.01.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-03",
+    "type": "assumption",
+    "passage": "There is a higher than average risk of death or injury to young drivers and their passengers. In 2007, 32 per cent of car driver deaths and 40 per cent of car passenger deaths were people aged between 17 and 24. Young male drivers were much more likely to be killed or seriously injured than young female drivers. So in order to reduce the number of road accidents and the numbers of people killed or injured, young people should not be allowed to drive until they reach the age of 24.",
+    "question": "Which one of the following is an assumption on which this argument depends?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Young people would not accept the raising of the legal driving age."
+      },
+      {
+        "key": "B",
+        "text": "Most of the accidents involving young people were the fault of the young drivers."
+      },
+      {
+        "key": "C",
+        "text": "The driving test does not effectively test the skill of drivers."
+      },
+      {
+        "key": "D",
+        "text": "The majority of drivers aged between 17 and 24 drive dangerously."
+      },
+      {
+        "key": "E",
+        "text": "Amongst drivers aged between 17 and 24 there are more male drivers than female drivers."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Problem–Solution. Problem: молодые водители и их пассажиры чаще гибнут. Solution (MC): запретить молодым водить до 24 лет, чтобы снизить число аварий. Draft: «If убрать молодых водителей с дороги, then аварий станет меньше» — это работает, только если аварии вызывают сами молодые водители. Это B. Если виноваты другие участники движения, запрет не уменьшит число аварий.",
+    "whyWrong": {
+      "A": "Примут ли молодые запрет — вопрос реализации, не логики вывода; к тому же это скорее ослабляет.",
+      "C": "Про экзамен по вождению в тексте ничего нет — вне текста.",
+      "D": "Слишком сильно (majority): достаточно, что они чаще виноваты в авариях.",
+      "E": "Пропорция мужчин и женщин не нужна — запрет касается всех молодых."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.56.47.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-04",
+    "type": "assumption",
+    "passage": "Migratory birds which are unable to fly long distances without resting have to use the shortest distance over water in their flights to and from Africa, and so they cross at the Straits of Gibraltar. It is essential for these birds, some of which are very rare, that the route remains open. For that reason, it is important that plans to build electricity-generating wind farms on the hills surrounding the Straits of Gibraltar do not go ahead.",
+    "question": "Which one of the following is an assumption on which this argument depends?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The birds that migrate across the Straits of Gibraltar are close to extinction."
+      },
+      {
+        "key": "B",
+        "text": "Electricity-generating wind farms have to be built on hills."
+      },
+      {
+        "key": "C",
+        "text": "The planned wind farms will make it dangerous for migratory birds to use their route."
+      },
+      {
+        "key": "D",
+        "text": "Other species of bird can fly further and can thus use other routes in their migration."
+      },
+      {
+        "key": "E",
+        "text": "There are no plans to build wind farms at other places along the coast."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: ветряки на холмах у Гибралтара строить нельзя. Premise: птицам жизненно важно, чтобы маршрут через пролив оставался открытым. Gap: в выводе новое понятие «wind farms», а в premise — «маршрут открыт». Draft: «If построить ветряки, then маршрут станет опасным/закрытым для птиц» — это C. Если ветряки птицам не мешают, причин запрещать их нет.",
+    "whyWrong": {
+      "A": "Слишком сильно: в тексте только «some are very rare», вывод не требует угрозы вымирания.",
+      "B": "Где вообще надо строить ветряки — не связано с птицами.",
+      "D": "Другие виды птиц — вне аргумента.",
+      "E": "Другие места на побережье не важны для вывода о Гибралтаре."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.57.03.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-05",
+    "type": "assumption",
+    "passage": "Many countries spent billions on vaccines in response to advice that a virus had the potential to kill millions. These countries are now trying to sell the stockpiles of vaccines which they do not need. There is concern that advice given by officials may have been influenced by pharmaceutical companies. Clearly, such companies would have an interest in making sure that governments spent large quantities of money on vaccines that they produced. It is essential that an investigation into this matter takes place as soon as possible so that those responsible can be held to account.",
+    "question": "Which one of the following is an assumption on which this argument depends?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The pharmaceutical companies influenced the advice given by officials."
+      },
+      {
+        "key": "B",
+        "text": "The advice given by officials was not appropriate."
+      },
+      {
+        "key": "C",
+        "text": "It will not be possible for the stockpiles of vaccines to be sold."
+      },
+      {
+        "key": "D",
+        "text": "The pharmaceutical companies misjudged the dangers of the virus."
+      },
+      {
+        "key": "E",
+        "text": "Groups with financial interests do not advise officials in other areas of decision making."
+      }
+    ],
+    "answer": "B",
+    "explanation": "MC: нужно срочно провести расследование, чтобы виновных привлекли к ответственности. Premise: страны потратили миллиарды на вакцины, которые оказались не нужны, и есть подозрение во влиянии фармкомпаний. Draft: «If кого-то надо привлечь к ответственности, then совет чиновников был неправильным». Это B. Если совет был адекватным (опасность была реальной), то и «виноватых» нет.",
+    "whyWrong": {
+      "A": "Слишком сильно: автор говорит только о concern («may have been»), а расследование как раз должно это выяснить.",
+      "C": "Продадут ли запасы — не влияет на необходимость расследования.",
+      "D": "Ошибались ли сами компании — не нужно; речь о совете чиновников.",
+      "E": "Другие сферы принятия решений — вне текста."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.57.40.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-06",
+    "type": "assumption",
+    "passage": "It has recently been suggested that some degrees can be completed in two years instead of the traditional three years. But staff teaching engineering and medicine at degree level say that the current first year mostly involves getting students up to a common level of maths and physics, which in the past was achieved by high school teaching. By the end of the second year few students have reached the level of attainment that students did 40 years ago. Two year degrees are not realistic - certainly not for engineering.",
+    "question": "Which one of the following is an assumption of the argument in the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Two year degree courses will have the same amount of teaching per year as three year courses."
+      },
+      {
+        "key": "B",
+        "text": "School examinations are easier now than they were 40 years ago."
+      },
+      {
+        "key": "C",
+        "text": "Maths and physics are more important elements of engineering than they were 40 years ago."
+      },
+      {
+        "key": "D",
+        "text": "Engineering students are less motivated than they were 40 years ago."
+      },
+      {
+        "key": "E",
+        "text": "Two year degree courses will be more popular with students than three year courses."
+      }
+    ],
+    "answer": "A",
+    "explanation": "They say / I say: «предлагают двухлетние степени» — «я говорю: это нереально». Premise: первый год уходит на подтягивание maths/physics, и даже к концу второго года уровень низкий. Draft: «If за два года при нынешнем темпе обучения уровень не достигается, then двухлетний курс нереален» — это верно, только если двухлетний курс будет идти в том же темпе (столько же учёбы в год). Это A. Если двухлетний курс интенсивнее, аргумент рушится.",
+    "whyWrong": {
+      "B": "Почему школа хуже готовит — не важно для вывода.",
+      "C": "Сравнение важности предметов с прошлым — вне текста.",
+      "D": "Мотивация студентов не упоминается — вне текста.",
+      "E": "Популярность курсов не связана с тем, реалистичны ли они."
+    },
+    "difficulty": 3,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.20.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-07",
+    "type": "assumption",
+    "passage": "Horrific images of the earthquake in Haiti were seen immediately all over the world, and by the next day the full extent of the damage was seen by the entire world. Clearly, the main problem was moving aid from the airport to distant areas, and with the roads largely blocked the only practical method was to use helicopters. The great nations of the world should be ashamed that food was not getting to the people who needed it, and that even a week later their relief still depended on the ability of courageous and skillful drivers to reach them in trucks.",
+    "question": "Which one of the following is an underlying assumption of the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The relief agencies were able to import trucks to Haiti but not helicopters."
+      },
+      {
+        "key": "B",
+        "text": "The great nations of the world had helicopters at their disposal which could reach Haiti within a week."
+      },
+      {
+        "key": "C",
+        "text": "There was enough food in Haiti to supply all the people in the weeks after the earthquake."
+      },
+      {
+        "key": "D",
+        "text": "The images failed to prompt the great nations of the world into relief operations after the earthquake."
+      },
+      {
+        "key": "E",
+        "text": "The people of Haiti were able to clear their roads within a week of the earthquake."
+      }
+    ],
+    "answer": "B",
+    "explanation": "MC: великим державам должно быть стыдно, что через неделю помощь всё ещё возили грузовиками. Premise: единственный практичный способ — вертолёты. Draft: «If державы могли прислать вертолёты за неделю, then им стыдно, что не прислали». Это B. Если вертолётов у них не было или они не могли долететь — стыдиться нечего.",
+    "whyWrong": {
+      "A": "Про возможности relief agencies — не про ответственность великих держав.",
+      "C": "Достаточно ли еды на Гаити — не связано с доставкой вертолётами.",
+      "D": "Противоречит тексту: помощь (грузовики) всё-таки шла.",
+      "E": "Если дороги расчистили, вертолёты не нужны — это ослабляет вывод."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.26.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-08",
+    "type": "assumption",
+    "passage": "When driving, if the car in front of you brakes suddenly, you need to be able to stop without crashing into it. The easiest rule-of-thumb is the two second rule. You choose a reference point that the vehicle in front of you is passing then say aloud: 'Only a fool breaks the two second rule'. If you reach the reference point before you have finished the saying you need to pull back. This works at all speeds. However, when there are adverse road conditions or the road is narrow you need to double your braking distance. These practices will enable you to avoid such crashes.",
+    "question": "Which one of the following is an underlying assumption of the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adopting the 'two second rule' will avoid all accidents."
+      },
+      {
+        "key": "B",
+        "text": "Most crashes are caused by cars running into the car in front."
+      },
+      {
+        "key": "C",
+        "text": "Those who do not use the rule do not value road safety."
+      },
+      {
+        "key": "D",
+        "text": "Some drivers brake more suddenly than others."
+      },
+      {
+        "key": "E",
+        "text": "It will not take less than two seconds to repeat the saying."
+      }
+    ],
+    "answer": "E",
+    "explanation": "MC: эти правила помогут избежать столкновений с машиной впереди. Premise: произнеси фразу, пока впереди идущая машина проезжает ориентир; не успел — отстань. Draft: «If фраза занимает (минимум) две секунды, then ты держишь двухсекундную дистанцию». Это E. Если фразу можно сказать быстрее двух секунд, правило не гарантирует нужную дистанцию.",
+    "whyWrong": {
+      "A": "Слишком сильно (all accidents): вывод только про «such crashes».",
+      "B": "Сколько аварий такого типа — не нужно для вывода.",
+      "C": "Оценка тех, кто не пользуется правилом, — вне текста.",
+      "D": "Разница в торможении водителей не влияет на работу правила."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.39.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-09",
+    "type": "assumption",
+    "passage": "Smoking cigarettes causes a speeding up in the rate of blood flow, which in turn increases the risk of heart disease. It was thought that this speeding up of blood flow was caused solely by the gas carbon monoxide, which is absorbed during smoking, and not by nicotine, which is also absorbed from the smoke in the lungs. However, tests have shown that using nicotine patches (from which nicotine is absorbed through the skin) or chewing nicotine gum also causes the rate of blood flow to increase. This shows that the nicotine in cigarettes is also responsible for the increased risk of heart disease among smokers.",
+    "question": "Which one of the following is not an assumption of the argument in the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Any differences between the amount of nicotine absorbed from smoking and the amount absorbed from nicotine patches and chewing gum can be disregarded."
+      },
+      {
+        "key": "B",
+        "text": "Carbon monoxide is not absorbed from nicotine patches and nicotine chewing gum."
+      },
+      {
+        "key": "C",
+        "text": "Carbon monoxide would not produce a rise in the rate of blood flow in the absence of nicotine."
+      },
+      {
+        "key": "D",
+        "text": "The effect of nicotine on the body does not depend on the way in which it was absorbed."
+      },
+      {
+        "key": "E",
+        "text": "There is nothing else in nicotine patches and chewing gum which might cause an increase in the rate of blood flow."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Здесь ищем то, что НЕ нужно. Causality: MC — никотин в сигаретах ТОЖЕ (also) отвечает за риск болезней сердца. Premise: пластыри и жвачка с никотином тоже ускоряют кровоток. Чтобы перенести вывод с пластырей на сигареты, нужны A, B, D, E (дозы сравнимы, CO в пластыре нет, способ всасывания не важен, других причин нет). C же говорит, что CO без никотина не действует — но вывод со словом «also» допускает, что CO тоже ускоряет кровоток. C не нужен.",
+    "whyWrong": {
+      "A": "Это assumption: если доза в пластыре другая, перенос на сигареты не работает.",
+      "B": "Это assumption: иначе ускорение в тестах мог вызвать CO, а не никотин.",
+      "D": "Это assumption: эффект через кожу должен совпадать с эффектом через лёгкие.",
+      "E": "Это assumption: иначе причиной могло быть другое вещество в пластыре/жвачке."
+    },
+    "difficulty": 3,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.50.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-10",
+    "type": "assumption",
+    "passage": "Studies are taking place to assess the benefits to dental health of adding fluoride to drinking water, a process known as mass medication. The Health Minister has urged consideration of fluoridation, particularly in deprived areas where dental care is poor. Fluoride can occur naturally in the water because of fluoride containing minerals. Fluoride, if in the water, improves dental health by up to 50 percent. Even so, fluoridation should not take place. A campaign leader opposed to fluoridation has spoken of her experiences of living in a fluoridated area of the USA. She experienced feelings of apathy and depression; her 2 year old son showed autistic tendencies and had white flecks on his teeth. These symptoms disappeared when they returned home from the USA.",
+    "question": "Which one of the following is an underlying assumption of the argument above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mass medication is always wrong."
+      },
+      {
+        "key": "B",
+        "text": "Fluoridation of water is a person's only source of fluoride."
+      },
+      {
+        "key": "C",
+        "text": "The reported health symptoms were caused by fluoride in the water."
+      },
+      {
+        "key": "D",
+        "text": "Fluoridation is cheaper than improving dental facilities."
+      },
+      {
+        "key": "E",
+        "text": "Fluoridation is only necessary in deprived areas."
+      }
+    ],
+    "answer": "C",
+    "explanation": "They say / I say: министр за фторирование — автор: «fluoridation should not take place». Premise: у семьи активистки в фторированном районе США были симптомы, которые исчезли после возвращения. Causality: «Only if симптомы вызвал именно фтор в воде, вывод следует». Это C. Если симптомы были от чего-то другого (стресс, климат), пример ничего не доказывает.",
+    "whyWrong": {
+      "A": "Слишком сильно (always); аргумент опирается на симптомы, а не на принцип.",
+      "B": "Единственный ли это источник фтора — не нужно для вывода.",
+      "D": "Цена — вне текста, и это скорее довод ЗА фторирование.",
+      "E": "Про то, где нужно фторирование, — противоречит выводу «не проводить вообще»."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.06.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-11",
+    "type": "assumption",
+    "passage": "Climate scientists in Greenland studying patterns of plant growth have suggested that the early arrival of spring in the Arctic threatens to drive down populations of migrating animals such as caribou. However, comparable studies elsewhere show that their fears are unfounded. A recent study of great tits in Oxfordshire showed the birds are capable of adapting to climate change better than many scientists expected. Over the past half century, the birds have brought forward the date they lay their eggs by two weeks, so that young are born when plant-eating grubs are most plentiful.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Migrating animals in the Arctic can adapt to climate change as successfully as great tits in Oxfordshire."
+      },
+      {
+        "key": "B",
+        "text": "Birds are more adaptable than large mammals such as caribou."
+      },
+      {
+        "key": "C",
+        "text": "Unless animals like the caribou produce their young earlier in the year, their population will fall."
+      },
+      {
+        "key": "D",
+        "text": "The scientists working in Oxfordshire have greater expertise than those working in Greenland."
+      },
+      {
+        "key": "E",
+        "text": "Climate change in Greenland and climate change in Oxfordshire are of the same scale."
+      }
+    ],
+    "answer": "A",
+    "explanation": "They say / I say: учёные в Гренландии боятся за карибу — автор: «their fears are unfounded». Premise: синицы в Оксфордшире хорошо адаптировались. Gap: вывод про карибу в Арктике, а доказательство — про синиц в Англии. Draft: «If синицы адаптировались, then и арктические животные адаптируются так же». Это A. Если карибу так не умеют, пример синиц ничего не говорит.",
+    "whyWrong": {
+      "B": "Противоположно нужному: если птицы адаптивнее карибу, вывод ослабевает.",
+      "C": "Это поддерживает страхи учёных, а не вывод автора.",
+      "D": "Квалификация учёных — вне аргумента.",
+      "E": "Масштаб изменений — не главное; разрыв в аргументе — сами животные (синицы vs карибу)."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.14.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-12",
+    "type": "assumption",
+    "passage": "Few linguists would argue against the view that our first language is acquired and not learned. Pre-school children do not study their native tongue nor do they learn grammar rules but, by the time they start school at the age of five or six, the vast majority are competent users of their language. Therefore, when learning a second or additional language, studying grammar is a waste of time and all that is required is exposure to the target language in order to acquire competency in its use.",
+    "question": "Which one of the following identifies the underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Only people who know how to read can learn a second or additional language."
+      },
+      {
+        "key": "B",
+        "text": "Languages are fundamentally different from one another."
+      },
+      {
+        "key": "C",
+        "text": "Children are better at acquiring languages than adults."
+      },
+      {
+        "key": "D",
+        "text": "Learners of second or additional languages should read the target language."
+      },
+      {
+        "key": "E",
+        "text": "Acquiring a second or additional language is the same process as acquiring a first language."
+      }
+    ],
+    "answer": "E",
+    "explanation": "MC: при изучении второго языка грамматика — пустая трата времени, достаточно погружения. Premise: первый язык дети осваивают без грамматики. Gap: premise про ПЕРВЫЙ язык, вывод про ВТОРОЙ. Draft: «If первый язык осваивается без грамматики, then и второй осваивается так же» — то есть процессы одинаковы. Это E.",
+    "whyWrong": {
+      "A": "Чтение в аргументе не упоминается — вне текста.",
+      "B": "Различия между языками скорее ослабляют вывод.",
+      "C": "Если дети лучше взрослых, перенос на взрослых ослабевает — это weaken.",
+      "D": "Про чтение — новая идея, вывод говорит только об exposure."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.33.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-13",
+    "type": "assumption",
+    "passage": "Research has shown that parents with high incomes tend to have children who score highly in IQ tests. It is very unlikely that this is because having rich parents improves one's IQ. Much more likely is that being intelligent tends to result in having a high income, since a high level of intelligence is required for entering well-paid professions such as medicine and law. The research did not examine whether the relationship between parental income and children's IQ scores was dependent on the nature of the parents' profession. If it were found that the children of high earners in sport and entertainment did not generally have high IQ scores, we could conclude that the intelligence level of children is largely genetically inherited from their parents.",
+    "question": "Which one of the following is an assumption underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A high level of intelligence is not required for a career in sport or entertainment."
+      },
+      {
+        "key": "B",
+        "text": "The children of rich parents are likely to have a much better education than others."
+      },
+      {
+        "key": "C",
+        "text": "The children of high earners in sport and entertainment are not likely to have high IQ scores."
+      },
+      {
+        "key": "D",
+        "text": "A high level of intelligence guarantees entry to well-paid professions such as medicine and law."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Causality. MC: если у детей богатых спортсменов/артистов IQ не высокий, значит интеллект в основном наследуется генетически. Логика: врачи и юристы богаты, потому что умны, и передают ум детям; спорт и шоу-бизнес — «контрольная группа»: богатые, но не обязательно умные. Draft: «Only if для спорта/развлечений высокий интеллект не нужен, низкий IQ их детей указывает на гены, а не на деньги». Это A.",
+    "whyWrong": {
+      "B": "Образование детей богатых — это альтернативное объяснение, оно ослабляет, а не нужно аргументу.",
+      "C": "Это просто условие «если» из текста, автор его не предполагает, а проверяет.",
+      "D": "Слишком сильно (guarantees): в тексте «required» — необходимо, а не гарантирует."
+    },
+    "difficulty": 3,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-14",
+    "type": "assumption",
+    "passage": "Recent theories about the causes of cancer have held that most cancers are caused by internal factors, the result of inevitable mistakes in the human body rather than anything environmental. This would seem to imply that whether or not a person develops cancer is entirely out of his or her control; what that person does in terms of lifestyle choices is irrelevant. And yet the latest high-profile study has strongly challenged this. It estimates that between 70 and 90 per cent of the most widespread cancers have extrinsic causes, such as ultraviolet radiation, pollution and stress. If this study is to be believed, then whether or not you develop some cancers is no longer just something you can blame on your biology, but is to a significant extent within your own control.",
+    "question": "Which one of the following is an assumption underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The latest study is more accurate than the previously accepted theories."
+      },
+      {
+        "key": "B",
+        "text": "The risk of developing cancer is simply down to extrinsic factors."
+      },
+      {
+        "key": "C",
+        "text": "There can be no ways of preventing the human body from making cancer-causing mistakes."
+      },
+      {
+        "key": "D",
+        "text": "People have some control over the influence of extrinsic factors such as stress or pollution."
+      }
+    ],
+    "answer": "D",
+    "explanation": "They say / I say: раньше считали, что рак от внутренних причин и от нас не зависит; новое исследование — 70–90% от внешних причин. MC: значит, рак в значительной степени в нашем контроле. Gap: «внешние причины» ≠ «в нашем контроле». Draft: «If причины внешние (UV, загрязнение, стресс), then человек может на них влиять». Это D. Если мы не контролируем загрязнение и стресс, внешние причины так же «не в нашей власти», как биология.",
+    "whyWrong": {
+      "A": "Не нужно: вывод условный — «if this study is to be believed».",
+      "B": "Слишком сильно (simply): в тексте 70–90%, а не всё.",
+      "C": "Про внутренние ошибки организма — не про то, что делает вывод верным."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.58.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-15",
+    "type": "assumption",
+    "passage": "The recently-appointed captain of the national football team has been publicly accused of adultery with several women, including the girlfriend of a former teammate. The newspapers have made a great deal of his extramarital activities and it has become a scandal. His behaviour has led him to be the subject of crude jokes. He has now been suspended from his duties. It is right that he has been removed from his position so that the team can start to pull together and have the best possible chance of winning the World Cup.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The new captain's actions have weakened team morale."
+      },
+      {
+        "key": "B",
+        "text": "This new captain should not have been appointed."
+      },
+      {
+        "key": "C",
+        "text": "If the new captain is fired, the national team will win the World Cup."
+      },
+      {
+        "key": "D",
+        "text": "The national team will not win the World Cup."
+      },
+      {
+        "key": "E",
+        "text": "Newspapers have the right to report on people's personal lives."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Problem–Solution. Problem: скандал с капитаном. Solution (MC): правильно, что его отстранили, — команда сплотится и повысит шансы на победу. Draft: «If капитан остаётся, then команда не может сплотиться» — значит, его поведение подорвало дух команды. Это A. Если моральный дух не пострадал, отстранение не поможет команде «pull together».",
+    "whyWrong": {
+      "B": "Не нужно: вывод о том, что делать сейчас, а не об ошибке назначения.",
+      "C": "Слишком сильно: в тексте «best possible chance», а не гарантия победы.",
+      "D": "Противоречит смыслу аргумента — автор надеется на победу.",
+      "E": "Права газет — вне логики «отстранение → сплочение команды»."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.18.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-16",
+    "type": "assumption",
+    "passage": "Many banks encourage their customers to buy insurance against credit card fraud and other kinds of 'identity theft'. But the banks are really protecting themselves. Customers who are victims of credit card fraud suffer inconvenience but they are unlikely to lose money: the costs of any fraudulent transactions are met by the bank. It is therefore unnecessary for customers to spend money on additional insurance services.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Customers whose identities have been stolen would have benefited from the banks' additional insurance services."
+      },
+      {
+        "key": "B",
+        "text": "Additional insurance services are widely available for credit card customers."
+      },
+      {
+        "key": "C",
+        "text": "The banks' additional insurance services protect only against the costs of fraudulent credit card transactions."
+      },
+      {
+        "key": "D",
+        "text": "People who are worried about identity theft worry only about their credit cards."
+      },
+      {
+        "key": "E",
+        "text": "Credit card fraud is a less serious problem than many people believe."
+      }
+    ],
+    "answer": "C",
+    "explanation": "MC: клиентам не нужно платить за дополнительную страховку. Premise: при мошенничестве с картой расходы покрывает банк. Gap: страховка покрывает «credit card fraud AND other kinds of identity theft», а premise — только про карты. Draft: «If банк и так покрывает потери по картам, then страховка не нужна» — верно, только если страховка защищает ТОЛЬКО от потерь по картам. Это C.",
+    "whyWrong": {
+      "A": "Противоположно: если украденные данные покрываются страховкой, вывод ослабевает.",
+      "B": "Доступность страховки не влияет на то, нужна ли она.",
+      "D": "Про страхи людей — не про реальную необходимость страховки; слишком сильно (only).",
+      "E": "Автор не говорит о серьёзности мошенничества, а лишь о том, кто платит."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.24.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-17",
+    "type": "assumption",
+    "passage": "Police departments across the world should require the use of body-worn video cameras for their officers. Research has shown that filming police-public interactions can lower levels of violence within these encounters because the known presence of the camera encourages police officers to better regulate their own behaviour. While it is now common for bystanders to capture footage of police-public encounters on their camera phones or similar devices, police implementation of body-worn video cameras is preferable for a number of reasons. Chief amongst these reasons is the fact that police procedures for body-worn cameras require that an officer issue a clear warning from the start that everyone in an interaction is being filmed.",
+    "question": "Which of the following are underlying assumptions of the above argument?\n\n1 The level of force used by police in some interactions with the public exceeds that which is required by the situation.\n2 It is now possible for police departments in different countries to agree on what levels of force are appropriate within police-public interactions.\n3 In cases where police-public interactions have been filmed by bystanders, the individuals involved may not have been aware of the filming.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "key": "D",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "E",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "F",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "G",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Problem–Solution. MC: полиции нужно ввести нательные камеры. Premise 1: камера заставляет полицейских лучше контролировать своё поведение → меньше насилия. Draft: «If камера сдерживает полицейских, then есть что сдерживать» — т.е. иногда полиция применяет больше силы, чем нужно (1). Premise 2: камеры лучше съёмки прохожих, потому что полицейский заранее предупреждает о записи. Draft: «If предупреждение — преимущество, then при съёмке прохожими люди могли не знать о записи» (3). Утверждение 2 не нужно. Ответ: 1 и 3 (E).",
+    "whyWrong": {
+      "A": "Пропущено 3: преимущество «clear warning» имеет смысл, только если при съёмке прохожими люди могли не знать о записи.",
+      "B": "2 не нужно: аргумент не требует, чтобы страны договорились о допустимой силе.",
+      "C": "Пропущено 1: камера «регулирует поведение» полицейских, только если иногда они превышают силу.",
+      "D": "2 — лишнее (вне текста), а 3 пропущено.",
+      "F": "2 — лишнее, а 1 пропущено.",
+      "G": "2 не является assumption — аргумент не требует согласия стран о допустимой силе."
+    },
+    "difficulty": 3,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.52.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "as-18",
+    "type": "assumption",
+    "passage": "'Internet addiction' is about to be classified as a recognised psychiatric disorder. Internet addiction is characterised by a number of signs: excessive use of the internet; anger or depression if access is lost; isolation from friends and family; and, most significantly, poor educational achievement. This should make us cautious about incorporating computer-based learning into all aspects of education. Educationalists should consider the long-term problems associated with extensive internet use as well as its immediate attractions.",
+    "question": "Which one of the following is an assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "All computer-based learning includes internet use."
+      },
+      {
+        "key": "B",
+        "text": "Students are unable to regulate their internet use."
+      },
+      {
+        "key": "C",
+        "text": "It is a bad idea to incorporate computer-based learning into education."
+      },
+      {
+        "key": "D",
+        "text": "Classifiying internet addiction as a recognised psychiatric disorder will help lead to a cure."
+      },
+      {
+        "key": "E",
+        "text": "Excessive internet use is the only cause of poor educational achievement."
+      }
+    ],
+    "answer": "A",
+    "explanation": "MC: нужно осторожно внедрять computer-based learning во все аспекты образования. Premise: internet addiction ведёт к плохой успеваемости. Gap: premise про ИНТЕРНЕТ, вывод про КОМПЬЮТЕРНОЕ обучение — новое понятие в выводе. Draft: «If компьютерное обучение = использование интернета, then его риски касаются и обучения». Это A. Если компьютерное обучение может обходиться без интернета, угроза интернет-зависимости к нему не относится.",
+    "whyWrong": {
+      "B": "Слишком сильно: автор говорит лишь об осторожности, а не о том, что студенты не могут себя контролировать.",
+      "C": "Слишком сильно: вывод — «be cautious», а не «плохая идея»; это скорее перефраз (усиленный) вывода.",
+      "D": "Лечение зависимости — вне аргумента.",
+      "E": "Слишком сильно (only cause) — достаточно, что интернет одна из причин."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.07.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-19",
+    "type": "assumption",
+    "passage": "During World War I (1914–1918), three hundred British soldiers were executed by firing squad for the offences of desertion and disobeying an order. To later generations, these sentences seemed so severe that a movement was set up to exonerate the executed men. Prolonged debate took place within the UK government about whether it was appropriate to issue a legal pardon. Wisely, it was decided that this was not appropriate. Too much time has elapsed for individual cases to be reviewed fairly, and a blanket pardon that made no distinctions between individual circumstances would be no more just. Social norms have changed so much that there can be no reliable evaluation of judgements made under the terrible circumstances of the war.",
+    "question": "Which one of the following is an assumption underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is impossible to draw conclusions about any event that took place a hundred years ago or more."
+      },
+      {
+        "key": "B",
+        "text": "A crime committed in wartime is more serious than the same crime committed in peacetime."
+      },
+      {
+        "key": "C",
+        "text": "Capital punishment for desertion or disobedience was necessary to maintain discipline during the war."
+      },
+      {
+        "key": "D",
+        "text": "Some of the death sentences handed out during the war may have been more deserved than others."
+      }
+    ],
+    "answer": "D",
+    "explanation": "They say / I say: движение за оправдание — автор: «мудро, что помилования не дали». Direct premise: общее помилование без различий между индивидуальными обстоятельствами было бы не более справедливым. Draft: «If общее помилование несправедливо, потому что не различает случаи, then случаи действительно различаются» — т.е. одни приговоры могли быть более заслуженными, чем другие. Это D.",
+    "whyWrong": {
+      "A": "Слишком сильно (any event): автор говорит только об отдельных случаях этой войны.",
+      "B": "Сравнение военного и мирного времени — вне аргумента.",
+      "C": "Автор не оправдывает казни, а лишь говорит, что их нельзя надёжно оценить."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-20",
+    "type": "assumption",
+    "passage": "Researchers have tried to establish reasons for a recent drop in the catch of marlin near the Madeira coast. This drop cannot be explained by environmental conditions; there was no significant change in the temperature or composition of the region's water. Nor could one blame the human factor, because the size of the fishing fleet, catch quotas and pollution levels have been strictly observed. The environmentalists then analysed the records of the fishing catch of marlin over the last six centuries. This research identified that regular five-year periods of significant decrease in the catch alternated with fifteen-year periods of gradual growth of the catch. In view of this, the study concluded that the current drop in the marlin catch is part of a long-term cycle related to fish migration and food-chain balance.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There is no correlation between the fishing catch today and the deep-sea stock of marlin in the sixteenth century."
+      },
+      {
+        "key": "B",
+        "text": "The fishing catch of marlin around Madeira does not depend on the condition of the water around the island."
+      },
+      {
+        "key": "C",
+        "text": "Climate change did not affect the temperature of ocean water off the Madeira coast."
+      },
+      {
+        "key": "D",
+        "text": "The change in fishing technology has affected the change in the fishing catch."
+      },
+      {
+        "key": "E",
+        "text": "The records provide accurate information about the catch of marlin off the Madeira coast."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Causality. MC: нынешний спад улова — часть долгого цикла. Direct premise: записи улова за шесть веков показывают регулярные циклы. Draft: «Only if записи точны, выявленные по ним циклы реальны и вывод следует». Это E. Если записи неточные, «цикл» может быть артефактом данных.",
+    "whyWrong": {
+      "A": "Корреляция с XVI веком — не нужна; автор опирается на повторяющийся цикл.",
+      "B": "Слишком сильно: в тексте лишь сказано, что вода не изменилась, а не что улов от неё не зависит.",
+      "C": "Уже сказано в тексте как факт (температура не изменилась) — это premise, а не скрытое assumption.",
+      "D": "Противоречит аргументу: человеческий фактор как раз исключён."
+    },
+    "difficulty": 2,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.53.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-21",
+    "type": "assumption",
+    "passage": "Several cities around the world have introduced congestion charging schemes. Drivers are expected to pay a fee in order to drive inside the charging zone. In recent years, some schemes have offered discounts or entirely waived the charge for vehicles that cause less pollution. This is, however, an illogical and unfair policy that should not continue. Congestion is unaffected by emissions, and those cars that have low emissions still contribute to congestion. Those who cannot afford to buy a low-emission car are still expected to pay the charge even if the roads they drive on remain congested.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The principal purpose of a congestion charge is to reduce congestion."
+      },
+      {
+        "key": "B",
+        "text": "It is not important to try to reduce car emissions in cities."
+      },
+      {
+        "key": "C",
+        "text": "All drivers would buy low-emission vehicles if they could afford to do so."
+      },
+      {
+        "key": "D",
+        "text": "Congestion charging has not had any positive effects where it has been used."
+      },
+      {
+        "key": "E",
+        "text": "If everyone drove low-emission cars, nobody would have to pay the charges."
+      }
+    ],
+    "answer": "A",
+    "explanation": "MC: скидки для малоэмиссионных машин нелогичны и несправедливы. Premise: пробки не зависят от выбросов — «зелёные» машины тоже создают пробки. Draft: «If плата за въезд нужна для борьбы с пробками, then скидка за низкие выбросы нелогична». Это A. Если главная цель платы — снизить загрязнение, скидки как раз логичны.",
+    "whyWrong": {
+      "B": "Слишком сильно: автор не говорит, что выбросы неважны, — лишь что они не связаны с пробками.",
+      "C": "Слишком сильно (all) — для аргумента о несправедливости это не нужно.",
+      "D": "Автор критикует только скидки, а не саму плату.",
+      "E": "Это следствие политики скидок, а не необходимая связка для вывода."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.13.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-22",
+    "type": "assumption",
+    "passage": "Government advice on alcohol drinking limits is based on studies carried out twenty-five years ago. It has often been expressed in terms of a maximum number of units per day. But advising people about a daily rate implies that drinking alcohol every day is acceptable, when up-to-date research suggests that the body needs more 'recovery time' than one day. Health promotion advice should avoid being so simple that it inadvertently encourages unhealthy behaviour. Better to have more complex messages than simple messages which promote unhealthy behaviour.",
+    "question": "Which one of the following is an assumption underlying the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The research carried out twenty-five years ago is no longer valid."
+      },
+      {
+        "key": "B",
+        "text": "Drinking alcohol every day is common practice."
+      },
+      {
+        "key": "C",
+        "text": "People always follow the advice of health promotion messages."
+      },
+      {
+        "key": "D",
+        "text": "The government should regularly revise its advice on all health issues."
+      },
+      {
+        "key": "E",
+        "text": "Complex health promotion messages will be read and understood."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Problem–Solution. Problem: простой совет «N единиц в день» невольно подталкивает пить каждый день. Solution (MC): лучше сложные сообщения, чем простые, но вредные. Формула: «If проблема есть, then решение работает» — сложное сообщение поможет, только если его прочтут и поймут. Это E. Если сложные сообщения никто не читает и не понимает, замена ничего не даёт.",
+    "whyWrong": {
+      "A": "Не нужно: автор критикует форму совета (daily rate), а не устаревшие данные сами по себе.",
+      "B": "Насколько распространено ежедневное питьё — не требуется для вывода.",
+      "C": "Слишком сильно (always): достаточно, что совет влияет на поведение.",
+      "D": "Слишком широко (all health issues) — вне текста."
+    },
+    "difficulty": 3,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.19.png",
+    "confidence": "medium"
+  },
+  {
+    "id": "as-23",
+    "type": "assumption",
+    "passage": "Mobile phone use and driving under the influence of alcohol are not the only examples of irresponsible driver behaviour. Tiredness when driving a vehicle is said to be responsible for 300 deaths per year. Astonishingly, almost half of male drivers and 22% of female drivers admit to having fallen asleep at the wheel. If we assume (and it seems reasonable to do so) that even more people are injured than killed as a result of accidents caused by tiredness, it is clear that tiredness while driving is a major road safety issue - and entirely preventable. If we wish to preserve our own lives and those of others we should not drive a car knowing that we have had insufficient sleep or rest to drive safely.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Women are more careful than men about driving when they are tired."
+      },
+      {
+        "key": "B",
+        "text": "Drivers are able to recognise when they are dangerously tired."
+      },
+      {
+        "key": "C",
+        "text": "Falling asleep when driving is more dangerous than using a mobile phone while driving."
+      },
+      {
+        "key": "D",
+        "text": "People whose jobs involve long distance driving can always avoid driving while tired."
+      },
+      {
+        "key": "E",
+        "text": "Tiredness has been insufficiently highlighted in road safety campaigns."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Problem–Solution. Problem: усталость за рулём — серьёзная и «entirely preventable» угроза. Solution (MC): не садиться за руль, ЗНАЯ, что недостаточно отдохнул. Draft: «If водитель может понять, что он опасно устал, then он может не садиться за руль». Это B. Если люди не замечают свою опасную усталость, совет «не езди, зная, что устал» не работает.",
+    "whyWrong": {
+      "A": "Сравнение мужчин и женщин — лишняя деталь, вывод для всех.",
+      "C": "Сравнение с телефоном не нужно: автор говорит «not the only examples».",
+      "D": "Слишком сильно (always) и про узкую группу.",
+      "E": "Про кампании по безопасности — вне аргумента."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.36.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-24",
+    "type": "assumption",
+    "passage": "Children spend far too long in schools analysing poems when they should simply be learning to enjoy them. Thankfully, a new approach requires that, instead of focusing on analysing technical aspects of writing such as the writer's use of imagery or alliteration, children will be required simply to learn poems so that they can recite them by heart. This makes good sense. What is the use of learning how to analyse literature if you have no appreciation of its actual value? If they then become interested in it enough to study it at A level or at university, that can be when they learn to analyse in detail the author's craft.",
+    "question": "Which one of the following is an underlying assumption of the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Analysing the writer's craft could enhance the appreciation of the poem."
+      },
+      {
+        "key": "B",
+        "text": "Children are not currently required to learn poems off by heart."
+      },
+      {
+        "key": "C",
+        "text": "English will continue to be a subject available for study at A level or university."
+      },
+      {
+        "key": "D",
+        "text": "For something to be classed as poetry it must include either alliteration or imagery."
+      },
+      {
+        "key": "E",
+        "text": "Learning a poem off by heart will enable you to appreciate it more."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Problem–Solution. Problem: дети слишком много анализируют стихи вместо того, чтобы учиться их ценить. Solution (MC): новый подход — учить стихи наизусть — «makes good sense». Draft: «If учишь стих наизусть, then начинаешь больше его ценить». Это E. Если заучивание не помогает ценить поэзию, решение не решает проблему.",
+    "whyWrong": {
+      "A": "Противоположно: если анализ усиливает appreciation, аргумент ослабевает.",
+      "B": "Не нужно: вывод о пользе подхода, а не о том, нов ли он.",
+      "C": "A level/университет упомянуты как возможность, вывод от этого не зависит.",
+      "D": "Определение поэзии — вне аргумента."
+    },
+    "difficulty": 1,
+    "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.42.png",
+    "confidence": "high"
+  },
+  {
+    "id": "as-25",
+    "type": "assumption",
+    "passage": "It has been argued that since there has to be some limit on the funding of university education by governments, it would be best to target such funding, giving a lower priority to subjects which provide little benefit to society. Some subjects, such as Medicine, Engineering and Computing should be well funded, because they are clearly of great worth to the community. Subjects such as Classics, Literature and Art should be funded at a much lower level. These subjects are primarily of interest to the individual, and a wealthy society should give some subsidy to hobby subjects. However, it must be recognised that the future of society lies in the training and development of those people who will contribute the most.",
+    "question": "Which one of the following must be assumed in the above argument?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subjects which are of interest to individuals can also provide benefit to society."
+      },
+      {
+        "key": "B",
+        "text": "The training of those people who will contribute most to society requires an increase in government funding in university education."
+      },
+      {
+        "key": "C",
+        "text": "Medicine, Engineering and Computing are not very interesting subjects to study."
+      },
+      {
+        "key": "D",
+        "text": "A wealthy society should not subsidise subjects which are of interest only to individuals."
+      },
+      {
+        "key": "E",
+        "text": "The study at universities of Classics, Literature and Art provides little benefit to society."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Problem–Solution. Problem: финансирование университетов ограничено. Принцип: меньше денег предметам, которые мало полезны обществу. MC: Classics, Literature и Art финансировать намного меньше. Premise: эти предметы интересны в первую очередь самому человеку. Gap: «интересно индивиду» ≠ «мало пользы обществу». Draft: «If Classics, Literature, Art мало полезны обществу, then по принципу их финансируют меньше». Это E. Если они приносят обществу большую пользу, принцип не даёт урезать им деньги.",
+    "whyWrong": {
+      "A": "Противоположно: если такие предметы полезны обществу, вывод ослабевает.",
+      "B": "Автор не требует увеличения финансирования — он исходит из того, что оно ограничено.",
+      "C": "Интересность медицины и инженерии не важна — их финансируют за пользу обществу.",
+      "D": "Противоречит тексту: автор говорит, что общество должно давать «some subsidy» таким предметам."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.12.07.png",
+    "confidence": "high"
+  }
+]

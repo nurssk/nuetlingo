@@ -1,0 +1,7 @@
+# source materials from Google Drive (past papers, slides, screenshots) — kept local, not published
+materials/
+.DS_Store
+node_modules/
+dist/
+# compiled OCR helper; build with: swiftc -O scripts/ocr.swift -o scripts/ocr
+scripts/ocr

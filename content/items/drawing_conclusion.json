@@ -1,0 +1,831 @@
+[
+  {
+    "id": "dc-01",
+    "type": "drawing_conclusion",
+    "passage": "In the 1960s the drug cardiokind, after the usual period of carefully monitored clinical trials, was declared by its manufacturers to be unusually safe and very effective in lowering cholesterol levels in the blood. The World Health Organisation carried out exactly the same kind of trial on the drug but for a much longer period than the usual five years. The results in 1980 showed that the mortality rate from all causes for those on cardiokind was 25 per cent higher than for those who, though similar in other respects, had not taken the drug.",
+    "question": "Which of the following is a conclusion that can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The five-year trial period may not be sufficient for all drugs."
+      },
+      {
+        "key": "B",
+        "text": "Taking cardiokind reduces life expectancy by 25 per cent."
+      },
+      {
+        "key": "C",
+        "text": "Cardiokind is less effective at reducing cholesterol levels than was at first thought."
+      },
+      {
+        "key": "D",
+        "text": "After the original trials, the manufacturers concealed the side-effects of cardiokind."
+      },
+      {
+        "key": "E",
+        "text": "The monitoring programme instigated by the World Health Organisation was carried out efficiently."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Обычные 5-летние испытания признали препарат безопасным, а такие же, но более длительные испытания ВОЗ показали смертность на 25% выше. Значит, пять лет может быть недостаточно, чтобы выявить риски. Ответ A осторожный («may not», «for all drugs») — он на 100% поддержан текстом.",
+    "whyWrong": {
+      "B": "Подмена: смертность выше на 25% ≠ продолжительность жизни короче на 25%.",
+      "C": "Вне текста: об эффективности снижения холестерина новых данных нет.",
+      "D": "Вне текста: о сокрытии побочных эффектов ничего не сказано.",
+      "E": "Вне текста: качество работы ВОЗ не оценивается."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 17.03.14.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-02",
+    "type": "drawing_conclusion",
+    "passage": "Although it has been known for some time that ants are able to make alarm calls using sound, advances in technology have enabled scientists to discover that ants routinely \"talk\" to each other in their nests. Using miniaturised microphones and speakers that can be inserted unobtrusively into nests, researchers established that ants have a vocabulary and can talk to each other by rubbing parts of their abdomen together, and the queens can issue instructions to their workers.\n\nBut these surprising abilities can be exploited by other parasitic insects, who can mimic the ants to make them their slaves. Rebel's large blue butterfly – an endangered species – is a case in point. This species has been found to have learnt to imitate the ants' sounds so successfully that the butterfly's caterpillars are carried by ants into the nests where they beg for food and are fed by the worker ants. When a colony is disturbed the ants will rescue the caterpillars before their own broods. They will even slaughter their own young to feed the caterpillars when food is scarce.",
+    "question": "Which of the following can be drawn as a conclusion from the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ants' abilities to make sounds will eventually lead to their extinction as a species."
+      },
+      {
+        "key": "B",
+        "text": "Rebel's large blue butterfly is the most notable species to exploit ant colonies."
+      },
+      {
+        "key": "C",
+        "text": "Ants are unusual in displaying lack of loyalty to their own young."
+      },
+      {
+        "key": "D",
+        "text": "Ants have developed abilities to talk to each other in response to threats from parasites."
+      },
+      {
+        "key": "E",
+        "text": "The role of sounds in an ant colony could aid the survival of some species."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Бабочка — исчезающий вид — подражает звукам муравьёв, и муравьи кормят и спасают её гусениц. Значит, звуки в муравейнике могут помогать выживанию некоторых видов. Слова «could» и «some species» делают вывод осторожным и полностью поддержанным текстом.",
+    "whyWrong": {
+      "A": "Extreme/прогноз: о вымирании муравьёв ничего нет.",
+      "B": "Superlative («most notable»): в тексте это лишь пример («a case in point»).",
+      "C": "Comparison: нет данных о других видах, чтобы сказать «unusual».",
+      "D": "Causality: текст не говорит, что «речь» возникла из-за паразитов."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 17.54.35.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-03",
+    "type": "drawing_conclusion",
+    "passage": "It is human nature to try to explain what we observe occurring around us, a process that people engaged in long before physical, biological or social sciences were established as disciplines. The difference between 'common sense' explanations and scientific ones lies in the way the two originate. Everyday observations are haphazard, careless and not systematic, whereas those carried out by scientists endeavour to be specific, objective, well focused and systematic, to the extent that they could be replicated by someone else. While there are few true guarantees, the more systematic and organised the studies we conduct, the more likely they will produce valid explanations that can be used to support decisions.",
+    "question": "Which of the following best expresses the conclusion of the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Decisions should not be based on common sense explanations."
+      },
+      {
+        "key": "B",
+        "text": "Human nature has long preferred informal observation to scientific study."
+      },
+      {
+        "key": "C",
+        "text": "The best scientists are those who discount all common sense explanations."
+      },
+      {
+        "key": "D",
+        "text": "Common sense explanations are less likely to be valid than those based on scientific enquiry."
+      },
+      {
+        "key": "E",
+        "text": "Scientific explanations often support and substantiate common sense explanations."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Соединяем две premises: бытовые наблюдения хаотичны и несистематичны, а научные — систематичны; чем систематичнее исследование, тем вероятнее валидное объяснение. Отсюда следует: объяснения «здравого смысла» с меньшей вероятностью валидны, чем научные. Вывод сформулирован как вероятность («less likely»), без крайних слов.",
+    "whyWrong": {
+      "A": "Слишком сильно: текст говорит «less likely», а не «нельзя основывать решения».",
+      "B": "Вне текста: о «предпочтении» ничего не сказано.",
+      "C": "Superlative + extreme («the best», «all»).",
+      "E": "Вне текста: о том, что наука подтверждает здравый смысл, ничего нет."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 17.55.45.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-04",
+    "type": "drawing_conclusion",
+    "passage": "Many modern zoos have abandoned the idea of showing large numbers of animals in favour of programmes of conservation illustrated by a few examples of endangered species. However, the only way for a zoo to attract the public is to have lots of interesting animals, whether endangered or not – the sort that everybody flocks to see. Unless zoos attract the public, they are not likely to be profitable.",
+    "question": "Which one of the following conclusions is best supported by the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Endangered animals do not attract the public."
+      },
+      {
+        "key": "B",
+        "text": "Zoos which have lots of interesting animals make a profit."
+      },
+      {
+        "key": "C",
+        "text": "Public interest in conservation programmes and endangered species is very limited."
+      },
+      {
+        "key": "D",
+        "text": "Zoos which concentrate on conservation and a few endangered species are unlikely to make a profit."
+      },
+      {
+        "key": "E",
+        "text": "Popular zoos are the only ones that can afford programmes of conservation."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Цепочка: зоопарк с немногими видами не имеет «lots of interesting animals» → значит, не привлечёт публику (единственный способ — много животных) → без публики вряд ли будет прибыль. Итог: зоопарки, сосредоточенные на охране нескольких видов, вряд ли будут прибыльными (D).",
+    "whyWrong": {
+      "A": "Противоречит тексту: «whether endangered or not» — редкие виды тоже могут привлекать.",
+      "B": "Обращение условия: много животных — необходимое, но не достаточное условие прибыли.",
+      "C": "Вне текста: интерес публики к охране природы не измерялся.",
+      "E": "Extreme («only») и вне текста: о финансировании программ ничего нет."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 17.56.45.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-05",
+    "type": "drawing_conclusion",
+    "passage": "62 trillion spam emails are sent every year, amounting to emissions of more than 17 million tons of carbon dioxide, one of the main contributors to global warming. More effective spam filtering could reduce the amount by 75%, which would be the equivalent of taking 2.3 million cars off the road. This would not deal with the extra energy being used to send out the messages in the first place, however. A better strategy would be to fight spam at the source. When one global web hosting firm was taken offline after it was found to have ties to spammers, global spam volume fell briefly by 70%.",
+    "question": "Which one of the following is a conclusion that could be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is always better to fight problems at the source."
+      },
+      {
+        "key": "B",
+        "text": "Reducing spam is a higher priority than easing congestion on the roads."
+      },
+      {
+        "key": "C",
+        "text": "Action to deal with global warming should include tackling spam as one of the strategies."
+      },
+      {
+        "key": "D",
+        "text": "Spam filtering systems should be improved as much as possible."
+      },
+      {
+        "key": "E",
+        "text": "Action to stop spam will never have long lasting effects."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Спам даёт миллионы тонн CO₂ — одного из главных факторов глобального потепления, и борьба со спамом заметно сокращает выбросы. Отсюда умеренный вывод: борьба со спамом должна быть одной из стратегий против потепления. «As one of the strategies» — осторожная формулировка, без преувеличений.",
+    "whyWrong": {
+      "A": "Generalisation + extreme («always», «problems» вообще).",
+      "B": "Comparison: автомобили — лишь сравнение масштаба, приоритеты не сравниваются.",
+      "D": "Текст называет лучшей стратегией борьбу у источника, а не фильтрацию «as much as possible».",
+      "E": "Extreme («never»): «fell briefly» — один пример, не доказывает «никогда»."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.04.46.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-06",
+    "type": "drawing_conclusion",
+    "passage": "Although child road deaths and serious injuries have fallen by 52% in the past ten years, we should not assume that lessons in road safety are no longer vital for school pupils. A Government study reports that in 2006 almost 1,300 boy pedestrians and 700 girl pedestrians were killed or seriously injured in road traffic accidents, and that 500 child cyclists were killed or seriously injured, more than 400 of whom were male.",
+    "question": "Assuming that 2006 is a representative year for road accidents involving child pedestrians and cyclists, which one of the following is a conclusion that can be drawn from the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There are more boys than girls who own and ride bicycles."
+      },
+      {
+        "key": "B",
+        "text": "Girls spend less time than boys as pedestrians unsupervised by adults."
+      },
+      {
+        "key": "C",
+        "text": "Boys are much more likely than girls to take risks when cycling."
+      },
+      {
+        "key": "D",
+        "text": "Boys are more than twice as likely as girls to be killed or seriously injured as pedestrians or cyclists."
+      },
+      {
+        "key": "E",
+        "text": "Lessons in road safety specially designed for male pupils would reduce child road deaths."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Считаем: мальчики — ~1300 пешеходов + >400 велосипедистов ≈ 1700+; девочки — 700 + <100 ≈ меньше 800. Это больше чем в 2 раза, и при условии, что 2006 — типичный год, вывод D следует из цифр. Остальные варианты пытаются объяснить причину разницы — а причин текст не даёт.",
+    "whyWrong": {
+      "A": "Causality: разница в травмах не доказывает, что мальчиков-велосипедистов больше.",
+      "B": "Вне текста: о времени без присмотра данных нет.",
+      "C": "Causality: риск-поведение — лишь одно из возможных объяснений.",
+      "E": "Hypothetical: эффект специальных уроков в тексте не проверялся."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.04.56.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-07",
+    "type": "drawing_conclusion",
+    "passage": "Many people argue that the many government programmes intended to increase road safety have caused a steady decline in the number of accidents on our roads. However, some observers report that the real number of accidents may be much higher than is shown in the official records as many accidents are not reported by drivers. They also say that during the time when accident figures have decreased, the number of people going to hospitals because of road accidents has stayed constant.",
+    "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Road safety has improved greatly in recent years."
+      },
+      {
+        "key": "B",
+        "text": "Drivers should be required to report all accidents that occur on the road."
+      },
+      {
+        "key": "C",
+        "text": "Positive views about continually improving road safety may not be supported by what actually happens."
+      },
+      {
+        "key": "D",
+        "text": "Government programmes have been unsuccessful in reducing the number of accidents."
+      },
+      {
+        "key": "E",
+        "text": "Hospital admissions are a good way of measuring changes in the number of accidents on our roads."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Официальная статистика показывает снижение аварий, но многие аварии не регистрируются, а число обращений в больницы не изменилось. Значит, оптимистичное мнение о росте безопасности может не соответствовать реальности. Ключевое слово — «may not»: текст ставит мнение под сомнение, но не опровергает его полностью.",
+    "whyWrong": {
+      "A": "Anti-premise: текст как раз сомневается в этом.",
+      "B": "Рекомендация вне текста — об обязательной отчётности не говорится.",
+      "D": "Слишком сильно: данные лишь ставят успех под сомнение, а не доказывают провал.",
+      "E": "Вне текста: надёжность больничных данных как метода не обсуждается."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.11.44.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-08",
+    "type": "drawing_conclusion",
+    "passage": "Nicotine chewing gum is already available in chemists. Nicotine is an addictive drug, but by itself it causes little, if any, harm. Unlike other addictive substances it does not reduce the brain's performance, make people lazy, anti-social, or have more accidents. But until recently nicotine has been taken only in the form of tobacco, which also contains cancer-causing chemicals and deadly gases that kill one third of the people who smoke it. The chewing gum does not contain these chemicals, and is not dangerous in any other way.",
+    "question": "Which one of the following is a conclusion which can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nicotine chewing gum should be banned as it is addictive."
+      },
+      {
+        "key": "B",
+        "text": "Nicotine chewing gum is a relatively safe alternative to tobacco for those addicted to nicotine."
+      },
+      {
+        "key": "C",
+        "text": "Tobacco smokers can get rid of their addiction by chewing nicotine gum."
+      },
+      {
+        "key": "D",
+        "text": "Nicotine chewing gum will make nicotine addiction more common by removing some of its risks."
+      },
+      {
+        "key": "E",
+        "text": "Tobacco companies should put money into the manufacture and marketing of nicotine chewing gum."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Никотин сам по себе почти безвреден, а опасность табака — в канцерогенах и газах, которых в жвачке нет. Значит, для тех, кто зависим от никотина, жвачка — относительно безопасная альтернатива табаку. «Relatively safe» — точная, не преувеличенная формулировка.",
+    "whyWrong": {
+      "A": "Противоречит смыслу: текст подчёркивает безвредность жвачки.",
+      "C": "Вне текста: жвачка даёт никотин, об избавлении от зависимости не сказано.",
+      "D": "Прогноз вне текста: о росте зависимости ничего нет.",
+      "E": "Рекомендация вне текста: табачные компании не упоминаются."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.11.52.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-09",
+    "type": "drawing_conclusion",
+    "passage": "Ten years ago in many European cities, offices typically had spaces for six bicycles, half of which were never used and spaces for 50 cars which were always full. Today, there are fewer car spaces and many more spaces for bicycles which are always full. This change to cycling may seem strange to some as cycling is more effort. Possible causes are rising fuel prices, the introduction of higher parking charges for drivers in major cities, increasing awareness of environmental issues, expensive public transport and traffic jams.",
+    "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Using a bicycle is now the most popular way of travelling to work."
+      },
+      {
+        "key": "B",
+        "text": "Travellers are now much more environmentally aware than they were 10 years ago."
+      },
+      {
+        "key": "C",
+        "text": "People will not cycle to work unless employers provide more cycle spaces on site."
+      },
+      {
+        "key": "D",
+        "text": "Travellers are now less happy to pay the costs of car use than they were ten years ago."
+      },
+      {
+        "key": "E",
+        "text": "More people cycle to work now than 10 years ago."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Десять лет назад использовались около 3 велопарковок из 6, сейчас мест намного больше и они всегда заняты. Значит, на велосипеде на работу ездят больше людей, чем 10 лет назад (E). Причины в тексте названы лишь «possible», поэтому выводы о причинах не доказаны.",
+    "whyWrong": {
+      "A": "Superlative («most popular»): данных о других способах нет.",
+      "B": "Causality: экология — лишь одна из возможных причин; «much more» не доказано.",
+      "C": "Hypothetical/extreme: «will not… unless» — условия в тексте нет.",
+      "D": "Causality: цены — лишь «possible cause», а не установленный факт."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.11.59.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-10",
+    "type": "drawing_conclusion",
+    "passage": "Child actors tend to become addicted to drink and drugs in later life, usually when they become adults but are not as successful as they were previously. The actors frequently blame their parents, who often manage their children's career and so have a reason to work them hard when they are young and enjoy the wealth their children generate for them. The child actors who avoid this are often the ones who were encouraged to keep up their schooling and explore other career options.",
+    "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Child actors should have other interests that allow for other career opportunities."
+      },
+      {
+        "key": "B",
+        "text": "Drug abuse is common in the entertainment industry."
+      },
+      {
+        "key": "C",
+        "text": "Young actors who continue to work live happy, healthy lives."
+      },
+      {
+        "key": "D",
+        "text": "Parents should not be allowed to manage the careers of their children."
+      },
+      {
+        "key": "E",
+        "text": "There are fewer jobs available for adult actors."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Проблемы начинаются, когда взрослый актёр теряет прежний успех; избегают их чаще те, кто продолжал учиться и рассматривал другие карьеры. Значит, детям-актёрам полезно иметь другие интересы и карьерные возможности (A). Это единственный вариант, который опирается на последнее предложение текста и не выходит за его рамки.",
+    "whyWrong": {
+      "B": "Generalisation: текст о детях-актёрах, а не обо всей индустрии развлечений.",
+      "C": "Вне текста и слишком сильно («happy, healthy lives»).",
+      "D": "Слишком сильно: родителей «frequently blame», но запрет не следует.",
+      "E": "Вне текста: о количестве ролей для взрослых данных нет."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.12.13.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-11",
+    "type": "drawing_conclusion",
+    "passage": "A significant social trend in the 20th century was for people to move away from their place of birth in order to access education and work. This gave individuals more opportunities and helped the economy by producing mobility within the workforce. The negative side of this is now being felt as more and more elderly people face the problems of old age without family members nearby to care for them. This has negative effects on the economy as well as on the individual, as more and more state funding for care is needed.",
+    "question": "Which one of the following could be drawn as a conclusion of the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The benefits of a mobile workforce have to be compared with the costs to elderly people and the economy."
+      },
+      {
+        "key": "B",
+        "text": "Elderly people are expecting the state to provide care for them rather than relying on their children."
+      },
+      {
+        "key": "C",
+        "text": "People should try to find education and work close to their place of birth."
+      },
+      {
+        "key": "D",
+        "text": "The state should provide care for elderly people to make mobility of the workforce possible."
+      },
+      {
+        "key": "E",
+        "text": "People should make caring for their elderly parents a priority over choice of work opportunities."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Текст описывает и плюсы мобильности (возможности для людей, польза экономике), и минусы (одинокие пожилые, расходы государства). Из такого баланса следует только одно: выгоды надо сопоставлять с издержками (A). Остальные варианты выбирают одну сторону и дают рекомендацию, которой в тексте нет.",
+    "whyWrong": {
+      "B": "Вне текста: об ожиданиях пожилых ничего не сказано.",
+      "C": "Игнорирует плюсы мобильности — односторонний вывод.",
+      "D": "Рекомендация вне текста: это лишь одно из возможных решений.",
+      "E": "Односторонний вывод: текст не ставит приоритеты."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.12.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-12",
+    "type": "drawing_conclusion",
+    "passage": "One in four deaths caused by road accidents involving commercial vehicles is caused by the driver falling asleep at the wheel. The problem even affects police men and women, who are now more likely to die due to driving when tired than by physical attacks. Evidence at the scene (such as tyre marks) can tell investigators how quickly the car driver braked: late breaking would indicate lack of concentration which might be caused by tiredness. The problem with this evidence is that it is not conclusive, whereas conclusive evidence can be offered for other offences such as drink driving.",
+    "question": "Which one of the following can be drawn as a conclusion of the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Accidents caused by drivers falling asleep at the wheel are a greater problem than drink driving."
+      },
+      {
+        "key": "B",
+        "text": "Commercial vehicle drivers and the police are more prone to falling asleep at the wheel because of the long hours they work."
+      },
+      {
+        "key": "C",
+        "text": "The number of hours per day that commercial drivers should be allowed to drive should be reduced."
+      },
+      {
+        "key": "D",
+        "text": "It will not be as easy to prosecute drivers for falling asleep at the wheel as it is for drink driving."
+      },
+      {
+        "key": "E",
+        "text": "It would be unfair to prosecute people for falling asleep at the wheel."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ключевое — последнее предложение: улики усталости (следы шин) не являются окончательными, а для вождения в нетрезвом виде окончательные доказательства есть. Значит, привлечь к ответственности за сон за рулём будет сложнее, чем за пьяное вождение (D).",
+    "whyWrong": {
+      "A": "Comparison: масштабы двух проблем в тексте не сравниваются.",
+      "B": "Causality: причина (длинные смены) в тексте не названа.",
+      "C": "Рекомендация вне текста: о часах работы ничего нет.",
+      "E": "Вне текста: о справедливости наказания речи нет — только о доказательствах."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.13.06.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-13",
+    "type": "drawing_conclusion",
+    "passage": "One of the foolish but persisting fantasies of the Olympic movement is that the Games are, or were, or will be, or even ought to be, completely free of politics. It is difficult to understand how this foolish belief continues, but the facts are these: the nations lining up to host the games are motivated not by unattainable ideals but by a legitimate desire to promote the excellence of their citizens; and the nations who have boycotted the games in the past have done so to make genuine political points.",
+    "question": "Which one of the following is a conclusion which can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Although everyone knows the Olympics are caught up in politics, no one is brave enough to admit it."
+      },
+      {
+        "key": "B",
+        "text": "National interests are ruining the Olympics."
+      },
+      {
+        "key": "C",
+        "text": "Just because the Olympic games have been politicised, it doesn't mean that they should be."
+      },
+      {
+        "key": "D",
+        "text": "If some countries use the Olympic movement to further their own ends, they are guilty only of exposing a myth."
+      },
+      {
+        "key": "E",
+        "text": "We should do everything possible to ensure that the Olympics do not become further politicised."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Автор называет «мифом» (foolish fantasy) идею, что Игры свободны или должны быть свободны от политики, а политические мотивы стран считает законными («legitimate», «genuine»). Значит, страны, использующие Игры в своих целях, лишь разоблачают этот миф — ни в чём большем они не виноваты (D).",
+    "whyWrong": {
+      "A": "Вне текста и generalisation («everyone», «no one»).",
+      "B": "Anti-premise: автор считает национальные мотивы законными.",
+      "C": "Противоречит тексту: автор отвергает даже идею, что Игры «ought to be» вне политики.",
+      "E": "Противоречит позиции автора — политика в Играх для него нормальна."
+    },
+    "difficulty": 3,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.13.23.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-14",
+    "type": "drawing_conclusion",
+    "passage": "The purpose of an election is to decide what policies are supported by the people. However, in elections the concept of 'tactical voting' is becoming increasingly common. The argument is a simple one:\n\nParty X will never be beaten by party Y but party Z could win with a few extra votes. Therefore, you should transfer your vote from party Y to party Z to make sure that party X is beaten.\n\nThis reasoning is perfectly sound if your main objective is to vote a party out. Unfortunately, if you support party Y then there is no guarantee that party Z will support the same principles.",
+    "question": "Which one of the following is the conclusion that could best be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elections are often thought of in terms of voting for or against the party in office, rather than as voting for your preferred party."
+      },
+      {
+        "key": "B",
+        "text": "Tactical voting is an important part of the electoral process."
+      },
+      {
+        "key": "C",
+        "text": "Tactical voting will not achieve the purpose of an election."
+      },
+      {
+        "key": "D",
+        "text": "It is important that party X does not win the election."
+      },
+      {
+        "key": "E",
+        "text": "Party X policies are not popular."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Premise 1: цель выборов — узнать, какую политику поддерживает народ. Premise 2: при тактическом голосовании ты голосуешь за Z, хотя поддерживаешь Y, и Z может не разделять твоих принципов. Соединяем: тактический голос не отражает реальной поддержки политики, значит, не достигает цели выборов (C).",
+    "whyWrong": {
+      "A": "Generalisation: «often» — о том, как часто люди так думают, данных нет.",
+      "B": "Противоречит смыслу: автор показывает проблему тактического голосования.",
+      "D": "Это цель тактических избирателей, а не вывод автора.",
+      "E": "Вне текста: о популярности политики X ничего не сказано."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.13.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-15",
+    "type": "drawing_conclusion",
+    "passage": "If for a number of hours each day you're having experiences on the computer where there are no consequences, that may have an implication for antisocial behaviour. In real life you can't undo something; you can't bring someone back to life once you've stabbed them. On a computer you can play the game again. It may be that for people who spend most of their time playing computer games involving killing others, real bleeding to death has no meaning. Studies of brain activity show that there is less pre-frontal cortex activity in the brains of screen-obsessed teenagers than in the brains of those who spend little time on computer games. The pre-frontal cortex area of the brain is where we process ideas of sequence, consequences and empathy.",
+    "question": "Which one of the following can be drawn as a conclusion of the passage above?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brain structure is altered by environmental factors."
+      },
+      {
+        "key": "B",
+        "text": "People who spend a lot of time playing computer games are the main culprits in knife crime."
+      },
+      {
+        "key": "C",
+        "text": "There may be a link between use of computer games and violence."
+      },
+      {
+        "key": "D",
+        "text": "Young people cannot distinguish the difference between fantasy and reality."
+      },
+      {
+        "key": "E",
+        "text": "Computer games should not be available for children under 18 years of age."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Текст осторожен («may have an implication», «It may be that») и приводит корреляцию: у подростков, одержимых экранами, меньше активность зоны, отвечающей за последствия и эмпатию. Из этого можно вывести лишь возможную связь между играми и насилием (C), а не причинность.",
+    "whyWrong": {
+      "A": "Causality: разница в активности мозга не доказывает, что структуру меняют внешние факторы.",
+      "B": "Superlative + causality («main culprits»).",
+      "D": "Generalisation + extreme: «young people» вообще и «cannot».",
+      "E": "Рекомендация вне текста, слишком сильная."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.14.29.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-16",
+    "type": "drawing_conclusion",
+    "passage": "The London Assembly is investigating how to prevent clogged roads from suffocating the capital\n\nAs the London Assembly transport committee investigates what the mayor and Transport for London (the local government body responsible for the transport system in Greater London) can do to reduce rising levels of road traffic congestion in London, bear in mind that the price of gridlock is not only paid in frustration and pollution. A Transport for London (TfL) analysis of vehicle delays on Greater London's roads during 2015 estimated the cost of congestion to London's GVA (Gross Value Added, the increase in the value of the economy due to the production of goods and services) to have been an astonishing £5.5 billion a year.\n\nLondon's GVA for 2015 was £364 billion. The Centre for Economics and Business Research think tank put the cost to London's GVA of the six Underground strikes in 2015 at £10 million each. This was the most conservative calculation – others think it's higher – but even the Federation of Small Businesses estimate of £300 million is dwarfed by the cost of congestion. In other words, congestion is doing major damage to the city's economy. And the frustration and pollution are adding to that cost because they make London less agreeable to function in.\n\nSpeaking to the transport committee last week, Grant Davis, chairman of the London Cab Drivers' Club, spoke of more and more of his customers getting out of his taxi before reaching their destinations because his cab was stuck in traffic. Demand for the bus service has started to decline after years of increase because of slower speeds and worse reliability.\n\nConstruction works, the proliferation of private hire vehicles and delivery vans, the halving of the congestion charge zone and a long-term loss of road space to bus lanes have all contributed to the growth of the problem over the past two years. This follows a long period of general stability during which London has seen a big shift away from all forms of private transport, principally cars, towards public transport.\n\nTfL's most recent annual Travel in London statistics show that 34 per cent of 'journey stages' in 2000 – the components of an excursion from one place to another – were undertaken on public transport compared with 43 per cent by private vehicles. By 2014, the public transport figure had risen to 45 per cent and the private transport figure had fallen to 32 per cent.\n\nThe pattern for 'trips' – entire excursions within London – has followed a similar trend. Just 28 per cent were taken by public transport (including taxis) in 2000 and 47 percent by private vehicle. But by 2014 both measures were running at 37 per cent. All other journey stages and trips were done by bicycle (accounting for 1 percent in 2000 and 2 percent in 2014) or on foot.\n\nCar ownership too has been falling, in marked contrast with the rest of England and Wales. So too has the volume of motor vehicle traffic in London as a whole according to both Department for Transport estimates of distances travelled in them and TfL's own traffic flow data. And yet, for all this progress, the plague of road congestion is now getting worse. The committee's investigation continues.",
+    "question": "Which of the following can be inferred from the information given?\n\n1 The decline of car ownership in London has not reduced the capital's road congestion problem.\n2 Converting traffic lanes into cycle tracks would make London's congestion problem better.\n3 The problem of congestion in London is deterring people from using certain methods of public transport.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "key": "D",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "E",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "F",
+        "text": "2 and 3 only"
+      },
+      {
+        "key": "G",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Проверяем каждое утверждение. 1 — следует: владение машинами падает, «and yet… congestion is now getting worse». 3 — следует: спрос на автобусы падает из-за медленной езды и ненадёжности, а пассажиры выходят из застрявших такси. 2 — не следует: о велодорожках данных нет, а потеря полос под автобусные линии, наоборот, названа причиной пробок. Ответ: 1 и 3.",
+    "whyWrong": {
+      "A": "Пропущено утверждение 3, которое прямо подтверждается данными об автобусах и такси.",
+      "B": "Утверждение 2 — hypothetical вне текста; потеря полос, наоборот, усилила пробки.",
+      "C": "Пропущено утверждение 1 («and yet… getting worse»).",
+      "D": "Включает 2, которое не следует из текста.",
+      "F": "Включает 2 и пропускает 1.",
+      "G": "Утверждение 2 не следует из текста."
+    },
+    "difficulty": 3,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.22.40.png; drawing ex/Снимок экрана 2025-11-03 в 18.22.50.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-17",
+    "type": "drawing_conclusion",
+    "passage": "E-cigarettes, which provide nicotine without cigarette smoke, have been praised by health campaigners. Research has suggested that success rates for quitting smoking are higher with e-cigarettes than with other methods. However, rather than tackling their nicotine addiction, e-cigarette users have simply replaced one habit with another. It is true that cigarette smoke contains many hazardous compounds, and also that quitting smoking increases life expectancy and reduces the risk of many health problems. But nicotine also has its dangers: it has been associated with a range of conditions that we do not fully understand, and research has yet to establish the long-term effects of nicotine use outside of cigarette smoke.",
+    "question": "Which one of the following is a conclusion that can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Using nicotine patches is an ineffective way to give up smoking."
+      },
+      {
+        "key": "B",
+        "text": "Not everyone is able to give up smoking without nicotine replacement."
+      },
+      {
+        "key": "C",
+        "text": "Smoking traditional cigarettes still poses a major risk to health."
+      },
+      {
+        "key": "D",
+        "text": "E-cigarettes are just as harmful as traditional cigarettes."
+      },
+      {
+        "key": "E",
+        "text": "People should not assume e-cigarettes are a safe alternative to traditional cigarettes."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Структура «However / But»: электронные сигареты помогают бросить курить, но никотин тоже связан с плохо изученными заболеваниями, а долгосрочные эффекты неизвестны. Значит, нельзя считать их безопасной альтернативой (E). Вывод осторожный: «не стоит предполагать», а не «они вредны».",
+    "whyWrong": {
+      "A": "Вне текста: о никотиновых пластырях ничего нет.",
+      "B": "Вне текста: о том, кто может бросить без замены, данных нет.",
+      "C": "Это уступка («It is true that…»), а не вывод, к которому ведёт текст.",
+      "D": "Comparison + слишком сильно («just as harmful»): эффекты ещё не установлены."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.23.10.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-18",
+    "type": "drawing_conclusion",
+    "passage": "Though relatively few people know it by name, palm oil is found in over fifty per cent of processed supermarket goods, from soaps to snacks. This vegetable oil, which is taken from the fruit of the oil palm tree, causes a great deal of environmental concern. The clearing of tropical forests to grow oil palm plantations threatens the survival of orangutans and other endangered species. The land conversion often happens on carbon rich peat soils in a process which releases significant greenhouse gas emissions. Yet even some environmental organisations warn that alternative vegetable oil crops may require much larger areas of forest to be converted to agricultural land.",
+    "question": "Which one of the following is a conclusion that can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A ban on palm oil alone would not solve all of the environmental problems associated with vegetable oil production."
+      },
+      {
+        "key": "B",
+        "text": "If farmers stopped clearing tropical forests for oil palm plantations, endangered orangutan populations would recover."
+      },
+      {
+        "key": "C",
+        "text": "The environmental risks associated with oil palm plantations are not well understood in tropical countries."
+      },
+      {
+        "key": "D",
+        "text": "To produce the most profitable crops, oil palm plantations must be grown on carbon rich peat soils."
+      },
+      {
+        "key": "E",
+        "text": "There is no motivation for manufacturers to stop using palm oil in their products."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Пальмовое масло вредит природе, «Yet» альтернативные масличные культуры могут потребовать ещё больше вырубки леса. Значит, простой запрет пальмового масла не решит всех экологических проблем производства растительного масла (A). Формулировка «alone… not all» — точная и осторожная.",
+    "whyWrong": {
+      "B": "Hypothetical/causality: о восстановлении популяции орангутанов текст молчит.",
+      "C": "Вне текста: о понимании рисков в тропических странах ничего нет.",
+      "D": "Вне текста + extreme («must», «most profitable»).",
+      "E": "Extreme («no motivation») и вне текста."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.23.21.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-19",
+    "type": "drawing_conclusion",
+    "passage": "Competition between restaurants is fierce and restaurateurs are trying to gain recognition for the quality of their food. Research from Oxford University might just give them that edge over their competitors. More than a hundred people participated in a series of experiments to see if the taste of food was affected by the cutlery used to eat it. The study found that desserts tasted better when eaten using small spoons. Similarly yoghurt tasted creamier when eaten with a black spoon. Cheese cut with a heavy knife tasted more expensive than cheese cut with a lighter knife.",
+    "question": "Which one of the following is a conclusion that can be drawn from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People choose restaurants only because of the quality of the food."
+      },
+      {
+        "key": "B",
+        "text": "Restaurants should think carefully about what cutlery they use."
+      },
+      {
+        "key": "C",
+        "text": "Restaurants should pay less attention to food presentation."
+      },
+      {
+        "key": "D",
+        "text": "Customers pay attention to the cutlery they are using."
+      },
+      {
+        "key": "E",
+        "text": "Variety of cutlery is more important than quality of food."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Ресторанам важно, чтобы еду считали вкусной; исследование показало, что приборы влияют на восприятие вкуса. Значит, ресторанам стоит внимательно выбирать приборы (B). Это умеренная рекомендация, прямо вытекающая из «might just give them that edge».",
+    "whyWrong": {
+      "A": "Extreme («only»): текст говорит о конкуренции, но не об единственной причине выбора.",
+      "C": "Вне текста / противоречит смыслу: подача как раз важна.",
+      "D": "Не следует: приборы влияют на вкус, даже если клиенты их осознанно не замечают.",
+      "E": "Comparison: приборы и качество еды не сравниваются по важности."
+    },
+    "difficulty": 1,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.24.02.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-20",
+    "type": "drawing_conclusion",
+    "passage": "Sperm whales have the largest brains on the planet, although both humans and dolphins have larger brains relative to their body size. But why should relative brain size be important? If one thinks of a brain as a computer, there is no obvious reason why it must be sized in proportion to the body it lives in. Why for example should a whale need an especially large brain, when a hummingbird – which has complex tasks to perform – manages with a tiny one?",
+    "question": "Which one of the following is a conclusion that is supported by the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brain size and the ability to perform complex tasks are not necessarily related."
+      },
+      {
+        "key": "B",
+        "text": "Hummingbirds and whales have equally complex tasks to perform, despite huge difference in brain size."
+      },
+      {
+        "key": "C",
+        "text": "Dolphins are more intelligent than whales."
+      },
+      {
+        "key": "D",
+        "text": "There is no important difference between a brain and a computer."
+      },
+      {
+        "key": "E",
+        "text": "Whales need larger brains than either dolphins or humans because of their enormous size."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Пример колибри: сложные задачи выполняются крошечным мозгом. Значит, размер мозга и способность к сложным задачам не обязательно связаны (A). «Not necessarily» — осторожная формулировка, которую поддерживает даже один контрпример.",
+    "whyWrong": {
+      "B": "Comparison: «equally complex» — сложность задач кита и колибри не сравнивается.",
+      "C": "Comparison вне текста: об интеллекте дельфинов и китов ничего нет.",
+      "D": "Слишком сильно: мозг сравнивают с компьютером лишь как аналогию («if one thinks»).",
+      "E": "Противоречит тексту: автор как раз сомневается, что киту нужен большой мозг."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.24.13.png",
+    "confidence": "high"
+  },
+  {
+    "id": "dc-21",
+    "type": "drawing_conclusion",
+    "passage": "A study involving a brain-training exercise was carried out on more than a thousand adults aged 65 and over, some of whom later developed dementia. Results showed that the benefits of the five-week mental agility course undertaken by some of the adults lasted for at least five years. This led to an improvement in everyday activities such as money management and the ability to do housework. If those with trained brains developed dementia, they did so later than those in the control group. The results also showed that, for those people in the study who developed dementia, after the diagnosis their mental decline occurred faster than for those who had not undertaken the training.",
+    "question": "Which one of the following can be drawn as a conclusion from the above passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People do a decreasing amount of housework as they grow older."
+      },
+      {
+        "key": "B",
+        "text": "It is preferable to have swift mental decline once dementia develops."
+      },
+      {
+        "key": "C",
+        "text": "Older people do not perform mentally challenging tasks unless forced to do so."
+      },
+      {
+        "key": "D",
+        "text": "Keeping the mind active delays the onset of dementia."
+      },
+      {
+        "key": "E",
+        "text": "All over-65s who undertake brain training live for at least five years afterwards."
+      }
+    ],
+    "answer": "D",
+    "explanation": "В исследовании с контрольной группой те, кто тренировал мозг, заболевали деменцией позже. Значит, умственная активность откладывает начало деменции (D). Быстрое ухудшение после диагноза касается уже другого этапа и не отменяет этот вывод.",
+    "whyWrong": {
+      "A": "Вне текста: о динамике домашних дел с возрастом данных нет.",
+      "B": "Оценочное суждение вне текста: «preferable» ничем не обосновано.",
+      "C": "Extreme/вне текста: о мотивации пожилых ничего нет.",
+      "E": "Generalisation («All»): «5 лет» — это срок эффекта тренировки, а не продолжительность жизни."
+    },
+    "difficulty": 2,
+    "source": "drawing ex/Снимок экрана 2025-11-03 в 18.25.26.png",
+    "confidence": "high"
+  }
+]
