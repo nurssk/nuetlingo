@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Cube ABCDEFGH with M the midpoint of CG">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="360" height="290" fill="#fff"/>
+<line x1="60.0" y1="252.0" x2="220.0" y2="252.0" stroke="#000" stroke-width="2"/>
+<line x1="220.0" y1="252.0" x2="292.0" y2="200.0" stroke="#000" stroke-width="2"/>
+<line x1="60.0" y1="252.0" x2="60.0" y2="92.0" stroke="#000" stroke-width="2"/>
+<line x1="220.0" y1="252.0" x2="220.0" y2="92.0" stroke="#000" stroke-width="2"/>
+<line x1="292.0" y1="200.0" x2="292.0" y2="40.0" stroke="#000" stroke-width="2"/>
+<line x1="60.0" y1="92.0" x2="220.0" y2="92.0" stroke="#000" stroke-width="2"/>
+<line x1="220.0" y1="92.0" x2="292.0" y2="40.0" stroke="#000" stroke-width="2"/>
+<line x1="292.0" y1="40.0" x2="132.0" y2="40.0" stroke="#000" stroke-width="2"/>
+<line x1="132.0" y1="40.0" x2="60.0" y2="92.0" stroke="#000" stroke-width="2"/>
+<line x1="60.0" y1="252.0" x2="132.0" y2="200.0" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="132.0" y1="200.0" x2="292.0" y2="200.0" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="132.0" y1="200.0" x2="132.0" y2="40.0" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="60.0" y1="252.0" x2="292.0" y2="120.0" stroke="#000" stroke-width="2" stroke-dasharray="8 4"/>
+<circle cx="292.0" cy="120.0" r="3.5" fill="#000"/>
+<text x="306.0" y="125.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M</text>
+<text x="48.0" y="260.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="230.0" y="268.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B</text>
+<text x="305.0" y="208.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C</text>
+<text x="120.0" y="196.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D</text>
+<text x="48.0" y="94.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">E</text>
+<text x="210.0" y="109.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">F</text>
+<text x="304.0" y="38.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G</text>
+<text x="122.0" y="36.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">H</text>
+<text x="140.0" y="274.0" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4 cm</text>
+</svg>

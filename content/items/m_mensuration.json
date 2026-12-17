@@ -1,0 +1,797 @@
+[
+  {
+    "id": "mme-01",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A trapezium has parallel sides of length 7 cm and 13 cm, and the distance between them is 6 cm. A parallelogram with base 8 cm has the same area as the trapezium. What is the perpendicular height of the parallelogram, in cm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.75"
+      },
+      {
+        "key": "B",
+        "text": "5.25"
+      },
+      {
+        "key": "C",
+        "text": "7.5"
+      },
+      {
+        "key": "D",
+        "text": "9.75"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Площадь трапеции: $\\frac{1}{2}(7+13)\\cdot 6 = 60$. Площадь параллелограмма — основание на высоту, без половины: $8h = 60$. Значит, $h = 7.5$ см.",
+    "whyWrong": {
+      "A": "половину взяли дважды: площадь трапеции посчитали как $30$",
+      "B": "вместо полусуммы оснований взяли только меньшее основание: $7\\cdot 6\\div 8$",
+      "D": "вместо полусуммы оснований взяли только большее основание: $13\\cdot 6\\div 8$",
+      "E": "забыли $\\frac{1}{2}$ в формуле трапеции: $20\\cdot 6 = 120$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-02",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "$ABCD$ is a rectangle with $AB = 12$ cm and $AD = 6$ cm. A semicircle with diameter $AD$ is cut out of the rectangle, and a semicircle with diameter $BC$ is added on the outside of the opposite side. What is the perimeter of the resulting shape, in cm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$24 + 3\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$24 + 6\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$36 + 3\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$36 + 6\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$24 + 12\\pi$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Граница фигуры — две стороны по 12 см и две полуокружности радиуса 3 см. Стороны $AD$ и $BC$ в границу не входят. Две полуокружности вместе — полная окружность: $2\\pi\\cdot 3 = 6\\pi$. Периметр: $24+6\\pi$.",
+    "whyWrong": {
+      "A": "посчитали только одну полуокружность",
+      "C": "включили стороны $AD$ и $BC$ и взяли только одну полуокружность",
+      "D": "включили стороны $AD$ и $BC$, но они не лежат на границе фигуры",
+      "E": "радиус взяли равным 6, а 6 см — это диаметр"
+    },
+    "difficulty": 1,
+    "image": "img/mme-02.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-03",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "The sector $OAB$ has radius 9 cm and angle $AOB = 80^\\circ$. What is the perimeter of the sector, in cm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$9 + 4\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$18 + 2\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$18 + 4\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$18\\pi$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Доля окружности: $\\frac{80}{360} = \\frac{2}{9}$. Длина дуги: $\\frac{2}{9}\\cdot 2\\pi\\cdot 9 = 4\\pi$. Периметр сектора — дуга и два радиуса: $18+4\\pi$.",
+    "whyWrong": {
+      "A": "это только длина дуги, без двух радиусов",
+      "B": "прибавили один радиус вместо двух",
+      "C": "длину окружности взяли как $\\pi r$ вместо $2\\pi r$",
+      "E": "это площадь сектора, $\\frac{2}{9}\\cdot 81\\pi$, а не периметр"
+    },
+    "difficulty": 1,
+    "image": "img/mme-03.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-04",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A cylinder with radius 4 cm contains water to a depth of 9 cm. All the water is poured into an empty cylinder with radius 6 cm. What is the depth of the water now, in cm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      },
+      {
+        "key": "D",
+        "text": "13.5"
+      },
+      {
+        "key": "E",
+        "text": "20.25"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Объём воды не меняется: $\\pi\\cdot 4^2\\cdot 9 = \\pi\\cdot 6^2\\cdot h$. Отсюда $h = \\frac{144}{36} = 4$ см. Цилиндр стал шире, значит глубина должна уменьшиться — это быстрая проверка.",
+    "whyWrong": {
+      "B": "радиусы не возвели в квадрат: $9\\cdot\\frac{4}{6}$",
+      "C": "глубина не сохраняется, сохраняется объём",
+      "D": "не возвели в квадрат и перевернули отношение: $9\\cdot\\frac{6}{4}$",
+      "E": "перевернули отношение: $9\\cdot\\frac{36}{16}$, но в широком цилиндре вода ниже"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-05",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "In triangle $ABC$, the point $D$ lies on $AB$ and the point $E$ lies on $AC$, with $DE$ parallel to $BC$. $AD = 4$, $DB = 6$ and $DE = 6$. What is the length of $BC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.4"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Треугольники $ADE$ и $ABC$ подобны, потому что $DE \\parallel BC$. Коэффициент — отношение целых сторон: $\\frac{AB}{AD} = \\frac{4+6}{4} = 2.5$. Значит, $BC = 6\\cdot 2.5 = 15$.",
+    "whyWrong": {
+      "A": "умножили на $\\frac{4}{10}$ вместо $\\frac{10}{4}$, но $BC$ должна быть длиннее $DE$",
+      "B": "взяли $6\\cdot\\frac{4}{6}$: отношение частей, да ещё перевёрнутое",
+      "C": "взяли отношение частей $\\frac{DB}{AD} = \\frac{6}{4}$ вместо $\\frac{AB}{AD}$",
+      "D": "прибавили 6 вместо умножения на коэффициент"
+    },
+    "difficulty": 1,
+    "image": "img/mme-05.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-06",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "The plan and elevations of a prism are shown. The front elevation is an L-shape: it is 10 cm wide and 3 cm high, except for the left-hand 4 cm of its width, where it is 7 cm high. The side elevation is a rectangle 5 cm wide and 7 cm high. What is the volume of the prism, in cm$^3$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "46"
+      },
+      {
+        "key": "B",
+        "text": "120"
+      },
+      {
+        "key": "C",
+        "text": "230"
+      },
+      {
+        "key": "D",
+        "text": "290"
+      },
+      {
+        "key": "E",
+        "text": "350"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Фронтальный вид — это поперечное сечение призмы. Его площадь: $10\\cdot 3 + 4\\cdot 4 = 46$ (высота верхней части $7-3=4$). Глубина призмы 5 см видна на боковом виде. Объём: $46\\cdot 5 = 230$ см³.",
+    "whyWrong": {
+      "A": "это площадь L-образного сечения, не умноженная на глубину",
+      "B": "это объём вырезанного куска: $6\\cdot 4\\cdot 5$",
+      "D": "угол посчитан дважды: $10\\cdot 3 + 4\\cdot 7$, верхняя часть имеет высоту 4, а не 7",
+      "E": "это объём полного параллелепипеда $10\\cdot 7\\cdot 5$ без выреза"
+    },
+    "difficulty": 1,
+    "image": "img/mme-06.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-07",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "$ABCDEF$ is a regular hexagon with side 6 cm. An arc with centre $A$ and radius 6 cm is drawn inside the hexagon from $B$ to $F$. The sector $ABF$ is removed. What is the area of the part of the hexagon that remains, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$27\\sqrt{3} - 12\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$54\\sqrt{3} - 12\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$54\\sqrt{3} - 6\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$54\\sqrt{3} - 4\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$108\\sqrt{3} - 12\\pi$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Шестиугольник состоит из 6 равносторонних треугольников со стороной 6. Высота каждого $3\\sqrt{3}$, площадь $9\\sqrt{3}$, всего $54\\sqrt{3}$. Внутренний угол при $A$ равен $120^\\circ$, поэтому сектор — треть круга: $\\frac{1}{3}\\cdot 36\\pi = 12\\pi$. Остаётся $54\\sqrt{3}-12\\pi$.",
+    "whyWrong": {
+      "A": "взяли только 3 треугольника из 6, половину шестиугольника",
+      "C": "угол сектора взяли $60^\\circ$, но внутренний угол шестиугольника $120^\\circ$",
+      "D": "вычли длину дуги $4\\pi$ вместо площади сектора",
+      "E": "в площади треугольников забыли $\\frac{1}{2}$"
+    },
+    "difficulty": 2,
+    "image": "img/mme-07.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-08",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A sector of a circle has radius 10 cm and angle $216^\\circ$. Its two straight edges are joined to make the curved surface of a cone. What is the volume of the cone, in cm$^3$?\n\n[Volume of a cone = $\\frac{1}{3}\\pi r^2 h$, where $r$ is the radius of the base and $h$ is the perpendicular height.]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$60\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$96\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$120\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$200\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$288\\pi$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Дуга сектора становится окружностью основания: $\\frac{216}{360}\\cdot 20\\pi = 12\\pi$, значит радиус основания $r=6$. Радиус сектора становится образующей: $l=10$. Высота: $h=\\sqrt{10^2-6^2} = 8$. Объём: $\\frac{1}{3}\\pi\\cdot 36\\cdot 8 = 96\\pi$.",
+    "whyWrong": {
+      "A": "это площадь сектора (боковая поверхность), а не объём",
+      "C": "вместо высоты 8 взяли образующую 10",
+      "D": "радиусом основания взяли 10, а высотой 6",
+      "E": "забыли множитель $\\frac{1}{3}$"
+    },
+    "difficulty": 2,
+    "image": "img/mme-08.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-09",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "Two bottles are mathematically similar. Their surface areas are 45 cm$^2$ and 80 cm$^2$. The smaller bottle has volume 135 cm$^3$. What is the volume of the larger bottle, in cm$^3$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "170"
+      },
+      {
+        "key": "B",
+        "text": "180"
+      },
+      {
+        "key": "C",
+        "text": "240"
+      },
+      {
+        "key": "D",
+        "text": "320"
+      },
+      {
+        "key": "E",
+        "text": "$426\\frac{2}{3}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Отношение площадей $\\frac{80}{45} = \\frac{16}{9}$ — это квадрат коэффициента, значит коэффициент длин $\\frac{4}{3}$. Объёмы относятся как кубы: $\\left(\\frac{4}{3}\\right)^3 = \\frac{64}{27}$. Объём большей бутылки: $135\\cdot\\frac{64}{27} = 5\\cdot 64 = 320$.",
+    "whyWrong": {
+      "A": "прибавили разность площадей: $135+35$",
+      "B": "умножили на коэффициент длин $\\frac{4}{3}$, а не на его куб",
+      "C": "умножили на отношение площадей $\\frac{16}{9}$",
+      "E": "отношение площадей возвели в квадрат: $\\left(\\frac{16}{9}\\right)^2$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-10",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A cylindrical jar with internal diameter 8 cm stands on a table and contains some water. Six solid metal spheres, each of radius 2 cm, are lowered into the jar. The spheres are completely covered by water and no water overflows. By how many centimetres does the water level rise?\n\n[Volume of a sphere = $\\frac{4}{3}\\pi r^3$, where $r$ is the radius.]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "6"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Объём шести шаров: $6\\cdot\\frac{4}{3}\\pi\\cdot 8 = 64\\pi$. Вода поднимается на столько, чтобы цилиндр над старым уровнем имел такой же объём: $\\pi\\cdot 4^2\\cdot h = 64\\pi$. Отсюда $h = 4$ см. Радиус банки 4, а не 8.",
+    "whyWrong": {
+      "A": "посчитали подъём от одного шара вместо шести",
+      "B": "радиусом банки взяли диаметр 8: $64\\pi\\div 64\\pi$",
+      "C": "в объёме шара потеряли множитель $\\frac{4}{3}$",
+      "E": "вместо объёма шара взяли площадь его поверхности $4\\pi r^2$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-11",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A solid is made from a cylinder of radius 3 cm and height 7 cm, with a hemisphere of radius 3 cm fixed exactly on top of it. What is the total surface area of the solid, in cm$^2$?\n\n[Surface area of a sphere = $4\\pi r^2$, where $r$ is the radius.]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$60\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$69\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$78\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$87\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$96\\pi$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Снаружи видны три поверхности: нижний круг $9\\pi$, боковая поверхность цилиндра $2\\pi\\cdot 3\\cdot 7 = 42\\pi$ и половина сферы $\\frac{1}{2}\\cdot 4\\pi\\cdot 9 = 18\\pi$. Сумма: $69\\pi$. Верхний круг цилиндра закрыт полусферой и не считается.",
+    "whyWrong": {
+      "A": "забыли нижнее основание цилиндра",
+      "C": "посчитали и верхний круг, но он внутри тела",
+      "D": "взяли поверхность целой сферы вместо половины",
+      "E": "и верхний круг, и целая сфера — обе ошибки сразу"
+    },
+    "difficulty": 2,
+    "image": "img/mme-11.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-12",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "The cross-section of a right prism is a right-angled triangle. The two shorter sides of the triangle are 6 cm and 8 cm. The volume of the prism is 360 cm$^3$. What is the total surface area of the prism, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "228"
+      },
+      {
+        "key": "B",
+        "text": "258"
+      },
+      {
+        "key": "C",
+        "text": "360"
+      },
+      {
+        "key": "D",
+        "text": "384"
+      },
+      {
+        "key": "E",
+        "text": "408"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Площадь сечения: $\\frac{1}{2}\\cdot 6\\cdot 8 = 24$, значит длина призмы $360\\div 24 = 15$ см. Гипотенуза треугольника 10 см, его периметр 24 см. Три боковые грани: $24\\cdot 15 = 360$. Два торца: $2\\cdot 24 = 48$. Всего $408$ см².",
+    "whyWrong": {
+      "A": "в площади треугольника забыли $\\frac{1}{2}$ при поиске длины: получили 7.5 вместо 15",
+      "B": "забыли грань на гипотенузе: $48 + (6+8)\\cdot 15$",
+      "C": "это только три боковые грани, без торцов",
+      "D": "прибавили один торец вместо двух"
+    },
+    "difficulty": 2,
+    "image": "img/mme-12.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-13",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A solid is built by stacking unit cubes on a $3 \\times 3$ square grid, with at least one cube on every square. From the front, the three columns have heights 3, 1 and 2, from left to right. From the side, the three columns have heights 2, 3 and 1, from left to right. What is the greatest possible number of cubes in the solid?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "14"
+      },
+      {
+        "key": "D",
+        "text": "18"
+      },
+      {
+        "key": "E",
+        "text": "27"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Высота столбика на каждой клетке не больше высоты своей колонны на виде спереди и не больше высоты своего ряда на виде сбоку. Поэтому максимум на клетке — меньшее из двух чисел. Ряд высоты 2: $2+1+2 = 5$. Ряд высоты 3: $3+1+2 = 6$. Ряд высоты 1: $1+1+1 = 3$. Всего $5+6+3 = 14$.",
+    "whyWrong": {
+      "A": "это число клеток на плане, как будто везде по одному кубику",
+      "B": "это наименьшее возможное число кубиков, а спрашивают наибольшее",
+      "D": "умножили сумму высот спереди на 3 и не учли вид сбоку",
+      "E": "это полный куб $3\\times 3\\times 3$, он не подходит ни к одному из видов"
+    },
+    "difficulty": 2,
+    "image": "img/mme-13.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-14",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "$TA$ and $TB$ are tangents to a circle with centre $O$ and radius 6 cm, touching it at $A$ and $B$. Angle $ATB = 60^\\circ$. The shaded region is bounded by $TA$, $TB$ and the minor arc $AB$. What is the perimeter of the shaded region, in cm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12\\sqrt{3} + 4\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$24 + 4\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$12\\sqrt{3} + 8\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$24 + 8\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$12\\sqrt{3} + 12\\pi$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Углы $OAT$ и $OBT$ прямые, поэтому $\\angle AOB = 360^\\circ-180^\\circ-60^\\circ = 120^\\circ$. Малая дуга: $\\frac{1}{3}\\cdot 12\\pi = 4\\pi$. В прямоугольном треугольнике $OAT$ угол при $T$ равен $30^\\circ$, катет $OA=6$, значит $OT=12$ и $TA = \\sqrt{12^2-6^2} = 6\\sqrt{3}$. Периметр: $2\\cdot 6\\sqrt{3}+4\\pi = 12\\sqrt{3}+4\\pi$.",
+    "whyWrong": {
+      "B": "вместо касательной $TA = 6\\sqrt{3}$ взяли гипотенузу $OT = 12$",
+      "C": "взяли большую дугу ($240^\\circ$) вместо малой",
+      "D": "две ошибки: гипотенуза вместо касательной и большая дуга",
+      "E": "вместо длины дуги взяли площадь сектора $12\\pi$"
+    },
+    "difficulty": 2,
+    "image": "img/mme-14.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-15",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A solid cone has base radius 9 cm and height 12 cm. It is cut by a plane parallel to the base, 4 cm below the vertex, and the small cone at the top is removed. What is the volume of the solid that remains, in cm$^3$?\n\n[Volume of a cone = $\\frac{1}{3}\\pi r^2 h$, where $r$ is the radius of the base and $h$ is the perpendicular height.]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$216\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$288\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$312\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$324\\pi$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Весь конус: $\\frac{1}{3}\\pi\\cdot 81\\cdot 12 = 324\\pi$. Маленький конус подобен большому с коэффициентом $\\frac{4}{12} = \\frac{1}{3}$, поэтому его объём в $3^3 = 27$ раз меньше: $12\\pi$. Остаётся $324\\pi-12\\pi = 312\\pi$.",
+    "whyWrong": {
+      "A": "это объём отрезанной верхушки",
+      "B": "коэффициент $\\frac{1}{3}$ применили к объёму без куба: $\\frac{2}{3}\\cdot 324\\pi$",
+      "C": "коэффициент возвели в квадрат, а не в куб: $\\frac{8}{9}\\cdot 324\\pi$",
+      "E": "это весь конус, верхушку не вычли"
+    },
+    "difficulty": 2,
+    "image": "img/mme-15.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-16",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "$ABCD$ is a trapezium with $AB$ parallel to $DC$, $AB = 6$ cm and $DC = 9$ cm. The diagonals $AC$ and $BD$ cross at $X$. The area of triangle $ABX$ is 20 cm$^2$. What is the area of the trapezium, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "65"
+      },
+      {
+        "key": "B",
+        "text": "80"
+      },
+      {
+        "key": "C",
+        "text": "95"
+      },
+      {
+        "key": "D",
+        "text": "110"
+      },
+      {
+        "key": "E",
+        "text": "125"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Треугольники $ABX$ и $CDX$ подобны с коэффициентом $\\frac{9}{6} = \\frac{3}{2}$, поэтому площадь $CDX$ равна $20\\cdot\\frac{9}{4} = 45$. Треугольники $ABX$ и $BCX$ имеют общую высоту из $B$, а $AX:XC = 2:3$, значит площадь $BCX$ равна $20\\cdot\\frac{3}{2} = 30$. Так же площадь $ADX$ равна $30$. Всего $20+45+30+30 = 125$.",
+    "whyWrong": {
+      "A": "сложили только два подобных треугольника: $20+45$",
+      "B": "забыли треугольник $CDX$: $20+30+30$",
+      "C": "боковой треугольник посчитали один раз: $20+45+30$",
+      "D": "площадь $CDX$ умножили на $\\frac{3}{2}$, а не на $\\left(\\frac{3}{2}\\right)^2$: вышло 30 вместо 45"
+    },
+    "difficulty": 3,
+    "image": "img/mme-16.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-17",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "A cone has base radius 6 cm and perpendicular height 8 cm. A sphere inside the cone touches the base and touches the curved surface all the way round. The diagram shows a vertical cross-section through the vertex. What fraction of the volume of the cone is occupied by the sphere?\n\n[Volume of a cone = $\\frac{1}{3}\\pi r^2 h$; volume of a sphere = $\\frac{4}{3}\\pi r^3$.]",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{9}{32}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{8}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{8}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{8}{9}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Образующая конуса: $\\sqrt{6^2+8^2} = 10$. Пусть радиус шара $r$; расстояние от вершины до центра шара $8-r$. Радиус к точке касания перпендикулярен образующей, и из подобия прямоугольных треугольников $\\frac{r}{8-r} = \\frac{6}{10}$, откуда $r=3$. Шар: $36\\pi$, конус: $96\\pi$. Доля: $\\frac{36}{96} = \\frac{3}{8}$.",
+    "whyWrong": {
+      "A": "в объёме конуса забыли $\\frac{1}{3}$: $\\frac{36}{288}$",
+      "B": "в объёме шара забыли множитель $\\frac{4}{3}$: $\\frac{27}{96}$",
+      "D": "это доля пустого места в конусе, $1-\\frac{3}{8}$",
+      "E": "решили, что шар достаёт до вершины, и взяли радиус 4"
+    },
+    "difficulty": 3,
+    "image": "img/mme-17.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-18",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "The sector $OAB$ has radius 12 cm and angle $AOB = 60^\\circ$. A circle inside the sector touches $OA$, $OB$ and the arc $AB$. What is the area of the part of the sector that is outside the circle, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$15\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$24\\pi$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Пусть $C$ — центр круга, $r$ — его радиус. Прямая $OC$ делит угол пополам, поэтому в прямоугольном треугольнике с углом $30^\\circ$ гипотенуза $OC = 2r$. Круг касается дуги, значит $OC + r = 12$, то есть $3r = 12$ и $r=4$. Сектор: $\\frac{1}{6}\\cdot 144\\pi = 24\\pi$. Вне круга: $24\\pi-16\\pi = 8\\pi$.",
+    "whyWrong": {
+      "B": "решили, что круг касается $OB$ в середине радиуса: тогда $r = 2\\sqrt{3}$ и круг $12\\pi$",
+      "C": "взяли $r=3$ (решили, что $OC = 3r$), получили $24\\pi-9\\pi$",
+      "D": "это площадь самого круга",
+      "E": "это площадь всего сектора, круг не вычли"
+    },
+    "difficulty": 3,
+    "image": "img/mme-18.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-19",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "An empty tank is an inverted cone (vertex at the bottom) with its axis vertical. Water flows into the tank at a constant rate. After 2 minutes the depth of the water is one third of the height of the tank. How many more minutes does it take to fill the tank completely?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "18"
+      },
+      {
+        "key": "D",
+        "text": "52"
+      },
+      {
+        "key": "E",
+        "text": "54"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Вода в баке — конус, подобный всему баку, с коэффициентом $\\frac{1}{3}$. Её объём составляет $\\left(\\frac{1}{3}\\right)^3 = \\frac{1}{27}$ объёма бака. Скорость постоянная, значит на весь бак нужно $2\\cdot 27 = 54$ минуты. Прошло 2 минуты, осталось $54-2 = 52$.",
+    "whyWrong": {
+      "A": "решили, что глубина растёт равномерно: $2\\cdot 3-2$, но конус вверху шире",
+      "B": "взяли квадрат коэффициента вместо куба: $2\\cdot 9-2$",
+      "C": "квадрат вместо куба, и ещё не вычли первые 2 минуты",
+      "E": "это полное время, а спрашивают, сколько осталось"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mme-20",
+    "type": "m_mensuration",
+    "passage": "",
+    "question": "The rectangle $ABCD$ has $AD = 4$ cm, and $AB$ is longer than $AD$. Two lines parallel to $AD$ divide the rectangle into three congruent smaller rectangles. Each smaller rectangle is similar to $ABCD$. What is the area of $ABCD$, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$16$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\sqrt{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$16\\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$48$"
+      },
+      {
+        "key": "E",
+        "text": "$48\\sqrt{3}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Пусть $AB = L$. Маленький прямоугольник имеет стороны $4$ и $\\frac{L}{3}$, причём длинная сторона у него 4. Подобие: $\\frac{L}{4} = \\frac{4}{L/3}$, откуда $L^2 = 48$ и $L = 4\\sqrt{3}$. Площадь: $4\\cdot 4\\sqrt{3} = 16\\sqrt{3}$. Проверка: отношение площадей 3, значит коэффициент длин $\\sqrt{3}$.",
+    "whyWrong": {
+      "A": "это площадь квадрата со стороной 4, но $AB$ длиннее $AD$",
+      "B": "такой ответ был бы при делении на две части, а не на три",
+      "D": "это $L^2$, а не площадь; или коэффициент длин взяли 3 вместо $\\sqrt{3}$",
+      "E": "площадь ещё раз умножили на 3, хотя $16\\sqrt{3}$ — уже весь прямоугольник"
+    },
+    "difficulty": 3,
+    "image": "img/mme-20.svg",
+    "source": "original",
+    "confidence": "high"
+  }
+]

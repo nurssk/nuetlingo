@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<polygon points="65.3,216.0 294.7,216.0 294.7,44.0" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M284.7 216.0 L284.7 206.0 L294.7 206.0" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="52.3" y="225.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">P</text>
+<text x="306.7" y="229.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">Q</text>
+<text x="304.7" y="41.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">R</text>
+<text x="158.0" y="121.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">20 cm</text>
+</svg>

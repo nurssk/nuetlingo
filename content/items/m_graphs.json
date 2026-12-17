@@ -1,0 +1,791 @@
+[
+  {
+    "id": "mgr-01",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "What is the gradient of the line with equation $5x+2y=30$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-5$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{5}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$-\\frac{2}{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "key": "E",
+        "text": "$15$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Приводим к виду $y=mx+c$: $2y=-5x+30$, значит $y=-\\frac{5}{2}x+15$. Gradient — это коэффициент при $x$ после деления на 2: $-\\frac{5}{2}$.",
+    "whyWrong": {
+      "A": "взяли коэффициент при $x$, но не разделили на 2",
+      "C": "перевернули дробь: разделили 2 на 5",
+      "D": "потеряли минус при переносе $5x$ в правую часть",
+      "E": "это y-intercept, а не gradient"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-02",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The first four terms of a linear sequence are 11, 8, 5, 2. Which expression gives the $n$th term?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$14-3n$"
+      },
+      {
+        "key": "B",
+        "text": "$11-3n$"
+      },
+      {
+        "key": "C",
+        "text": "$3n+8$"
+      },
+      {
+        "key": "D",
+        "text": "$n-3$"
+      },
+      {
+        "key": "E",
+        "text": "$3n-14$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Разность равна $-3$, значит формула начинается с $-3n$. При $n=1$ должно получиться 11: $-3+c=11$, откуда $c=14$. Проверка: $n=4$ даёт $14-12=2$.",
+    "whyWrong": {
+      "B": "первый член взяли как свободный: при $n=1$ выходит 8, а не 11",
+      "C": "знак разности: эта последовательность растёт (11, 14, 17, ...)",
+      "D": "это правило перехода «минус 3», а не формула $n$-го члена",
+      "E": "перепутаны все знаки: при $n=1$ получается $-11$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-03",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "What are the coordinates of the turning point of the curve $y=(x+3)^2-7$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-3,\\,-7)$"
+      },
+      {
+        "key": "B",
+        "text": "$(-3,\\,7)$"
+      },
+      {
+        "key": "C",
+        "text": "$(3,\\,-7)$"
+      },
+      {
+        "key": "D",
+        "text": "$(3,\\,7)$"
+      },
+      {
+        "key": "E",
+        "text": "$(-7,\\,-3)$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Квадрат $(x+3)^2$ не бывает меньше 0 и равен 0 при $x=-3$. В этой точке $y=0-7=-7$. Turning point: $(-3,\\,-7)$.",
+    "whyWrong": {
+      "B": "потеряли минус у $-7$",
+      "C": "знак $x$: скобка $(x+3)$ равна нулю при $x=-3$, а не при 3",
+      "D": "оба знака взяты наоборот",
+      "E": "координаты переставлены местами"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-04",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The distance-time graph shows a cyclist's journey, which includes one stop. What is the cyclist's speed, in km/h, on the final part of the journey (after the stop)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "18"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Последний участок идёт от 35-й до 60-й минуты: 25 минут, расстояние $16-6=10$ км. Speed = gradient $=10\\div\\frac{25}{60}=10\\times\\frac{60}{25}=24$ км/ч.",
+    "whyWrong": {
+      "A": "это расстояние на последнем участке, его не разделили на время",
+      "B": "средняя скорость за весь час: $16\\div 1$",
+      "C": "скорость на первом участке: 6 км за 20 минут",
+      "E": "разделили 10 км на 15 минут остановки, а не на 25 минут движения"
+    },
+    "difficulty": 1,
+    "image": "img/mgr-04.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-05",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The diagram shows a curve and three points on it. Which one of the following is the equation of the curve?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=2^x$"
+      },
+      {
+        "key": "B",
+        "text": "$y=1-x$"
+      },
+      {
+        "key": "C",
+        "text": "$y=x^2+1$"
+      },
+      {
+        "key": "D",
+        "text": "$y=\\frac{1}{x}$"
+      },
+      {
+        "key": "E",
+        "text": "$y=\\left(\\frac{1}{2}\\right)^x$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Кривая убывает, всегда выше оси $x$ и проходит через $(0,\\,1)$: это exponential с основанием меньше 1. Проверка: $\\left(\\frac{1}{2}\\right)^{-1}=2$ и $\\left(\\frac{1}{2}\\right)^{-2}=4$.",
+    "whyWrong": {
+      "A": "это возрастающая exponential: при $x=-1$ она даёт $\\frac{1}{2}$, а не 2",
+      "B": "проходит через две точки, но это прямая: при $x=-2$ даёт 3, а не 4",
+      "C": "проходит через две точки, но при $x=-2$ даёт 5, а не 4",
+      "D": "reciprocal graph не пересекает ось $y$: при $x=0$ функция не определена"
+    },
+    "difficulty": 1,
+    "image": "img/mgr-05.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-06",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The first term of a sequence is 4. Each term after the first is found by doubling the previous term and then subtracting 5. What is the fifth term?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-27$"
+      },
+      {
+        "key": "B",
+        "text": "$-11$"
+      },
+      {
+        "key": "C",
+        "text": "$-3$"
+      },
+      {
+        "key": "D",
+        "text": "$1$"
+      },
+      {
+        "key": "E",
+        "text": "$139$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Считаем по шагам: 4, $2\\times 4-5=3$, $2\\times 3-5=1$, $2\\times 1-5=-3$, $2\\times(-3)-5=-11$. Пятый член равен $-11$.",
+    "whyWrong": {
+      "A": "это шестой член: сделали лишний шаг",
+      "C": "это четвёртый член: остановились на шаг раньше",
+      "D": "это третий член",
+      "E": "прибавляли 5 вместо вычитания: 4, 13, 31, 67, 139"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-07",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "Line $L$ passes through the points $P(-2,\\,5)$ and $Q(4,\\,2)$. Line $M$ is perpendicular to $L$ and passes through $Q$. At which point does $M$ cross the $y$-axis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(0,\\,-6)$"
+      },
+      {
+        "key": "B",
+        "text": "$(0,\\,0)$"
+      },
+      {
+        "key": "C",
+        "text": "$(0,\\,4)$"
+      },
+      {
+        "key": "D",
+        "text": "$(0,\\,9)$"
+      },
+      {
+        "key": "E",
+        "text": "$(0,\\,10)$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Gradient $L$: $\\frac{2-5}{4-(-2)}=-\\frac{1}{2}$. Для perpendicular произведение градиентов равно $-1$, поэтому gradient $M$ равен 2. Через $Q(4,\\,2)$: $2=2\\times 4+c$, $c=-6$.",
+    "whyWrong": {
+      "B": "сменили только знак и взяли gradient $\\frac{1}{2}$, не перевернув дробь",
+      "C": "взяли gradient $-\\frac{1}{2}$: это сама линия $L$, а не perpendicular",
+      "D": "gradient верный, но подставили точку $P$ вместо $Q$",
+      "E": "перевернули дробь, но не сменили знак: gradient $-2$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-08",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The curve $y=x^2+bx+c$ crosses the $x$-axis at $-2$ and $8$, as shown. What is the $y$-coordinate of its turning point?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-25$"
+      },
+      {
+        "key": "B",
+        "text": "$-21$"
+      },
+      {
+        "key": "C",
+        "text": "$-16$"
+      },
+      {
+        "key": "D",
+        "text": "$3$"
+      },
+      {
+        "key": "E",
+        "text": "$7$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "По корням $y=(x+2)(x-8)$. Turning point лежит посередине между корнями: $x=\\frac{-2+8}{2}=3$. Тогда $y=(3+2)(3-8)=5\\times(-5)=-25$.",
+    "whyWrong": {
+      "B": "взяли $x=5$ (половину расстояния между корнями) вместо середины $x=3$",
+      "C": "это y-intercept: $2\\times(-8)$",
+      "D": "это $x$-координата turning point, а спрашивают $y$",
+      "E": "ошибка в знаке $c$: посчитали $9-18+16$ вместо $9-18-16$"
+    },
+    "difficulty": 2,
+    "image": "img/mgr-08.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-09",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The speed-time graph shows a train moving between two stations. The distance between the stations is 700 m. What is the train's acceleration, in m/s$^2$, during the first 10 seconds?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "1.4"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "2.8"
+      },
+      {
+        "key": "E",
+        "text": "20"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Расстояние — это area под графиком. Трапеция со сторонами 50 и 20 (от 10 до 30 с) и высотой $V$: $\\frac{50+20}{2}V=35V=700$, $V=20$ м/с. Acceleration — gradient первого участка: $\\frac{20}{10}=2$.",
+    "whyWrong": {
+      "A": "это торможение на последнем участке: $20\\div 20$",
+      "B": "нашли $V$ как $700\\div 50=14$, будто скорость всё время постоянная",
+      "D": "посчитали площадь как у треугольника: $V=28$",
+      "E": "это максимальная скорость $V$, её не разделили на 10 секунд"
+    },
+    "difficulty": 2,
+    "image": "img/mgr-09.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-10",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The first four terms of a quadratic sequence are 5, 12, 23, 38. Which expression gives the $n$th term?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$7n-2$"
+      },
+      {
+        "key": "B",
+        "text": "$n^2+4n$"
+      },
+      {
+        "key": "C",
+        "text": "$2n^2+3$"
+      },
+      {
+        "key": "D",
+        "text": "$4n^2-5n+6$"
+      },
+      {
+        "key": "E",
+        "text": "$2n^2+n+2$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Первые разности: 7, 11, 15; вторая разность 4, значит коэффициент при $n^2$ равен $4\\div 2=2$. Вычитаем $2n^2$ (2, 8, 18, 32): остаётся 3, 4, 5, 6, то есть $n+2$. Итог: $2n^2+n+2$.",
+    "whyWrong": {
+      "A": "подходит только к первым двум членам: третий был бы 19",
+      "B": "подходит к 5 и 12, но третий член был бы 21",
+      "C": "угадан коэффициент при $n^2$, но остаток взят постоянным: второй член был бы 11",
+      "D": "вторую разность 4 не разделили на 2: третий член был бы 27"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-11",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The diagram shows the graph of $y=\\sin x$ for $0^\\circ\\le x\\le 720^\\circ$ and the line $y=k$, where $0<k<1$. They meet at four points. The first of these points has $x=35^\\circ$. What is the sum of the $x$-coordinates of all four points?",
+    "options": [
+      {
+        "key": "A",
+        "text": "180°"
+      },
+      {
+        "key": "B",
+        "text": "430°"
+      },
+      {
+        "key": "C",
+        "text": "1080°"
+      },
+      {
+        "key": "D",
+        "text": "1220°"
+      },
+      {
+        "key": "E",
+        "text": "1440°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "График $\\sin x$ симметричен относительно $x=90^\\circ$, поэтому второй корень $180^\\circ-35^\\circ=145^\\circ$. Период $360^\\circ$ даёт ещё $395^\\circ$ и $505^\\circ$. Сумма: $35+145+395+505=1080$.",
+    "whyWrong": {
+      "A": "сложили только два корня первого периода",
+      "B": "взяли только $35^\\circ$ и $395^\\circ$, забыли симметрию $180^\\circ-x$",
+      "D": "второй корень взяли как $180^\\circ+35^\\circ$: там синус отрицательный",
+      "E": "второй корень взяли как $360^\\circ-35^\\circ$: это симметрия косинуса"
+    },
+    "difficulty": 2,
+    "image": "img/mgr-11.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-12",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The lines $(k+1)x-2y=5$ and $4x+6y=1$ are perpendicular. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-4$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{7}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "E",
+        "text": "$2$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Градиенты: у первой линии $\\frac{k+1}{2}$, у второй $-\\frac{4}{6}=-\\frac{2}{3}$. Для perpendicular нужен gradient $\\frac{3}{2}$: $\\frac{k+1}{2}=\\frac{3}{2}$, откуда $k+1=3$, $k=2$.",
+    "whyWrong": {
+      "A": "перевернули дробь, но не сменили знак: взяли $-\\frac{3}{2}$",
+      "B": "приравняли градиенты: это условие parallel, а не perpendicular",
+      "C": "сменили знак, но не перевернули дробь: взяли $\\frac{2}{3}$",
+      "D": "забыли разделить на 2: приняли gradient первой линии за $k+1$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-13",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The distance-time graph of a trolley is a curve that starts at the origin. The tangent to the curve at $P(4,\\,12)$ passes through the points $(2,\\,2)$ and $(6,\\,22)$. How much greater is the speed of the trolley at $t=4$ than its average speed over the first 4 seconds? Give your answer in m/s.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Скорость в момент $t=4$ — это gradient касательной: $\\frac{22-2}{6-2}=5$ м/с. Average speed за 4 секунды: всё расстояние на всё время, $\\frac{12}{4}=3$ м/с. Разница: $5-3=2$.",
+    "whyWrong": {
+      "A": "вместо gradient касательной взяли $22\\div 6$, то есть отношение координат точки",
+      "C": "это только average speed",
+      "D": "это только скорость в момент $t=4$, среднюю не вычли",
+      "E": "скорости сложили, а не вычли"
+    },
+    "difficulty": 2,
+    "image": "img/mgr-13.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-14",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The graph of $y=a\\times k^x$, where $a$ and $k$ are positive constants, passes through the points $(1,\\,6)$ and $(3,\\,54)$. What is the $y$-coordinate of the point where the graph crosses the $y$-axis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-18$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      },
+      {
+        "key": "E",
+        "text": "$3$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "От $x=1$ до $x=3$ значение умножается на $k$ дважды: $k^2=54\\div 6=9$, $k=3$. На шаг назад от $x=1$ делим на 3: $6\\div 3=2$. Это и есть $a$, значение при $x=0$.",
+    "whyWrong": {
+      "A": "провели через точки прямую: рост по прямой, а не умножение на $k$",
+      "B": "взяли $k=9$, забыли, что между точками два шага",
+      "C": "решили, что любая exponential проходит через $(0,\\,1)$: множитель $a$ это меняет",
+      "E": "это значение $k$, а не $a$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-15",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The diagram shows a cubic curve that touches the $x$-axis at $1$. Which one of the following could be its equation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y=(x-2)(x+1)^2$"
+      },
+      {
+        "key": "B",
+        "text": "$y=(x+2)^2(x-1)$"
+      },
+      {
+        "key": "C",
+        "text": "$y=(2-x)(x+1)^2$"
+      },
+      {
+        "key": "D",
+        "text": "$y=-(x+2)(x-1)^2$"
+      },
+      {
+        "key": "E",
+        "text": "$y=(x+2)(x-1)^2$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Кривая пересекает ось в $x=-2$: множитель $(x+2)$. В $x=1$ она касается оси, это двойной корень: $(x-1)^2$. Проверка: при $x=0$ получаем $2\\times 1=2$, и при больших $x$ кривая идёт вверх.",
+    "whyWrong": {
+      "A": "знаки корней наоборот: эта кривая касается оси в $-1$ и пересекает её в 2",
+      "B": "двойной корень не там: касание было бы в $-2$, а y-intercept равен $-4$",
+      "C": "y-intercept верный (2), но корни $2$ и $-1$ вместо $-2$ и $1$",
+      "D": "лишний минус: y-intercept был бы $-2$, а справа кривая уходила бы вниз"
+    },
+    "difficulty": 2,
+    "image": "img/mgr-15.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-16",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The line $2x+y=6$ crosses the $y$-axis at $A$ and the $x$-axis at $B$. The line through $A$ perpendicular to $AB$ crosses the $x$-axis at $C$. What is the area of triangle $ABC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "27"
+      },
+      {
+        "key": "C",
+        "text": "36"
+      },
+      {
+        "key": "D",
+        "text": "45"
+      },
+      {
+        "key": "E",
+        "text": "90"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$A(0,\\,6)$, $B(3,\\,0)$, gradient $AB$ равен $-2$. Gradient $AC$ равен $\\frac{1}{2}$: $y=\\frac{1}{2}x+6$, при $y=0$ получаем $C(-12,\\,0)$. Основание $BC=3+12=15$, высота 6: $\\frac{1}{2}\\times 15\\times 6=45$.",
+    "whyWrong": {
+      "A": "это площадь треугольника $OAB$, а не $ABC$",
+      "B": "вычли отрезки: $BC=12-3$, но $B$ и $C$ лежат по разные стороны от начала координат",
+      "C": "это площадь треугольника $OAC$, часть справа от оси $y$ забыта",
+      "E": "забыли $\\frac{1}{2}$ в формуле площади треугольника"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-17",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The turning point of the curve $y=x^2-8x+k$ lies on the line $y=2x-17$. What is the distance between the two points where the curve crosses the $x$-axis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      },
+      {
+        "key": "E",
+        "text": "9"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Completing the square: $y=(x-4)^2+k-16$, turning point при $x=4$. На прямой $y=2\\times 4-17=-9$, значит кривая $y=(x-4)^2-9$. Корни: $x-4=\\pm 3$, то есть 1 и 7; расстояние 6.",
+    "whyWrong": {
+      "A": "это расстояние от оси симметрии до одного корня, нужно удвоить",
+      "C": "это больший корень (и значение $k$), а не расстояние",
+      "D": "это сумма корней $1+7$",
+      "E": "это глубина turning point под осью $x$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-18",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "The $n$th term of a sequence is $n^2+pn+q$, where $p$ and $q$ are constants. The 3rd term is 4 and the 7th term is 40. What is the 10th term?",
+    "options": [
+      {
+        "key": "A",
+        "text": "67"
+      },
+      {
+        "key": "B",
+        "text": "76"
+      },
+      {
+        "key": "C",
+        "text": "88"
+      },
+      {
+        "key": "D",
+        "text": "92"
+      },
+      {
+        "key": "E",
+        "text": "108"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Подставляем: $9+3p+q=4$ и $49+7p+q=40$. Вычитаем: $40+4p=36$, $p=-1$, затем $q=-2$. Десятый член: $100-10-2=88$.",
+    "whyWrong": {
+      "A": "решили, что последовательность линейная: плюс 9 на каждом шаге",
+      "B": "прибавили три раза одну и ту же разность 12, а разности растут: 14, 16, 18",
+      "D": "знак $q$: посчитали $100-10+2$",
+      "E": "знак $p$: посчитали $100+10-2$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-19",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "Towns P and Q are 60 km apart on a straight road. Aida drives from P to Q, leaving at 10:00 and arriving at 11:30. Boris cycles from Q to P along the same road, leaving at 10:30 and arriving at 13:30. Both travel at constant speeds, as shown on the graph. At what time do they meet?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10:50"
+      },
+      {
+        "key": "B",
+        "text": "11:00"
+      },
+      {
+        "key": "C",
+        "text": "11:10"
+      },
+      {
+        "key": "D",
+        "text": "11:17"
+      },
+      {
+        "key": "E",
+        "text": "11:30"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Скорости: Аида $60\\div 1.5=40$ км/ч, Борис $60\\div 3=20$ км/ч. К 10:30 Аида проехала 20 км, между ними осталось 40 км. Навстречу они сближаются на $40+20=60$ км/ч: $40\\div 60$ ч = 40 минут. Встреча в 11:10.",
+    "whyWrong": {
+      "A": "ошибка в знаке получаса: взяли $60-20(t+0.5)$ вместо $60-20(t-0.5)$",
+      "B": "не учли, что Борис выехал на полчаса позже: $60\\div 60=1$ час от 10:00",
+      "D": "$\\frac{7}{6}$ часа ≈ 1.17 прочитали как 1 час 17 минут",
+      "E": "к 10:30 прибавили целый час, забыли 20 км, которые Аида уже проехала"
+    },
+    "difficulty": 3,
+    "image": "img/mgr-19.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mgr-20",
+    "type": "m_graphs",
+    "passage": "",
+    "question": "A straight line meets the curve $y=\\frac{12}{x}$ at the points where $x=-6$ and $x=1$, as shown. What is the area of the triangle enclosed by the line and the two coordinate axes?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "25"
+      },
+      {
+        "key": "E",
+        "text": "50"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Точки на кривой: $(-6,\\,-2)$ и $(1,\\,12)$. Gradient: $\\frac{12-(-2)}{1-(-6)}=2$, прямая $y=2x+10$. Она пересекает оси в $(0,\\,10)$ и $(-5,\\,0)$. Площадь: $\\frac{1}{2}\\times 5\\times 10=25$.",
+    "whyWrong": {
+      "A": "это только отрезок на оси $x$",
+      "B": "это y-intercept, а не площадь",
+      "C": "сложили отрезки $5+10$ вместо площади",
+      "E": "забыли $\\frac{1}{2}$ в формуле площади треугольника"
+    },
+    "difficulty": 3,
+    "image": "img/mgr-20.svg",
+    "source": "original",
+    "confidence": "high"
+  }
+]

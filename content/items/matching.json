@@ -36,7 +36,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.16.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q5"
   },
   {
     "id": "ma-02",
@@ -75,7 +76,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.22.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q11"
   },
   {
     "id": "ma-03",
@@ -114,7 +116,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.45.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2020 Q21"
   },
   {
     "id": "ma-04",
@@ -153,7 +156,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.08.50.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q35"
   },
   {
     "id": "ma-05",
@@ -270,7 +274,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.19.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q3"
   },
   {
     "id": "ma-08",
@@ -309,7 +314,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.24.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q22"
   },
   {
     "id": "ma-09",
@@ -348,7 +354,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.29.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q46"
   },
   {
     "id": "ma-10",
@@ -387,7 +394,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.44.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q22"
   },
   {
     "id": "ma-11",
@@ -426,7 +434,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.09.49.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q46"
   },
   {
     "id": "ma-12",
@@ -465,7 +474,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.00.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q22"
   },
   {
     "id": "ma-13",
@@ -504,7 +514,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.06.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q46"
   },
   {
     "id": "ma-14",
@@ -543,7 +554,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.15.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2015 Q22"
   },
   {
     "id": "ma-15",
@@ -582,7 +594,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.19.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2015 Q46"
   },
   {
     "id": "ma-16",
@@ -621,7 +634,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2011 Q22"
   },
   {
     "id": "ma-17",
@@ -660,7 +674,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.10.53.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2011 Q47"
   },
   {
     "id": "ma-18",
@@ -699,7 +714,8 @@
     },
     "difficulty": 2,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.04.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2010 Q22"
   },
   {
     "id": "ma-19",
@@ -738,7 +754,8 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.13.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2010 Q46"
   },
   {
     "id": "ma-20",
@@ -777,6 +794,7 @@
     },
     "difficulty": 1,
     "source": "matching_ex/Снимок экрана 2025-12-28 в 02.11.27.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2009 Q22"
   }
 ]

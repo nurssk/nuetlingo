@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<polygon points="38.0,220.0 114.2,40.0 322.0,199.3" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="38.0" y1="220.0" x2="166.1" y2="79.8" stroke="#000" stroke-width="1.6"/>
+<line x1="114.2" y1="40.0" x2="102.1" y2="149.9" stroke="#000" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polyline points="81.2,130.2 79.9,121.0 72.4,126.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="186.6,214.0 194.2,208.6 185.9,204.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<circle cx="166.1" cy="79.8" r="3" fill="#000"/>
+<circle cx="102.1" cy="149.9" r="3" fill="#000"/>
+<text x="25.0" y="231.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">O</text>
+<text x="114.2" y="32.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">A</text>
+<text x="335.0" y="208.9" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">B</text>
+<text x="176.1" y="73.4" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">M</text>
+<text x="115.1" y="163.5" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">N</text>
+
+
+<text x="60" y="130" font-size="17" font-family="Times New Roman, serif" font-weight="bold" text-anchor="middle">a</text>
+<text x="180" y="230" font-size="17" font-family="Times New Roman, serif" font-weight="bold" text-anchor="middle">b</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Triangle with vertices A(1,2), B(7,4), C(3,8) on a grid">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="360" height="300" fill="#fff"/>
+<line x1="77.0" y1="260.0" x2="77.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="260.0" x2="306.5" y2="260.0" stroke="#ccc" stroke-width="0.8"/>
+<line x1="104.0" y1="260.0" x2="104.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="233.1" x2="306.5" y2="233.1" stroke="#ccc" stroke-width="0.8"/>
+<line x1="131.0" y1="260.0" x2="131.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="206.1" x2="306.5" y2="206.1" stroke="#ccc" stroke-width="0.8"/>
+<line x1="158.0" y1="260.0" x2="158.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="179.2" x2="306.5" y2="179.2" stroke="#ccc" stroke-width="0.8"/>
+<line x1="185.0" y1="260.0" x2="185.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="152.2" x2="306.5" y2="152.2" stroke="#ccc" stroke-width="0.8"/>
+<line x1="212.0" y1="260.0" x2="212.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="125.2" x2="306.5" y2="125.2" stroke="#ccc" stroke-width="0.8"/>
+<line x1="239.0" y1="260.0" x2="239.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="98.3" x2="306.5" y2="98.3" stroke="#ccc" stroke-width="0.8"/>
+<line x1="266.0" y1="260.0" x2="266.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="71.3" x2="306.5" y2="71.3" stroke="#ccc" stroke-width="0.8"/>
+<line x1="293.0" y1="260.0" x2="293.0" y2="30.9" stroke="#ccc" stroke-width="0.8"/>
+<line x1="77.0" y1="44.4" x2="306.5" y2="44.4" stroke="#ccc" stroke-width="0.8"/>
+<line x1="60.8" y1="260.0" x2="320.0" y2="260.0" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="77.0" y1="276.2" x2="77.0" y2="12.0" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="323.0" y="278.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="65.0" y="20.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="68.0" y="276.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">O</text>
+<polygon points="104.0,206.1 266.0,152.2 158.0,44.4" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="104.0" cy="206.1" r="3.5" fill="#000"/>
+<text x="106.0" y="226.1" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">A(1, 2)</text>
+<circle cx="266.0" cy="152.2" r="3.5" fill="#000"/>
+<text x="268.0" y="172.2" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B(7, 4)</text>
+<circle cx="158.0" cy="44.4" r="3.5" fill="#000"/>
+<text x="168.0" y="44.4" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C(3, 8)</text>
+<text x="131.0" y="277.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="70.0" y="211.1" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="185.0" y="277.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4</text>
+<text x="70.0" y="157.2" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4</text>
+<text x="239.0" y="277.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6</text>
+<text x="70.0" y="103.3" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6</text>
+<text x="293.0" y="277.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8</text>
+<text x="70.0" y="49.4" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8</text>
+</svg>

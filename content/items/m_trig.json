@@ -1,0 +1,790 @@
+[
+  {
+    "id": "mtr-01",
+    "type": "m_trig",
+    "passage": "",
+    "question": "What is the exact value of $2\\sin 60^\\circ\\times\\tan 30^\\circ$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$\\sin 60^\\circ=\\frac{\\sqrt{3}}{2}$, $\\tan 30^\\circ=\\frac{1}{\\sqrt{3}}$. Получаем $2\\times\\frac{\\sqrt{3}}{2}\\times\\frac{1}{\\sqrt{3}}=1$.",
+    "whyWrong": {
+      "A": "потеряли множитель 2",
+      "B": "взяли $\\sin 60^\\circ=\\frac{1}{2}$: это $\\sin 30^\\circ$",
+      "D": "взяли $\\tan 30^\\circ=1$: это $\\tan 45^\\circ$",
+      "E": "взяли $\\tan 30^\\circ=\\sqrt{3}$: это $\\tan 60^\\circ$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-02",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$A(-3,\\,4)$ and $B(5,\\,-2)$ are the ends of a diameter of a circle. What is the radius of the circle?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{2}$"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      },
+      {
+        "key": "E",
+        "text": "25"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Разности координат: $5-(-3)=8$ и $-2-4=-6$. Диаметр $AB=\\sqrt{64+36}=10$, радиус вдвое меньше: 5.",
+    "whyWrong": {
+      "A": "потеряли минусы: взяли разности $5-3$ и $4-2$",
+      "C": "сложили катеты $8+6$ и разделили на 2, без теоремы Пифагора",
+      "D": "это диаметр, а не радиус",
+      "E": "это $r^2$: не извлекли корень"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-03",
+    "type": "m_trig",
+    "passage": "",
+    "question": "The bearing of B from A is 072°. What is the bearing of A from B?",
+    "options": [
+      {
+        "key": "A",
+        "text": "072°"
+      },
+      {
+        "key": "B",
+        "text": "108°"
+      },
+      {
+        "key": "C",
+        "text": "162°"
+      },
+      {
+        "key": "D",
+        "text": "252°"
+      },
+      {
+        "key": "E",
+        "text": "288°"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Обратный bearing отличается на $180^\\circ$: линии севера параллельны, а направление противоположное. $72+180=252$, ответ 252°.",
+    "whyWrong": {
+      "A": "это направление туда же, а не обратно",
+      "B": "вычли из $180^\\circ$: это угол между линиями, а не bearing по часовой стрелке от севера",
+      "C": "прибавили $90^\\circ$ вместо $180^\\circ$",
+      "E": "вычли из $360^\\circ$ вместо прибавления $180^\\circ$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-04",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$\\mathbf{a}=\\begin{pmatrix}3\\\\-1\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}-2\\\\4\\end{pmatrix}$. What is $2\\mathbf{a}-3\\mathbf{b}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\begin{pmatrix}0\\\\-14\\end{pmatrix}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\begin{pmatrix}0\\\\10\\end{pmatrix}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\begin{pmatrix}5\\\\-5\\end{pmatrix}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\begin{pmatrix}12\\\\10\\end{pmatrix}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\begin{pmatrix}12\\\\-14\\end{pmatrix}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Считаем по строкам. Верхняя: $2\\times 3-3\\times(-2)=6+6=12$. Нижняя: $2\\times(-1)-3\\times 4=-2-12=-14$.",
+    "whyWrong": {
+      "A": "минус на минус в верхней строке: взяли $6-6$ вместо $6+6$",
+      "B": "сложили: это $2\\mathbf{a}+3\\mathbf{b}$",
+      "C": "это $\\mathbf{a}-\\mathbf{b}$, множители 2 и 3 забыты",
+      "D": "в нижней строке прибавили 12 вместо вычитания"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-05",
+    "type": "m_trig",
+    "passage": "",
+    "question": "A straight cable 6 m long joins the top of a vertical mast to a point on horizontal ground. The cable makes an angle of $60^\\circ$ with the ground. What is the height of the mast, in metres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\sqrt{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$3\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$6\\sqrt{3}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Трос — hypotenuse, мачта лежит напротив угла $60^\\circ$ (opposite). Значит высота $=6\\sin 60^\\circ=6\\times\\frac{\\sqrt{3}}{2}=3\\sqrt{3}$.",
+    "whyWrong": {
+      "A": "взяли $\\cos 60^\\circ$: это расстояние по земле",
+      "B": "взяли $6\\tan 30^\\circ$: 6 м — это hypotenuse, а не катет",
+      "C": "взяли $\\sin 45^\\circ$ вместо $\\sin 60^\\circ$",
+      "E": "взяли $\\tan 60^\\circ$: 6 м — это hypotenuse, а не adjacent"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-06",
+    "type": "m_trig",
+    "passage": "",
+    "question": "The diagonals of a rhombus have lengths 10 cm and 24 cm. What is the perimeter of the rhombus, in centimetres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "52"
+      },
+      {
+        "key": "B",
+        "text": "68"
+      },
+      {
+        "key": "C",
+        "text": "104"
+      },
+      {
+        "key": "D",
+        "text": "120"
+      },
+      {
+        "key": "E",
+        "text": "240"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Диагонали ромба перпендикулярны и делятся пополам, поэтому сторона — hypotenuse треугольника с катетами 5 и 12: $\\sqrt{25+144}=13$. Perimeter: $4\\times 13=52$.",
+    "whyWrong": {
+      "B": "удвоили сумму диагоналей $2(10+24)$: диагонали — не стороны",
+      "C": "не разделили диагонали пополам: сторона вышла $\\sqrt{100+576}=26$",
+      "D": "это площадь ромба: $\\frac{1}{2}\\times 10\\times 24$",
+      "E": "перемножили диагонали"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-07",
+    "type": "m_trig",
+    "passage": "",
+    "question": "A cuboid has a base measuring 2 cm by 6 cm. Its longest diagonal, shown as a dashed line, is 7 cm long. What is the volume of the cuboid, in cm$^3$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$36$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\sqrt{13}$"
+      },
+      {
+        "key": "C",
+        "text": "$72$"
+      },
+      {
+        "key": "D",
+        "text": "$36\\sqrt{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$84$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pythagoras в 3D: $2^2+6^2+h^2=7^2$, то есть $40+h^2=49$ и $h=3$. Volume: $2\\times 6\\times 3=36$.",
+    "whyWrong": {
+      "B": "учли только сторону 6: $h=\\sqrt{49-36}=\\sqrt{13}$",
+      "C": "это полная площадь поверхности, а не объём",
+      "D": "учли только сторону 2: $h=\\sqrt{49-4}=3\\sqrt{5}$",
+      "E": "диагональ 7 приняли за высоту"
+    },
+    "difficulty": 2,
+    "image": "img/mtr-07.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-08",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$VABCD$ is a pyramid with a square base of side $6\\sqrt{2}$ cm. The vertex $V$ is 8 cm vertically above the centre $O$ of the base. What is the tangent of the angle between the edge $VA$ and the base?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{4\\sqrt{2}}{3}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Проекция ребра $VA$ на основание — отрезок $AO$, половина диагонали. Диагональ квадрата: $6\\sqrt{2}\\times\\sqrt{2}=12$, значит $AO=6$. В прямоугольном треугольнике $VOA$: $\\tan=\\frac{VO}{AO}=\\frac{8}{6}=\\frac{4}{3}$.",
+    "whyWrong": {
+      "A": "взяли всю диагональ 12 вместо половины",
+      "B": "перевернули дробь: adjacent на opposite",
+      "C": "это $\\sin$ угла: $VA=10$, $\\frac{8}{10}$",
+      "E": "взяли половину стороны $3\\sqrt{2}$ вместо половины диагонали"
+    },
+    "difficulty": 2,
+    "image": "img/mtr-08.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-09",
+    "type": "m_trig",
+    "passage": "",
+    "question": "A boat sails 6 km from $P$ to $Q$ on a bearing of 020°. It then sails $6\\sqrt{3}$ km from $Q$ to $R$ on a bearing of 110°. What is the bearing of $R$ from $P$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "050°"
+      },
+      {
+        "key": "B",
+        "text": "065°"
+      },
+      {
+        "key": "C",
+        "text": "080°"
+      },
+      {
+        "key": "D",
+        "text": "110°"
+      },
+      {
+        "key": "E",
+        "text": "260°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Курс повернул на $110^\\circ-20^\\circ=90^\\circ$, значит угол $PQR$ прямой. $\\tan QPR=\\frac{QR}{PQ}=\\frac{6\\sqrt{3}}{6}=\\sqrt{3}$, угол $QPR=60^\\circ$. Bearing: $20^\\circ+60^\\circ=80^\\circ$, то есть 080°.",
+    "whyWrong": {
+      "A": "перевернули дробь в $\\tan$ и взяли угол $30^\\circ$ вместо $60^\\circ$",
+      "B": "усреднили два bearing: это верно только при равных расстояниях",
+      "D": "это bearing второго участка: $R$ от $Q$, а не от $P$",
+      "E": "это обратное направление: bearing $P$ от $R$"
+    },
+    "difficulty": 2,
+    "image": "img/mtr-09.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-10",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$ABCD$ is a parallelogram with $A(-2,\\,1)$, $B(4,\\,3)$ and $C(7,\\,9)$. What are the coordinates of $D$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-5,\\,-5)$"
+      },
+      {
+        "key": "B",
+        "text": "$(1,\\,7)$"
+      },
+      {
+        "key": "C",
+        "text": "$(2.5,\\,5)$"
+      },
+      {
+        "key": "D",
+        "text": "$(5,\\,10)$"
+      },
+      {
+        "key": "E",
+        "text": "$(13,\\,11)$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "В parallelogram $ABCD$ стороны $AD$ и $BC$ равны и параллельны: $\\overrightarrow{AD}=\\overrightarrow{BC}=\\begin{pmatrix}3\\\\6\\end{pmatrix}$. Тогда $D=(-2+3,\\,1+6)=(1,\\,7)$.",
+    "whyWrong": {
+      "A": "отложили $\\overrightarrow{CB}$ вместо $\\overrightarrow{BC}$: вышел параллелограмм с другим порядком вершин",
+      "C": "это midpoint диагонали $AC$, а не вершина",
+      "D": "сложили координаты $A$ и $C$, но не вычли $B$",
+      "E": "отложили $\\overrightarrow{AB}$ от $C$ не в ту сторону: получился порядок $ABDC$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-11",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$\\mathbf{p}=\\begin{pmatrix}2\\\\5\\end{pmatrix}$ and $\\mathbf{q}=\\begin{pmatrix}k\\\\-1\\end{pmatrix}$. The vector $\\mathbf{p}+2\\mathbf{q}$ is parallel to $\\begin{pmatrix}4\\\\1\\end{pmatrix}$. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-7$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{5}{8}$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$5$"
+      },
+      {
+        "key": "E",
+        "text": "$14$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$\\mathbf{p}+2\\mathbf{q}=\\begin{pmatrix}2+2k\\\\3\\end{pmatrix}$. Параллельные векторы пропорциональны: нижняя координата 3 — это $3\\times 1$, значит верхняя $3\\times 4=12$. $2+2k=12$, $k=5$.",
+    "whyWrong": {
+      "A": "ошибка в знаке: приравняли $2+2k$ к $-12$",
+      "B": "перевернули отношение: верхняя координата должна быть в 4 раза больше нижней, а не меньше",
+      "C": "приравняли верхние координаты $2+2k=4$, забыв множитель 3",
+      "E": "потеряли множитель 2: взяли $\\mathbf{p}+\\mathbf{q}$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-12",
+    "type": "m_trig",
+    "passage": "",
+    "question": "In triangle $ABC$, $AB=8$ cm, angle $A=45^\\circ$ and angle $C=30^\\circ$, as shown. What is the length of $BC$, in centimetres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\sqrt{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{8\\sqrt{6}}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$8\\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$16$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Опускаем высоту $BH$ на $AC$, получаем два прямоугольных треугольника. Из левого: $BH=8\\sin 45^\\circ=4\\sqrt{2}$. Из правого: $BC=\\frac{BH}{\\sin 30^\\circ}=2\\times 4\\sqrt{2}=8\\sqrt{2}$.",
+    "whyWrong": {
+      "A": "это высота $BH$: остановились на полпути",
+      "B": "во втором треугольнике взяли $\\cos 30^\\circ$ вместо $\\sin 30^\\circ$",
+      "D": "взяли $\\sin 60^\\circ$ вместо $\\sin 45^\\circ$ для высоты",
+      "E": "приняли $AB$ за высоту: $8\\div\\sin 30^\\circ$"
+    },
+    "difficulty": 2,
+    "image": "img/mtr-12.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-13",
+    "type": "m_trig",
+    "passage": "",
+    "question": "On a map with scale 1 : 40 000, village P is 9 cm due west of village Q, and village R is 12 cm due north of Q. What is the actual straight-line distance from P to R, in kilometres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.6"
+      },
+      {
+        "key": "B",
+        "text": "1.2"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "8.4"
+      },
+      {
+        "key": "E",
+        "text": "60"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Угол $PQR$ прямой: на карте $PR=\\sqrt{81+144}=15$ см. В реальности $15\\times 40\\,000=600\\,000$ см $=6000$ м $=6$ км.",
+    "whyWrong": {
+      "A": "ошибка в переводе единиц: в 1 км 100 000 см",
+      "B": "вычли расстояния $12-9=3$ см вместо теоремы Пифагора",
+      "D": "сложили $9+12=21$ см: это путь через Q, а не по прямой",
+      "E": "ошибка в переводе единиц: 600 000 см разделили на 10 000"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-14",
+    "type": "m_trig",
+    "passage": "",
+    "question": "What is the area, in square units, of the triangle with vertices $A(1,\\,2)$, $B(7,\\,4)$ and $C(3,\\,8)$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "16"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Описываем прямоугольник от $x=1$ до 7 и от $y=2$ до 8: площадь $6\\times 6=36$. Отрезаем три прямоугольных треугольника: $\\frac{1}{2}\\times 6\\times 2=6$, $\\frac{1}{2}\\times 4\\times 4=8$, $\\frac{1}{2}\\times 2\\times 6=6$. Остаётся $36-20=16$.",
+    "whyWrong": {
+      "B": "взяли половину описанного прямоугольника: здесь это не работает",
+      "C": "это сумма отрезанных треугольников (или $\\frac{1}{2}AB\\times AC$, но угол $A$ не прямой)",
+      "D": "удвоенная площадь: забыли $\\frac{1}{2}$",
+      "E": "это площадь описанного прямоугольника"
+    },
+    "difficulty": 2,
+    "image": "img/mtr-14.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-15",
+    "type": "m_trig",
+    "passage": "",
+    "question": "A right-angled triangle has a hypotenuse of length 12 cm. One of its acute angles is $\\theta$, where $\\sin\\theta=\\frac{2}{3}$. What is the area of the triangle, in cm$^2$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$16$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\sqrt{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$48$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\sqrt{13}$"
+      },
+      {
+        "key": "E",
+        "text": "$32\\sqrt{5}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Opposite $=12\\times\\frac{2}{3}=8$. Второй катет: $\\sqrt{144-64}=\\sqrt{80}=4\\sqrt{5}$. Area: $\\frac{1}{2}\\times 8\\times 4\\sqrt{5}=16\\sqrt{5}$.",
+    "whyWrong": {
+      "A": "второй катет нашли вычитанием $12-8=4$ вместо теоремы Пифагора",
+      "C": "умножили катет на hypotenuse: $\\frac{1}{2}\\times 8\\times 12$",
+      "D": "сложили квадраты вместо вычитания: $\\sqrt{144+64}$",
+      "E": "забыли $\\frac{1}{2}$ в формуле площади"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-16",
+    "type": "m_trig",
+    "passage": "",
+    "question": "In triangle $OAB$, $\\overrightarrow{OA}=\\mathbf{a}$ and $\\overrightarrow{OB}=\\mathbf{b}$. $Q$ is the midpoint of $OA$. $P$ is the point on $AB$ such that $AP:PB=2:1$. Which expression is equal to $\\overrightarrow{QP}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{6}\\mathbf{a}-\\frac{2}{3}\\mathbf{b}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{6}\\mathbf{a}+\\frac{1}{3}\\mathbf{b}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{3}\\mathbf{a}+\\frac{2}{3}\\mathbf{b}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{6}\\mathbf{a}+\\frac{2}{3}\\mathbf{b}$"
+      },
+      {
+        "key": "E",
+        "text": "$-\\frac{1}{6}\\mathbf{a}+\\frac{2}{3}\\mathbf{b}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Идём по пути $Q\\to A\\to P$. $\\overrightarrow{QA}=\\frac{1}{2}\\mathbf{a}$, $\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}$, $\\overrightarrow{AP}=\\frac{2}{3}(\\mathbf{b}-\\mathbf{a})$. Сумма: $\\frac{1}{2}\\mathbf{a}-\\frac{2}{3}\\mathbf{a}+\\frac{2}{3}\\mathbf{b}=-\\frac{1}{6}\\mathbf{a}+\\frac{2}{3}\\mathbf{b}$.",
+    "whyWrong": {
+      "A": "это $\\overrightarrow{PQ}$: направление обратное",
+      "B": "перевернули отношение: взяли $AP=\\frac{1}{3}AB$",
+      "C": "это $\\overrightarrow{OP}$: не вычли $\\overrightarrow{OQ}$",
+      "D": "прибавили $\\overrightarrow{OQ}$ к $\\overrightarrow{OP}$ вместо вычитания"
+    },
+    "difficulty": 3,
+    "image": "img/mtr-16.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-17",
+    "type": "m_trig",
+    "passage": "",
+    "question": "The vectors $\\mathbf{a}$ and $\\mathbf{b}$ are not parallel. $\\overrightarrow{OP}=2\\mathbf{a}-\\mathbf{b}$, $\\overrightarrow{OQ}=5\\mathbf{a}+\\mathbf{b}$ and $\\overrightarrow{OR}=k\\mathbf{a}+5\\mathbf{b}$. The points $P$, $Q$ and $R$ lie on a straight line. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$6$"
+      },
+      {
+        "key": "C",
+        "text": "$7.5$"
+      },
+      {
+        "key": "D",
+        "text": "$8$"
+      },
+      {
+        "key": "E",
+        "text": "$11$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "На одной прямой — значит $\\overrightarrow{PQ}$ и $\\overrightarrow{QR}$ параллельны. $\\overrightarrow{PQ}=3\\mathbf{a}+2\\mathbf{b}$, $\\overrightarrow{QR}=(k-5)\\mathbf{a}+4\\mathbf{b}$. По $\\mathbf{b}$ множитель 2, значит $k-5=6$, $k=11$.",
+    "whyWrong": {
+      "A": "перепутали порядок вычитания: $5-k=6$",
+      "B": "нашли $k-5=6$ и забыли прибавить 5",
+      "C": "сделали параллельными $\\overrightarrow{OR}$ и $\\overrightarrow{PQ}$, но $O$ не лежит на этой прямой",
+      "D": "смешали векторы: верхнюю часть взяли из $\\overrightarrow{PR}$, а $4\\mathbf{b}$ из $\\overrightarrow{QR}$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-18",
+    "type": "m_trig",
+    "passage": "",
+    "question": "$ABCDEFGH$ is a cube with edges of length 4 cm. $M$ is the midpoint of the vertical edge $CG$. What is the cosine of the angle between $AM$ and the base $ABCD$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\sqrt{2}}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\sqrt{6}}{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{2\\sqrt{2}}{3}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Проекция $AM$ на основание — диагональ $AC=4\\sqrt{2}$. $CM=2$, поэтому $AM=\\sqrt{32+4}=6$. Угол $MAC$ в прямоугольном треугольнике: $\\cos=\\frac{AC}{AM}=\\frac{4\\sqrt{2}}{6}=\\frac{2\\sqrt{2}}{3}$.",
+    "whyWrong": {
+      "A": "это $\\sin$ угла: $\\frac{CM}{AM}=\\frac{2}{6}$",
+      "B": "это $\\tan$ угла: $\\frac{CM}{AC}$",
+      "C": "взяли ребро $AB=4$ вместо диагонали $AC$: это угол между $AM$ и $AB$",
+      "D": "взяли вершину $G$ вместо середины $M$"
+    },
+    "difficulty": 3,
+    "image": "img/mtr-18.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-19",
+    "type": "m_trig",
+    "passage": "",
+    "question": "A ship sails due east from $P$ to $Q$, a distance of 12 km. The bearing of a lighthouse $L$ is 060° from $P$ and 315° from $Q$. What is the shortest distance, in kilometres, between the ship and the lighthouse during the journey?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$6(\\sqrt{3}-1)$"
+      },
+      {
+        "key": "B",
+        "text": "$3\\sqrt{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$6$"
+      },
+      {
+        "key": "D",
+        "text": "$18-6\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$6(\\sqrt{3}+1)$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Кратчайшее расстояние — perpendicular $h$ от $L$ к $PQ$. Углы в треугольнике: при $P$ $90^\\circ-60^\\circ=30^\\circ$, при $Q$ $315^\\circ-270^\\circ=45^\\circ$. Части $PQ$ равны $\\frac{h}{\\tan 30^\\circ}=h\\sqrt{3}$ и $\\frac{h}{\\tan 45^\\circ}=h$. $h(\\sqrt{3}+1)=12$, $h=\\frac{12}{\\sqrt{3}+1}=6(\\sqrt{3}-1)$.",
+    "whyWrong": {
+      "B": "решили, что угол $L$ прямой, а он равен $105^\\circ$",
+      "C": "решили, что perpendicular делит $PQ$ пополам: $12\\div 2$ и угол $45^\\circ$",
+      "D": "угол при $P$ взяли $60^\\circ$: bearing отсчитывают от севера, а не от $PQ$",
+      "E": "вычли части $PQ$ вместо сложения: $h(\\sqrt{3}-1)=12$"
+    },
+    "difficulty": 3,
+    "image": "img/mtr-19.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mtr-20",
+    "type": "m_trig",
+    "passage": "",
+    "question": "The points $A(1,\\,4)$ and $B(7,\\,2)$ are the same distance from a point $P$ on the $x$-axis. What is the area of triangle $ABP$, in square units?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$9$"
+      },
+      {
+        "key": "B",
+        "text": "$10$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$20$"
+      },
+      {
+        "key": "E",
+        "text": "$40$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Пусть $P(p,\\,0)$. $AP^2=BP^2$: $(p-1)^2+16=(p-7)^2+4$, отсюда $12p=36$, $p=3$. Gradient $PA$ равен $-2$, gradient $PB$ равен $\\frac{1}{2}$: угол $P$ прямой. $PA=PB=\\sqrt{20}$, area $=\\frac{1}{2}\\times 20=10$.",
+    "whyWrong": {
+      "A": "взяли $P(4,\\,0)$ прямо под midpoint $AB$: эта точка не равноудалена от $A$ и $B$",
+      "C": "перемножили $\\frac{1}{2}AP\\times AB$, но прямой угол при $P$, а не при $A$",
+      "D": "забыли $\\frac{1}{2}$ в формуле площади",
+      "E": "искали $P$ на оси $y$ вместо оси $x$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  }
+]

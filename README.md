@@ -1,8 +1,8 @@
 # nuetlingo
 
-**Ойла** — NUET Critical Thinking.
+**Ойла** — подготовка к NUET: Math и Critical Thinking.
 
-Подготовка к NUET (Critical Thinking) в формате Duolingo: путь из юнитов по типам вопросов, теория перед уроком, мгновенный разбор, повтор ошибок, XP/стрик, пробники с таймером.
+Подготовка к NUET (обе секции) в формате Duolingo: путь из юнитов по типам вопросов, теория перед уроком, мгновенный разбор, повтор ошибок, XP/стрик, пробники с таймером.
 
 ## Запуск
 
@@ -19,6 +19,9 @@ cd app && ~/.bun/bin/bun install && ~/.bun/bin/bun run dev
 - `content/mocks/*.json` — полные прошлые варианты (TSA и др.) для режима пробника; в путь не попадают.
 - `app/public/img/` — таблицы и рисунки к задачам.
 - `materials/` — исходники с Google Drive и OCR (только локально, в git не входит).
+- `scripts/verify_math/*.py` — независимый пересчёт ответов по математике (`uv run --with sympy python scripts/verify_math/<unit>.py`).
+- `scripts/check_keys.py` — сверка ответов CT с официальными ключами (нужна локальная папка `materials/`).
+- `content/private/` — лицензионные варианты Cambridge 9694, только локально, в git не входят.
 - `scripts/validate.py` — проверка банка (запускать после любых правок контента).
 - `scripts/ocr` — OCR скриншотов через macOS Vision (`scripts/ocr <папка> <out.json>`).
 

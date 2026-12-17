@@ -36,7 +36,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.55.41.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q5"
   },
   {
     "id": "as-02",
@@ -75,7 +76,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.56.01.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q40"
   },
   {
     "id": "as-03",
@@ -114,7 +116,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.56.47.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q14"
   },
   {
     "id": "as-04",
@@ -153,7 +156,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.57.03.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q26"
   },
   {
     "id": "as-05",
@@ -192,7 +196,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.57.40.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q38"
   },
   {
     "id": "as-06",
@@ -231,7 +236,8 @@
     },
     "difficulty": 3,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.20.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q20"
   },
   {
     "id": "as-07",
@@ -270,7 +276,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.26.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q30"
   },
   {
     "id": "as-08",
@@ -309,7 +316,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.39.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q4"
   },
   {
     "id": "as-09",
@@ -348,7 +356,8 @@
     },
     "difficulty": 3,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.58.50.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q18"
   },
   {
     "id": "as-10",
@@ -387,7 +396,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.06.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q7"
   },
   {
     "id": "as-11",
@@ -426,7 +436,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.14.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q10"
   },
   {
     "id": "as-12",
@@ -465,7 +476,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.33.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q9"
   },
   {
     "id": "as-13",
@@ -499,7 +511,8 @@
     },
     "difficulty": 3,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.52.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q13"
   },
   {
     "id": "as-14",
@@ -533,7 +546,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 16.59.58.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q28"
   },
   {
     "id": "as-15",
@@ -572,7 +586,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.18.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q12"
   },
   {
     "id": "as-16",
@@ -611,7 +626,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.24.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q16"
   },
   {
     "id": "as-17",
@@ -660,7 +676,8 @@
     },
     "difficulty": 3,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.00.52.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q28"
   },
   {
     "id": "as-18",
@@ -699,7 +716,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.07.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2018 Q20"
   },
   {
     "id": "as-19",
@@ -733,7 +751,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.29.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2019 Q17"
   },
   {
     "id": "as-20",
@@ -772,7 +791,8 @@
     },
     "difficulty": 2,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.01.53.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2019 Q10"
   },
   {
     "id": "as-21",
@@ -811,7 +831,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.13.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q16"
   },
   {
     "id": "as-22",
@@ -850,7 +871,8 @@
     },
     "difficulty": 3,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.19.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2017 Q40"
   },
   {
     "id": "as-23",
@@ -889,7 +911,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.36.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q16"
   },
   {
     "id": "as-24",
@@ -928,7 +951,8 @@
     },
     "difficulty": 1,
     "source": "assumption exer/Снимок экрана 2025-11-21 в 17.02.42.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q40"
   },
   {
     "id": "as-25",
@@ -967,6 +991,7 @@
     },
     "difficulty": 1,
     "source": "drawing ex/Снимок экрана 2025-11-03 в 18.12.07.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2012 Q20"
   }
 ]

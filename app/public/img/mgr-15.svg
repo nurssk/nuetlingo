@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Cubic curve crossing the x-axis at -2, touching it at 1, crossing the y-axis at 2">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="360" height="260" fill="#fff"/>
+<line x1="30.0" y1="155.6" x2="330.0" y2="155.6" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="184.8" y1="245.0" x2="184.8" y2="15.0" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="333.0" y="173.6" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="172.8" y="23.0" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="175.8" y="171.6" text-anchor="middle" font-size="15" font-style="italic" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">O</text>
+<polyline points="73.5,239.0 75.3,227.2 77.1,215.9 78.9,205.0 80.6,194.5 82.4,184.5 84.2,174.9 86.0,165.8 87.7,157.1 89.5,148.8 91.3,140.9 93.1,133.4 94.8,126.3 96.6,119.6 98.4,113.2 100.2,107.2 101.9,101.6 103.7,96.4 105.5,91.4 107.3,86.9 109.0,82.6 110.8,78.7 112.6,75.1 114.4,71.8 116.1,68.8 117.9,66.0 119.7,63.6 121.5,61.5 123.2,59.6 125.0,58.0 126.8,56.6 128.5,55.5 130.3,54.6 132.1,54.0 133.9,53.6 135.6,53.4 137.4,53.4 139.2,53.6 141.0,54.0 142.7,54.6 144.5,55.3 146.3,56.3 148.1,57.4 149.8,58.7 151.6,60.1 153.4,61.6 155.2,63.3 156.9,65.1 158.7,67.1 160.5,69.1 162.3,71.3 164.0,73.5 165.8,75.8 167.6,78.3 169.4,80.7 171.1,83.3 172.9,85.9 174.7,88.6 176.5,91.3 178.2,94.0 180.0,96.8 181.8,99.6 183.5,102.4 185.3,105.2 187.1,108.0 188.9,110.8 190.6,113.6 192.4,116.4 194.2,119.1 196.0,121.8 197.7,124.4 199.5,127.0 201.3,129.5 203.1,132.0 204.8,134.3 206.6,136.6 208.4,138.8 210.2,140.9 211.9,142.9 213.7,144.8 215.5,146.5 217.3,148.1 219.0,149.6 220.8,150.9 222.6,152.1 224.4,153.1 226.1,154.0 227.9,154.7 229.7,155.2 231.5,155.5 233.2,155.6 235.0,155.5 236.8,155.1 238.5,154.6 240.3,153.8 242.1,152.8 243.9,151.6 245.6,150.1 247.4,148.3 249.2,146.3 251.0,144.0 252.7,141.4 254.5,138.5 256.3,135.4 258.1,131.9 259.8,128.1 261.6,124.0 263.4,119.6 265.2,114.8 266.9,109.7 268.7,104.2 270.5,98.4 272.3,92.3 274.0,85.7 275.8,78.8 277.6,71.4 279.4,63.7 281.1,55.6 282.9,47.1 284.7,38.1 286.5,28.8" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="88.1" cy="155.6" r="3.5" fill="#000"/>
+<circle cx="233.2" cy="155.6" r="3.5" fill="#000"/>
+<circle cx="184.8" cy="104.4" r="3.5" fill="#000"/>
+<text x="74.1" y="148.6" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−2</text>
+<text x="233.2" y="174.6" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="193.8" y="101.4" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+</svg>

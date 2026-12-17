@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { markTheory } from './store'
 import type { Unit } from './types'
-import { ProgressBar, Rich } from './ui'
+import { Line, ProgressBar, Rich } from './ui'
 
 /** "Как решать" — the tutor's slides as swipeable cards before the first lesson of a unit. */
 export function Theory({ unit, onExit, onStart }: { unit: Unit; onExit: () => void; onStart: () => void }) {
@@ -29,8 +29,8 @@ export function Theory({ unit, onExit, onStart }: { unit: Unit; onExit: () => vo
           Как решать · {unit.subtitle} · {i + 1}/{cards.length}
         </div>
         <div className="theory-card" style={{ borderColor: unit.color }}>
-          <h2>{cards[i].heading}</h2>
-          <Rich text={cards[i].body} />
+          <h2><Line text={cards[i].heading} math={unit.subject === 'math'} /></h2>
+          <Rich text={cards[i].body} math={unit.subject === 'math'} />
         </div>
       </div>
       <footer className="sheet">

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "mra-01",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "Aida, Bek and Dana share some money in the ratio 2 : 3 : 7. Dana receives 4500 tenge more than Aida. How much does Bek receive?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1800 tenge"
+      },
+      {
+        "key": "B",
+        "text": "2700 tenge"
+      },
+      {
+        "key": "C",
+        "text": "4500 tenge"
+      },
+      {
+        "key": "D",
+        "text": "6300 tenge"
+      },
+      {
+        "key": "E",
+        "text": "10 800 tenge"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Разница между Dana и Aida составляет $7-2 = 5$ частей. Одна часть: $4500 \\div 5 = 900$ tenge. Bek получает 3 части: 2700 tenge.",
+    "whyWrong": {
+      "A": "это доля Aida (2 части)",
+      "C": "это разница между Dana и Aida, а не доля Bek",
+      "D": "это доля Dana (7 частей)",
+      "E": "это вся сумма (12 частей)"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-02",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "A map has a scale of 1 : 25 000. A path on the map is 14 cm long. What is the real length of the path, in kilometres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.35"
+      },
+      {
+        "key": "B",
+        "text": "3.5"
+      },
+      {
+        "key": "C",
+        "text": "5.6"
+      },
+      {
+        "key": "D",
+        "text": "35"
+      },
+      {
+        "key": "E",
+        "text": "350"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1 cm на карте это 25 000 cm, то есть 250 m или 0.25 km. Тогда 14 cm это $14 \\times 0.25 = 3.5$ km.",
+    "whyWrong": {
+      "A": "ошибка в 10 раз при переводе сантиметров в километры",
+      "C": "разделили 14 на 2.5 вместо умножения",
+      "D": "ошибка в 10 раз: в 1 km 100 000 cm, а не 10 000",
+      "E": "ошибка в 100 раз: перевели сантиметры в километры делением на 1000"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-03",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "After a 15% discount, a jacket costs 10 200 tenge. What was the price before the discount?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1530 tenge"
+      },
+      {
+        "key": "B",
+        "text": "8670 tenge"
+      },
+      {
+        "key": "C",
+        "text": "10 215 tenge"
+      },
+      {
+        "key": "D",
+        "text": "11 730 tenge"
+      },
+      {
+        "key": "E",
+        "text": "12 000 tenge"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Новая цена составляет 85% от старой: $0.85 \\times x = 10200$. Отсюда $x = \\frac{10200}{0.85} = 12000$. Проверка: 15% от 12 000 это 1800, и $12000 - 1800 = 10200$.",
+    "whyWrong": {
+      "A": "это 15% от новой цены",
+      "B": "сняли ещё 15% с уже сниженной цены",
+      "C": "прибавили 15 tenge, а не проценты",
+      "D": "прибавили 15% от новой цены, а скидка считалась от старой"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-04",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "200 g of a 5% salt solution is mixed with 300 g of a 15% salt solution. What is the percentage of salt in the mixture?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9%"
+      },
+      {
+        "key": "B",
+        "text": "10%"
+      },
+      {
+        "key": "C",
+        "text": "11%"
+      },
+      {
+        "key": "D",
+        "text": "20%"
+      },
+      {
+        "key": "E",
+        "text": "55%"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Считаем соль: $0.05 \\times 200 = 10$ g и $0.15 \\times 300 = 45$ g, вместе 55 g. Масса смеси 500 g. Доля соли: $\\frac{55}{500} = 11$%.",
+    "whyWrong": {
+      "A": "перепутали массы: 5% умножили на 300, а 15% на 200",
+      "B": "взяли среднее процентов, хотя массы разные",
+      "D": "сложили проценты",
+      "E": "это масса соли в граммах (55 g), а не процент"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-05",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "Eight identical pumps, working together, empty a pool in 15 hours. How many hours would five of these pumps take to empty the same pool?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9.375"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "24"
+      },
+      {
+        "key": "D",
+        "text": "40"
+      },
+      {
+        "key": "E",
+        "text": "120"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Объём работы постоянный: $8 \\times 15 = 120$ насосо-часов. Это обратная пропорция. Пять насосов справятся за $120 \\div 5 = 24$ часа.",
+    "whyWrong": {
+      "A": "посчитали как прямую пропорцию: меньше насосов не могут работать быстрее",
+      "B": "прибавили 3 часа за 3 недостающих насоса",
+      "D": "разделили 120 на 3 недостающих насоса, а не на 5 работающих",
+      "E": "это время для одного насоса"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-06",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "£800 is invested at a simple interest rate of 4.5% per year. After how many years is the total value of the investment £1016?",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "27"
+      },
+      {
+        "key": "C",
+        "text": "28"
+      },
+      {
+        "key": "D",
+        "text": "36"
+      },
+      {
+        "key": "E",
+        "text": "48"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Простые проценты каждый год одинаковы: 4.5% от 800 это £36. Весь прирост: $1016 - 800 = 216$. Число лет: $216 \\div 36 = 6$.",
+    "whyWrong": {
+      "B": "разделили 216 на 8, то есть на 1% в год вместо 4.5%",
+      "C": "разделили на годовой процент всю сумму 1016, а не только прирост",
+      "D": "это годовой процент в фунтах, а не число лет",
+      "E": "разделили 216 на 4.5, перепутав проценты и фунты"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-07",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "The number of users of an app increases by 20% each year for two years, and then decreases by 25% each year for the next two years. What is the overall percentage change over the four years?",
+    "options": [
+      {
+        "key": "A",
+        "text": "a decrease of 19%"
+      },
+      {
+        "key": "B",
+        "text": "a decrease of 10%"
+      },
+      {
+        "key": "C",
+        "text": "an increase of 0.25%"
+      },
+      {
+        "key": "D",
+        "text": "an increase of 8%"
+      },
+      {
+        "key": "E",
+        "text": "an increase of 44%"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Перемножаем коэффициенты: $1.2^2 \\times 0.75^2 = (1.2 \\times 0.75)^2 = 0.9^2 = 0.81$. Осталось 81% от начального числа, то есть спад 19%. Группировка $1.2 \\times 0.75 = 0.9$ экономит время.",
+    "whyWrong": {
+      "B": "сложили проценты: $20+20-25-25$",
+      "C": "вычли общий спад 43.75% из общего роста 44%: у них разные базы",
+      "D": "учли только один год спада",
+      "E": "учли только первые два года"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-08",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "In alloy X the ratio of copper to zinc by mass is 3 : 2. In alloy Y the ratio of copper to zinc by mass is 1 : 4. 20 kg of X is melted together with 30 kg of Y. What is the ratio of copper to zinc in the new alloy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9 : 25"
+      },
+      {
+        "key": "B",
+        "text": "9 : 16"
+      },
+      {
+        "key": "C",
+        "text": "2 : 3"
+      },
+      {
+        "key": "D",
+        "text": "11 : 14"
+      },
+      {
+        "key": "E",
+        "text": "16 : 9"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Медь в X: $\\frac{3}{5} \\times 20 = 12$ kg, в Y: $\\frac{1}{5} \\times 30 = 6$ kg, всего 18 kg. Цинка $50 - 18 = 32$ kg. Отношение $18 : 32 = 9 : 16$.",
+    "whyWrong": {
+      "A": "это отношение меди ко всей массе, а не к цинку",
+      "C": "сложили части 3+1 и 2+4, не учитывая массы сплавов",
+      "D": "перепутали массы: взяли 30 kg X и 20 kg Y",
+      "E": "это отношение цинка к меди"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-09",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "The value of a machine decreases by the same percentage every year. After 2 years it is worth 64% of its original value. After 3 years it is worth £25 600. What was its original value?",
+    "options": [
+      {
+        "key": "A",
+        "text": "£40 000"
+      },
+      {
+        "key": "B",
+        "text": "£50 000"
+      },
+      {
+        "key": "C",
+        "text": "£62 500"
+      },
+      {
+        "key": "D",
+        "text": "£64 000"
+      },
+      {
+        "key": "E",
+        "text": "£80 000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Коэффициент за год: $k^2 = 0.64$, значит $k = 0.8$. После трёх лет остаётся $0.8^3 = 0.512$ начальной цены. Тогда начальная цена $\\frac{25600}{0.512} = 50000$. Без калькулятора: $25600 \\div 0.8 = 32000$, $32000 \\div 0.64 = 50000$.",
+    "whyWrong": {
+      "A": "64% это доля после двух лет, а £25 600 это цена после трёх",
+      "C": "взяли четыре года вместо трёх",
+      "D": "вычли $3 \\times 20$% от начальной цены, будто спад линейный",
+      "E": "решили, что за третий год цена упала вдвое"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-10",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "$y$ is directly proportional to $x^{\\frac{3}{2}}$, where $x > 0$. When $x = 9$, $y = 54$. What is the value of $x$ when $y = 16$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{8}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{16}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "64"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$y = kx^{\\frac{3}{2}}$. При $x = 9$: $9^{\\frac{3}{2}} = 27$, значит $k = 2$. Теперь $2x^{\\frac{3}{2}} = 16$, $x^{\\frac{3}{2}} = 8$. Возводим в степень $\\frac{2}{3}$: $x = 8^{\\frac{2}{3}} = 4$.",
+    "whyWrong": {
+      "A": "посчитали как обычную прямую пропорцию $y = 6x$",
+      "C": "умножили 8 на $\\frac{2}{3}$ вместо возведения в степень",
+      "D": "умножили 8 на $\\frac{3}{2}$ вместо возведения в обратную степень",
+      "E": "возвели 8 в квадрат, но не извлекли кубический корень"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-11",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "$P$ is inversely proportional to the square root of $Q$, where $Q > 0$. $Q$ is increased by 56.25%. What is the percentage change in $P$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "a decrease of 56.25%"
+      },
+      {
+        "key": "B",
+        "text": "a decrease of 36%"
+      },
+      {
+        "key": "C",
+        "text": "a decrease of 28.125%"
+      },
+      {
+        "key": "D",
+        "text": "a decrease of 25%"
+      },
+      {
+        "key": "E",
+        "text": "a decrease of 20%"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$Q$ умножается на $1.5625 = \\frac{25}{16}$. Корень умножается на $\\frac{5}{4}$. $P$ стоит в обратной зависимости, поэтому умножается на $\\frac{4}{5} = 0.8$. Это уменьшение на 20%.",
+    "whyWrong": {
+      "A": "решили, что обратная пропорция просто меняет знак процента",
+      "B": "забыли про корень: $\\frac{1}{1.5625} = 0.64$",
+      "C": "поделили процент пополам из-за корня",
+      "D": "нашли коэффициент 1.25, но вычли 25% вместо деления на 1.25"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-12",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "In a library the ratio of novels to textbooks is 3 : 4, and the ratio of textbooks to magazines is 6 : 5. There are 30 more textbooks than magazines. What is the total number of novels, textbooks and magazines?",
+    "options": [
+      {
+        "key": "A",
+        "text": "108"
+      },
+      {
+        "key": "B",
+        "text": "180"
+      },
+      {
+        "key": "C",
+        "text": "285"
+      },
+      {
+        "key": "D",
+        "text": "330"
+      },
+      {
+        "key": "E",
+        "text": "465"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Приводим textbooks к общему числу частей, LCM(4, 6) = 12: $3 : 4 = 9 : 12$ и $6 : 5 = 12 : 10$. Получаем $9 : 12 : 10$. Разница $12-10 = 2$ части это 30, одна часть 15. Всего $31 \\times 15 = 465$.",
+    "whyWrong": {
+      "A": "сложили части textbooks (4+6) вместо приведения к общему числу: 3 : 10 : 5",
+      "B": "это только textbooks",
+      "C": "забыли прибавить textbooks",
+      "D": "забыли прибавить novels"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-13",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "$\\frac{3}{5}$ of $p$ is equal to 75% of $q$, and $q$ is 40% less than $r$. What is $p$ as a percentage of $r$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "27%"
+      },
+      {
+        "key": "B",
+        "text": "48%"
+      },
+      {
+        "key": "C",
+        "text": "50%"
+      },
+      {
+        "key": "D",
+        "text": "75%"
+      },
+      {
+        "key": "E",
+        "text": "125%"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$0.6p = 0.75q$, значит $p = \\frac{0.75}{0.6}q = 1.25q$. «40% less» означает $q = 0.6r$. Тогда $p = 1.25 \\times 0.6r = 0.75r$, то есть 75%.",
+    "whyWrong": {
+      "A": "перемножили все доли: $0.6 \\times 0.75 \\times 0.6$",
+      "B": "перевернули первую связь: взяли $p = 0.8q$",
+      "C": "«на 40% меньше» приняли за 40%: $q = 0.4r$",
+      "E": "это $p$ в процентах от $q$, а не от $r$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-14",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "A lake has an area of 6 km². What is the area of the lake, in cm², on a map with a scale of 1 : 50 000?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.5"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "24"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1 cm на карте это 50 000 cm = 0.5 km. Значит, 1 cm² это $0.5^2 = 0.25$ km². Площадь на карте: $6 \\div 0.25 = 24$ cm². Для площади масштаб всегда возводим в квадрат.",
+    "whyWrong": {
+      "A": "умножили на 0.25 вместо деления",
+      "B": "умножили на 0.5: и не то действие, и линейный масштаб",
+      "C": "решили, что 1 cm на карте это 1 km",
+      "D": "использовали линейный масштаб 0.5 km, не возведя его в квадрат"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-15",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "$z$ is directly proportional to the square of $x$ and inversely proportional to $y$. All the quantities are positive. $x$ is doubled and $y$ is increased by 60%. What is the percentage increase in $z$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "25%"
+      },
+      {
+        "key": "B",
+        "text": "140%"
+      },
+      {
+        "key": "C",
+        "text": "150%"
+      },
+      {
+        "key": "D",
+        "text": "250%"
+      },
+      {
+        "key": "E",
+        "text": "540%"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$z = \\frac{kx^2}{y}$. Числитель вырастает в $2^2 = 4$ раза, знаменатель в 1.6 раза. $z$ умножается на $\\frac{4}{1.6} = 2.5$. Стало 250% от старого значения, то есть увеличение на 150%.",
+    "whyWrong": {
+      "A": "забыли возвести 2 в квадрат: $2 \\div 1.6 = 1.25$",
+      "B": "вычли проценты: 300% минус 160%",
+      "D": "это новое значение в процентах от старого, а не увеличение",
+      "E": "умножили на 1.6 вместо деления"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-16",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "Money is invested in an account that pays compound interest at a fixed annual rate. The interest is £60 for the first year and £63 for the second year. No money is added or taken out. What is the total value of the investment at the end of the second year?",
+    "options": [
+      {
+        "key": "A",
+        "text": "£1200"
+      },
+      {
+        "key": "B",
+        "text": "£1260"
+      },
+      {
+        "key": "C",
+        "text": "£1320"
+      },
+      {
+        "key": "D",
+        "text": "£1323"
+      },
+      {
+        "key": "E",
+        "text": "£2123"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Лишние £3 во второй год это процент на £60, начисленные в первый год. Ставка: $\\frac{3}{60} = 5$%. Значит, 5% вклада это £60, вклад равен £1200. В конце второго года: $1200 + 60 + 63 = 1323$.",
+    "whyWrong": {
+      "A": "это начальный вклад",
+      "B": "это сумма после первого года",
+      "C": "считали простые проценты: по £60 в каждый год",
+      "E": "решили, что лишние £3 означают ставку 3%"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-17",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "Fresh apricots are 84% water by mass. They are dried until the dried apricots are 20% water by mass. Only water is lost. By what percentage does the mass of the apricots decrease?",
+    "options": [
+      {
+        "key": "A",
+        "text": "16%"
+      },
+      {
+        "key": "B",
+        "text": "20%"
+      },
+      {
+        "key": "C",
+        "text": "64%"
+      },
+      {
+        "key": "D",
+        "text": "67.2%"
+      },
+      {
+        "key": "E",
+        "text": "80%"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Сухое вещество не меняется. Возьмём 100 kg свежих: в них 16 kg сухого вещества. После сушки эти 16 kg составляют 80% массы, значит, новая масса $16 \\div 0.8 = 20$ kg. Масса упала со 100 до 20, то есть на 80%.",
+    "whyWrong": {
+      "A": "это доля сухого вещества в свежих абрикосах",
+      "B": "это оставшаяся масса в процентах от исходной, а не потеря",
+      "C": "вычли проценты, но они взяты от разных масс",
+      "D": "взяли 80% от 84%, считая, что осталось 20% всей воды"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-18",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "The ratio of boys to girls in a club is 5 : 4. Then 10 boys leave and 8 girls join, and the ratio of boys to girls becomes 3 : 4. How many members did the club have at the start?",
+    "options": [
+      {
+        "key": "A",
+        "text": "32"
+      },
+      {
+        "key": "B",
+        "text": "40"
+      },
+      {
+        "key": "C",
+        "text": "70"
+      },
+      {
+        "key": "D",
+        "text": "72"
+      },
+      {
+        "key": "E",
+        "text": "74"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Пусть было $5k$ мальчиков и $4k$ девочек. Тогда $\\frac{5k-10}{4k+8} = \\frac{3}{4}$, откуда $20k - 40 = 12k + 24$ и $k = 8$. В начале $9k = 72$. Проверка: 30 мальчиков и 40 девочек, это $3 : 4$.",
+    "whyWrong": {
+      "A": "это только девочки в начале",
+      "B": "это только мальчики в начале",
+      "C": "это число участников после изменений",
+      "E": "перепутали знаки: к 72 прибавили 10 и вычли 8"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-19",
+    "type": "m_ratio",
+    "passage": "$a$, $b$ and $c$ are positive numbers. $a$ is $x$% greater than $b$, and $b$ is $x$% less than $c$, where $0 < x < 50$.\n\nI. $a < c$\n\nII. $b$ is $x$% less than $a$.\n\nIII. If $c$ stays the same and $x$ is doubled, then $c - a$ is doubled.",
+    "question": "Which of the following statements must be true?",
+    "options": [
+      {
+        "key": "A",
+        "text": "I only"
+      },
+      {
+        "key": "B",
+        "text": "II only"
+      },
+      {
+        "key": "C",
+        "text": "III only"
+      },
+      {
+        "key": "D",
+        "text": "I and II only"
+      },
+      {
+        "key": "E",
+        "text": "I and III only"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Пусть $t = \\frac{x}{100}$. Тогда $a = (1+t)b = (1+t)(1-t)c = (1-t^2)c$. I: множитель меньше 1, значит $a < c$. Верно. II: $b = \\frac{a}{1+t}$, при $x = 25$ это на 20% меньше, а не на 25%. Неверно. III: $c - a = t^2c$, при удвоении $x$ разность растёт в 4 раза. Неверно.",
+    "whyWrong": {
+      "B": "процент берётся от разных баз: при $x = 25$ число $b$ меньше $a$ на 20%",
+      "C": "разность $c-a$ зависит от $x^2$, поэтому вырастет в 4 раза",
+      "D": "II неверно: $x$% от $a$ больше, чем $x$% от $b$",
+      "E": "III неверно: $c-a$ вырастет в 4 раза, а не в 2"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mra-20",
+    "type": "m_ratio",
+    "passage": "",
+    "question": "A barrel is full of pure juice. One quarter of the contents is removed and replaced with the same volume of water, and the liquid is mixed well. This is done three times in total. What is the final ratio of juice to water?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 : 3"
+      },
+      {
+        "key": "B",
+        "text": "27 : 64"
+      },
+      {
+        "key": "C",
+        "text": "27 : 37"
+      },
+      {
+        "key": "D",
+        "text": "9 : 7"
+      },
+      {
+        "key": "E",
+        "text": "37 : 27"
+      }
+    ],
+    "answer": "C",
+    "explanation": "За каждый шаг остаётся $\\frac{3}{4}$ имеющегося сока. После трёх шагов сока $(\\frac{3}{4})^3 = \\frac{27}{64}$ объёма. Воды $1 - \\frac{27}{64} = \\frac{37}{64}$. Отношение сока к воде $27 : 37$.",
+    "whyWrong": {
+      "A": "считали, что каждый раз уходит четверть начального сока: осталась бы 1 часть из 4",
+      "B": "это отношение сока ко всему объёму, а не к воде",
+      "D": "сделали только два шага",
+      "E": "это отношение воды к соку"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  }
+]

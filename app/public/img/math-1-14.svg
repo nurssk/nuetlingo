@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<line x1="24.0" y1="170.0" x2="336.0" y2="170.0" stroke="#000" stroke-width="1.2"/>
+<line x1="117.6" y1="211.5" x2="117.6" y2="48.5" stroke="#000" stroke-width="1.2"/>
+<polyline points="329.0,174.2 336.0,170.0 329.0,165.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="121.8,55.5 117.6,48.5 113.4,55.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M58.3 243.6 L60.3 237.7 L62.4 231.8 L64.4 226.1 L66.4 220.4 L68.5 214.8 L70.5 209.4 L72.5 204.0 L74.5 198.8 L76.6 193.6 L78.6 188.5 L80.6 183.6 L82.7 178.7 L84.7 174.0 L86.7 169.3 L88.7 164.7 L90.8 160.3 L92.8 155.9 L94.8 151.7 L96.9 147.5 L98.9 143.5 L100.9 139.5 L102.9 135.6 L105.0 131.9 L107.0 128.2 L109.0 124.7 L111.0 121.2 L113.1 117.9 L115.1 114.6 L117.1 111.4 L119.2 108.4 L121.2 105.4 L123.2 102.6 L125.2 99.8 L127.3 97.2 L129.3 94.6 L131.3 92.2 L133.4 89.8 L135.4 87.6 L137.4 85.4 L139.4 83.3 L141.5 81.4 L143.5 79.5 L145.5 77.8 L147.6 76.1 L149.6 74.6 L151.6 73.1 L153.6 71.8 L155.7 70.5 L157.7 69.4 L159.7 68.3 L161.7 67.4 L163.8 66.5 L165.8 65.8 L167.8 65.1 L169.9 64.6 L171.9 64.1 L173.9 63.8 L175.9 63.5 L178.0 63.4 L180.0 63.3 L182.0 63.4 L184.1 63.5 L186.1 63.8 L188.1 64.1 L190.1 64.6 L192.2 65.1 L194.2 65.8 L196.2 66.5 L198.3 67.4 L200.3 68.3 L202.3 69.4 L204.3 70.5 L206.4 71.8 L208.4 73.1 L210.4 74.6 L212.4 76.1 L214.5 77.8 L216.5 79.5 L218.5 81.4 L220.6 83.3 L222.6 85.4 L224.6 87.6 L226.6 89.8 L228.7 92.2 L230.7 94.6 L232.7 97.2 L234.8 99.8 L236.8 102.6 L238.8 105.4 L240.8 108.4 L242.9 111.4 L244.9 114.6 L246.9 117.9 L249.0 121.2 L251.0 124.7 L253.0 128.2 L255.0 131.9 L257.1 135.6 L259.1 139.5 L261.1 143.5 L263.1 147.5 L265.2 151.7 L267.2 155.9 L269.2 160.3 L271.3 164.7 L273.3 169.3 L275.3 174.0 L277.3 178.7 L279.4 183.6 L281.4 188.5 L283.4 193.6 L285.5 198.8 L287.5 204.0 L289.5 209.4 L291.5 214.8 L293.6 220.4 L295.6 226.1 L297.6 231.8 L299.7 237.7 L301.7 243.6" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="332.0" y="189.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">x</text>
+<text x="105.6" y="58.1" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">y</text>
+<text x="69.4" y="164.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">−1</text>
+<text x="287.6" y="164.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">5</text>
+<text x="100.6" y="107.3" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">10</text>
+<text x="106.6" y="188.6" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">O</text>
+</svg>

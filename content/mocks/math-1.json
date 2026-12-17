@@ -1,0 +1,1201 @@
+{
+  "id": "math-1",
+  "title": "Math · Вариант 1",
+  "source": "original",
+  "minutes": 60,
+  "items": [
+    {
+      "id": "math-1-01",
+      "type": "m_number",
+      "passage": "",
+      "question": "What is the value of $\\frac{0.6\\times 0.35}{0.007}$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.3"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "30"
+        },
+        {
+          "key": "D",
+          "text": "300"
+        },
+        {
+          "key": "E",
+          "text": "3000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Числитель: $6\\times35=210$, а знаков после запятой всего три, поэтому $0.6\\times0.35=0.210=0.21$. Умножаем числитель и знаменатель на 1000: $\\frac{0.21}{0.007}=\\frac{210}{7}=30$.",
+      "whyWrong": {
+        "A": "запятая сдвинута на два знака лишних: $0.21\\div0.007$ — это $210\\div7$, а не $2.1\\div7$",
+        "B": "ошибка в произведении: $0.6\\times0.35=0.21$, а не $0.021$",
+        "D": "ошибка в произведении: взято $0.6\\times0.35=2.1$ вместо $0.21$",
+        "E": "запятая сдвинута на два знака не в ту сторону: получено $21000\\div7$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-02",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "Some money is shared between Aida, Baur and Dana in the ratio $3:4:8$. Dana receives 2000 tenge more than Aida. How much money is shared altogether?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1600 tenge"
+        },
+        {
+          "key": "B",
+          "text": "3200 tenge"
+        },
+        {
+          "key": "C",
+          "text": "3750 tenge"
+        },
+        {
+          "key": "D",
+          "text": "6000 tenge"
+        },
+        {
+          "key": "E",
+          "text": "7500 tenge"
+        },
+        {
+          "key": "F",
+          "text": "10000 tenge"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Разность Dana и Aida: $8-3=5$ частей, это 2000 tenge, значит одна часть равна $2000\\div5=400$. Всего частей $3+4+8=15$, поэтому вся сумма $15\\times400=6000$ tenge.",
+      "whyWrong": {
+        "A": "это доля одного Baur (4 части), а не вся сумма",
+        "B": "это доля одной Dana (8 частей), а не вся сумма",
+        "C": "2000 приняты за всю долю Dana (8 частей), хотя это разность долей",
+        "E": "взята разность Dana и Baur ($8-4=4$ части) вместо Dana и Aida",
+        "F": "2000 приняты за долю Aida (3 части), хотя это разность долей"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-03",
+      "type": "m_angles",
+      "passage": "",
+      "question": "In the diagram, $AB$ is parallel to $CD$. Angle $ABE=(2x+5)^\\circ$, angle $CDE=(3x-10)^\\circ$ and angle $BED=85^\\circ$. What is the value of $x$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "14"
+        },
+        {
+          "key": "B",
+          "text": "18"
+        },
+        {
+          "key": "C",
+          "text": "20"
+        },
+        {
+          "key": "D",
+          "text": "37"
+        },
+        {
+          "key": "E",
+          "text": "56"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Проведём через $E$ прямую, параллельную $AB$ и $CD$. Она делит угол $BED$ на две части, равные углам $ABE$ и $CDE$ (накрест лежащие, alternate angles). Значит $(2x+5)+(3x-10)=85$, то есть $5x-5=85$, $5x=90$, $x=18$. Проверка: $41^\\circ+44^\\circ=85^\\circ$.",
+      "whyWrong": {
+        "A": "ошибка знака: взято $5x+15=85$ вместо $5x-5=85$",
+        "C": "углы $ABE$ и $CDE$ приравнены к $180^\\circ-85^\\circ=95^\\circ$, а их сумма равна самому углу $BED$",
+        "D": "два данных угла приняты за односторонние: $5x-5=180$, но между параллельными есть излом в точке $E$",
+        "E": "сумма трёх углов взята равной $360^\\circ$; так было бы для угла $BED$ с другой стороны (reflex)"
+      },
+      "difficulty": 1,
+      "image": "img/math-1-03.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-04",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "What is the value of $p^2q-pq^2-(q-p)$ when $p=-3$ and $q=2$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-35$"
+        },
+        {
+          "key": "B",
+          "text": "$-11$"
+        },
+        {
+          "key": "C",
+          "text": "$1$"
+        },
+        {
+          "key": "D",
+          "text": "$19$"
+        },
+        {
+          "key": "E",
+          "text": "$25$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Подставляем со скобками: $p^2q=9\\times2=18$; $pq^2=(-3)\\times4=-12$, поэтому $-pq^2=+12$; $q-p=2-(-3)=5$. Итого $18+12-5=25$.",
+      "whyWrong": {
+        "A": "две ошибки знака сразу: взято $(-3)^2=-9$ и $-pq^2=-12$",
+        "B": "взято $(-3)^2=-9$; квадрат отрицательного числа положителен",
+        "C": "потерян минус у $p$ во втором члене: $-pq^2=-(-3)\\times4=+12$, а не $-12$",
+        "D": "взято $(-3)^2=6$: число умножено на 2 вместо возведения в квадрат"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-05",
+      "type": "m_equations",
+      "passage": "",
+      "question": "What is the solution of the equation $\\frac{3x+1}{4}-\\frac{x-2}{3}=3$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x=-\\frac85$"
+        },
+        {
+          "key": "B",
+          "text": "$x=0$"
+        },
+        {
+          "key": "C",
+          "text": "$x=5$"
+        },
+        {
+          "key": "D",
+          "text": "$x=\\frac{41}{5}$"
+        },
+        {
+          "key": "E",
+          "text": "$x=\\frac{33}{2}$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Умножаем всё на 12: $3(3x+1)-4(x-2)=36$. Раскрываем: $9x+3-4x+8=36$, то есть $5x+11=36$, $5x=25$, $x=5$. Проверка: $\\frac{16}{4}-\\frac33=4-1=3$.",
+      "whyWrong": {
+        "A": "правая часть не умножена на 12: общий знаменатель применили только слева",
+        "B": "знаменатели просто отброшены: решено $(3x+1)-(x-2)=3$",
+        "D": "минус не распространён на вторую скобку: взято $-4x-8$ вместо $-4x+8$",
+        "E": "12 умножено только на правую часть: решено $(3x+1)-(x-2)=36$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-06",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "A straight line passes through the points $(-2,\\,7)$ and $(4,\\,-5)$. What is the $x$-coordinate of the point where the line crosses the $x$-axis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac32$"
+        },
+        {
+          "key": "B",
+          "text": "$3$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{11}{2}$"
+        },
+        {
+          "key": "D",
+          "text": "$6$"
+        },
+        {
+          "key": "E",
+          "text": "$12$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Gradient: $\\frac{-5-7}{4-(-2)}=\\frac{-12}{6}=-2$. Из $y=-2x+c$ и точки $(-2,\\,7)$: $7=4+c$, $c=3$. Прямая $y=-2x+3$ пересекает ось $x$ при $y=0$: $2x=3$, $x=\\frac32$.",
+      "whyWrong": {
+        "B": "это точка пересечения с осью $y$ ($y$-intercept), а не с осью $x$",
+        "C": "ошибка знака при подстановке: взято $x=2$ вместо $x=-2$, и получилось $c=11$",
+        "D": "перевёрнут gradient ($-\\frac12$ вместо $-2$), и вместо $x$-intercept взят $y$-intercept",
+        "E": "перевёрнут gradient: взято $\\frac{\\Delta x}{\\Delta y}=-\\frac12$ вместо $\\frac{\\Delta y}{\\Delta x}=-2$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-07",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "The shaded shape is made by cutting a semicircle out of a rectangle measuring 12 cm by 8 cm. The diameter of the semicircle is one of the 8 cm sides. What is the perimeter of the shaded shape, in cm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$24+4\\pi$"
+        },
+        {
+          "key": "B",
+          "text": "$32+4\\pi$"
+        },
+        {
+          "key": "C",
+          "text": "$40+4\\pi$"
+        },
+        {
+          "key": "D",
+          "text": "$32+8\\pi$"
+        },
+        {
+          "key": "E",
+          "text": "$96-8\\pi$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Граница состоит из двух сторон по 12 cm, одной стороны 8 cm и дуги полуокружности. Радиус 4 cm, длина дуги $\\frac12\\times2\\pi\\times4=4\\pi$. Периметр: $12+12+8+4\\pi=32+4\\pi$.",
+      "whyWrong": {
+        "A": "забыта левая сторона 8 cm",
+        "C": "прибавлен и диаметр полукруга, хотя эта сторона вырезана",
+        "D": "взята длина целой окружности вместо половины",
+        "E": "это площадь фигуры (в cm²), а спрашивают периметр"
+      },
+      "difficulty": 1,
+      "image": "img/math-1-07.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-08",
+      "type": "m_trig",
+      "passage": "",
+      "question": "In triangle $PQR$, angle $PQR=90^\\circ$, $PR=20$ cm and $\\tan P=\\frac34$. What is the length of $QR$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 cm"
+        },
+        {
+          "key": "B",
+          "text": "15 cm"
+        },
+        {
+          "key": "C",
+          "text": "16 cm"
+        },
+        {
+          "key": "D",
+          "text": "25 cm"
+        },
+        {
+          "key": "E",
+          "text": "$\\frac{80}{3}$ cm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "$\\tan P=\\frac{QR}{PQ}=\\frac34$, поэтому $QR=3k$, $PQ=4k$. По теореме Пифагора гипотенуза $PR=5k=20$, значит $k=4$ и $QR=3\\times4=12$ cm.",
+      "whyWrong": {
+        "B": "20 cm принято за катет $PQ$, а это гипотенуза $PR$",
+        "C": "это второй катет $PQ$ (прилежащий к углу $P$)",
+        "D": "20 cm принято за катет $PQ$ и найдена гипотенуза",
+        "E": "20 cm разделено на $\\frac34$; к тому же $\\tan$ связывает катеты, а не гипотенузу"
+      },
+      "difficulty": 1,
+      "image": "img/math-1-08.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-09",
+      "type": "m_number",
+      "passage": "",
+      "question": "What is the value of $0.\\dot{4}\\dot{5}\\times1\\frac56$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{25}{66}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{33}{40}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac56$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{11}{12}$"
+        },
+        {
+          "key": "E",
+          "text": "$\\frac{151}{66}$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Пусть $x=0.4545\\ldots$, тогда $100x=45.4545\\ldots$, $99x=45$ и $x=\\frac{45}{99}=\\frac{5}{11}$. Смешанное число: $1\\frac56=\\frac{11}{6}$. Произведение: $\\frac{5}{11}\\times\\frac{11}{6}=\\frac56$.",
+      "whyWrong": {
+        "A": "потеряна целая часть: умножено на $\\frac56$ вместо $1\\frac56=\\frac{11}{6}$",
+        "B": "периодическая дробь принята за конечную $0.45=\\frac{9}{20}$",
+        "D": "$0.\\dot4\\dot5$ записано как $\\frac{45}{90}=\\frac12$; при периоде из двух цифр знаменатель 99",
+        "E": "дроби сложены, а не умножены: $\\frac{5}{11}+\\frac{11}{6}$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-10",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "Which of the following is a correct rearrangement of $T=3\\sqrt{\\frac{a-b}{2c}}$ to make $b$ the subject?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$b=a-\\frac{2cT^2}{9}$"
+        },
+        {
+          "key": "B",
+          "text": "$b=a+\\frac{2cT^2}{9}$"
+        },
+        {
+          "key": "C",
+          "text": "$b=a-\\frac{2cT^2}{3}$"
+        },
+        {
+          "key": "D",
+          "text": "$b=a-18cT^2$"
+        },
+        {
+          "key": "E",
+          "text": "$b=\\frac{2cT^2}{9}-a$"
+        },
+        {
+          "key": "F",
+          "text": "$b=\\frac{a-2cT^2}{9}$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Делим на 3: $\\frac T3=\\sqrt{\\frac{a-b}{2c}}$. Возводим в квадрат: $\\frac{T^2}{9}=\\frac{a-b}{2c}$. Умножаем на $2c$: $\\frac{2cT^2}{9}=a-b$. Отсюда $b=a-\\frac{2cT^2}{9}$.",
+      "whyWrong": {
+        "B": "ошибка знака при переносе: из $a-b=k$ следует $b=a-k$",
+        "C": "при возведении в квадрат тройка не возведена в квадрат",
+        "D": "умножено на 9 вместо деления на 9",
+        "E": "выражено $-b$ с ошибкой: знак сменён у обоих членов",
+        "F": "на 9 разделено и $a$, хотя делится только $2cT^2$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-11",
+      "type": "m_equations",
+      "passage": "",
+      "question": "The line $y=2x+k$ and the curve $y=x^2-4x+5$ meet at exactly one point. What is the value of $k$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-16$"
+        },
+        {
+          "key": "B",
+          "text": "$-4$"
+        },
+        {
+          "key": "C",
+          "text": "$2$"
+        },
+        {
+          "key": "D",
+          "text": "$3$"
+        },
+        {
+          "key": "E",
+          "text": "$4$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Приравниваем: $x^2-4x+5=2x+k$, то есть $x^2-6x+(5-k)=0$. Одна общая точка означает дискриминант 0: $36-4(5-k)=0$, $5-k=9$, $k=-4$. Проверка: $x^2-6x+9=(x-3)^2$, единственный корень $x=3$.",
+      "whyWrong": {
+        "A": "в дискриминанте потерян множитель 4: $-4(5-k)$ раскрыто как $-20+k$, отсюда $k=-16$",
+        "C": "это $y$-координата точки касания, а не $k$",
+        "D": "это $x$-координата точки касания, а не $k$",
+        "E": "ошибка знака при переносе $k$: взято $x^2-6x+5+k=0$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-12",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "The positive quantities $x$ and $y$ are related so that $y$ is inversely proportional to the square of $x$. The value of $x$ is decreased by 20%. By what percentage does $y$ increase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "25%"
+        },
+        {
+          "key": "B",
+          "text": "36%"
+        },
+        {
+          "key": "C",
+          "text": "40%"
+        },
+        {
+          "key": "D",
+          "text": "44%"
+        },
+        {
+          "key": "E",
+          "text": "56.25%"
+        }
+      ],
+      "answer": "E",
+      "explanation": "$y=\\frac{k}{x^2}$. Новое значение $x$ равно $0.8x=\\frac45x$, поэтому $y$ умножается на $\\left(\\frac54\\right)^2=\\frac{25}{16}=1.5625$. Увеличение: 56.25%.",
+      "whyWrong": {
+        "A": "забыт квадрат: взята простая обратная пропорциональность, $\\frac{1}{0.8}=1.25$",
+        "B": "найдено уменьшение $x^2$: $1-0.8^2=0.36$, а нужно изменение $\\frac{1}{x^2}$",
+        "C": "20% просто удвоены, но проценты нужно перемножать, а не складывать",
+        "D": "взято $1.2^2=1.44$: деление на $0.8$ — это не то же, что умножение на $1.2$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-13",
+      "type": "m_angles",
+      "passage": "",
+      "question": "$A$, $B$ and $C$ are points on a circle with centre $O$. The line $AT$ is a tangent to the circle at $A$. Angle $TAB=64^\\circ$ and $AB=BC$. What is the size of angle $OAC$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$26^\\circ$"
+        },
+        {
+          "key": "B",
+          "text": "$32^\\circ$"
+        },
+        {
+          "key": "C",
+          "text": "$38^\\circ$"
+        },
+        {
+          "key": "D",
+          "text": "$52^\\circ$"
+        },
+        {
+          "key": "E",
+          "text": "$64^\\circ$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "По теореме об угле между касательной и хордой (alternate segment) $\\angle ACB=\\angle TAB=64^\\circ$. Так как $AB=BC$, $\\angle BAC=\\angle ACB=64^\\circ$. Радиус перпендикулярен касательной: $\\angle OAB=90^\\circ-64^\\circ=26^\\circ$. Тогда $\\angle OAC=64^\\circ-26^\\circ=38^\\circ$.",
+      "whyWrong": {
+        "A": "это угол $OAB=90^\\circ-64^\\circ$, а не $OAC$",
+        "B": "предположено, что $OA$ делит угол $BAC$ пополам; это было бы верно при $AB=AC$",
+        "D": "это угол $ABC=180^\\circ-2\\times64^\\circ$",
+        "E": "это угол $BAC$ целиком, угол $OAB$ не вычтен"
+      },
+      "difficulty": 2,
+      "image": "img/math-1-13.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-14",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "The diagram shows the graph of a quadratic function. The graph crosses the $x$-axis at $(-1,\\,0)$ and $(5,\\,0)$, and crosses the $y$-axis at $(0,\\,10)$. What is the maximum value of the function?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$9$"
+        },
+        {
+          "key": "B",
+          "text": "$10$"
+        },
+        {
+          "key": "C",
+          "text": "$16$"
+        },
+        {
+          "key": "D",
+          "text": "$18$"
+        },
+        {
+          "key": "E",
+          "text": "$90$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "По корням $y=a(x+1)(x-5)$. При $x=0$: $-5a=10$, $a=-2$. Вершина лежит посередине между корнями: $x=\\frac{-1+5}{2}=2$. Тогда $y=-2\\times3\\times(-3)=18$.",
+      "whyWrong": {
+        "A": "взято $y=-(x+1)(x-5)$ без коэффициента; он находится из точки $(0,\\,10)$ и равен $-2$",
+        "B": "это $y$-intercept, а вершина лежит на оси симметрии $x=2$",
+        "C": "ось симметрии взята как $x=3$ (половина расстояния между корнями) вместо $x=\\frac{-1+5}{2}=2$",
+        "E": "за коэффициент взято $-10$: забыто, что при $x=0$ скобки дают $-5$, а не $1$"
+      },
+      "difficulty": 2,
+      "image": "img/math-1-14.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-15",
+      "type": "m_equations",
+      "passage": "",
+      "question": "A rectangular garden would keep the same area if its length were increased by 3 m and its width decreased by 2 m. It would also keep the same area if its length were decreased by 3 m and its width increased by 3 m. What is the perimeter of the garden?",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 m"
+        },
+        {
+          "key": "B",
+          "text": "27 m"
+        },
+        {
+          "key": "C",
+          "text": "30 m"
+        },
+        {
+          "key": "D",
+          "text": "48 m"
+        },
+        {
+          "key": "E",
+          "text": "54 m"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Пусть длина $l$, ширина $w$. $(l+3)(w-2)=lw$ даёт $3w-2l=6$. $(l-3)(w+3)=lw$ даёт $3l-3w=9$, то есть $l=w+3$. Подставляем: $3w-2w-6=6$, $w=12$, $l=15$. Периметр $2(12+15)=54$ m. Проверка: $18\\times10=12\\times15=180$.",
+      "whyWrong": {
+        "A": "во втором уравнении потерян член $-9$: получилось $l=w$ вместо $l=w+3$",
+        "B": "это полупериметр $l+w$",
+        "C": "в первом уравнении потерян член $-6$: получилось $3w=2l$",
+        "D": "периметр найден как $4w$, будто это квадрат со стороной 12 m"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-16",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "Which of the following is a simplification of $\\frac{2x^2+5x-3}{4x^2-1}\\div\\frac{x^2-9}{2x+1}$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{1}{x-3}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{1}{x+3}$"
+        },
+        {
+          "key": "C",
+          "text": "$x-3$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{2x-1}{(2x+1)(x-3)}$"
+        },
+        {
+          "key": "E",
+          "text": "$\\frac{(x+3)^2(x-3)}{(2x+1)^2}$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Раскладываем: $2x^2+5x-3=(2x-1)(x+3)$, $4x^2-1=(2x-1)(2x+1)$, $x^2-9=(x-3)(x+3)$. Деление заменяем умножением на обратную дробь: $\\frac{(2x-1)(x+3)}{(2x-1)(2x+1)}\\times\\frac{2x+1}{(x-3)(x+3)}$. После сокращения остаётся $\\frac{1}{x-3}$.",
+      "whyWrong": {
+        "B": "сокращена не та скобка: в числителе стоит $x+3$, она и сокращается, остаётся $x-3$",
+        "C": "ответ перевёрнут: после сокращения скобка остаётся в знаменателе",
+        "D": "$4x^2-1$ разложено как $(2x+1)^2$ вместо $(2x-1)(2x+1)$",
+        "E": "вторая дробь не перевёрнута: выполнено умножение вместо деления"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-17",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "The diagram shows a sector of a circle with radius 10 cm. The area of the sector is $30\\pi$ cm². What is the perimeter of the sector, in cm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$6\\pi$"
+        },
+        {
+          "key": "B",
+          "text": "$10+6\\pi$"
+        },
+        {
+          "key": "C",
+          "text": "$20+3\\pi$"
+        },
+        {
+          "key": "D",
+          "text": "$20+6\\pi$"
+        },
+        {
+          "key": "E",
+          "text": "$20+12\\pi$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Площадь всего круга $100\\pi$, сектор составляет $\\frac{30\\pi}{100\\pi}=\\frac{3}{10}$ круга. Дуга: $\\frac{3}{10}\\times2\\pi\\times10=6\\pi$. Периметр сектора = дуга + два радиуса $=20+6\\pi$.",
+      "whyWrong": {
+        "A": "это только длина дуги, без двух радиусов",
+        "B": "прибавлен один радиус вместо двух",
+        "C": "дуга найдена из $A=rl$; верная формула $A=\\frac12rl$",
+        "E": "длина дуги удвоена: лишнее умножение на 2"
+      },
+      "difficulty": 2,
+      "image": "img/math-1-17.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-18",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "A shop increases the price of a jacket by 20%. Later it reduces the new price by 15%. The final price is 160 tenge more than the original price. What was the original price?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3200 tenge"
+        },
+        {
+          "key": "B",
+          "text": "8000 tenge"
+        },
+        {
+          "key": "C",
+          "text": "8160 tenge"
+        },
+        {
+          "key": "D",
+          "text": "9600 tenge"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Множители перемножаются: $1.2\\times0.85=1.02$, то есть итоговый рост 2%. Значит $2\\%$ первоначальной цены равны 160 tenge, вся цена $160\\div0.02=8000$ tenge. Проверка: $8000\\to9600\\to8160$.",
+      "whyWrong": {
+        "A": "проценты сложены: $20\\%-15\\%=5\\%$, но 15% берутся уже от новой цены",
+        "C": "это конечная цена, а не первоначальная",
+        "D": "это цена после повышения на 20%, до скидки"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-19",
+      "type": "m_number",
+      "passage": "",
+      "question": "A runner covers a distance of 150 m, correct to the nearest 10 m, in a time of 16 seconds, correct to the nearest second. What is the upper bound of the runner's average speed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$8\\frac{26}{33}$ m/s"
+        },
+        {
+          "key": "B",
+          "text": "$9\\frac38$ m/s"
+        },
+        {
+          "key": "C",
+          "text": "$9\\frac{13}{33}$ m/s"
+        },
+        {
+          "key": "D",
+          "text": "10 m/s"
+        },
+        {
+          "key": "E",
+          "text": "$10\\frac23$ m/s"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Границы: расстояние от 145 до 155 m, время от 15.5 до 16.5 s. Скорость наибольшая, когда расстояние наибольшее, а время наименьшее: $\\frac{155}{15.5}=10$ m/s.",
+      "whyWrong": {
+        "A": "это нижняя граница: $\\frac{145}{16.5}$",
+        "B": "границы не учтены: просто $\\frac{150}{16}$",
+        "C": "взята верхняя граница времени: $\\frac{155}{16.5}$; для наибольшей скорости время должно быть наименьшим",
+        "E": "погрешность взята как целая единица округления: $\\frac{160}{15}$ вместо половины единицы"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-20",
+      "type": "m_angles",
+      "passage": "",
+      "question": "Each interior angle of a regular polygon with $2n$ sides is $15^\\circ$ larger than each interior angle of a regular polygon with $n$ sides. What is the value of $n$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "24"
+        },
+        {
+          "key": "D",
+          "text": "48"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Внутренний угол равен $180^\\circ$ минус внешний, поэтому внешние углы отличаются на те же $15^\\circ$: $\\frac{360}{n}-\\frac{360}{2n}=15$. Слева $\\frac{180}{n}$, откуда $n=12$. Проверка: $150^\\circ$ у 12-угольника и $165^\\circ$ у 24-угольника.",
+      "whyWrong": {
+        "A": "разность внешних углов взята как $\\frac{90}{n}$ вместо $\\frac{180}{n}$",
+        "C": "это $2n$ — число сторон большего многоугольника",
+        "D": "число сторон большего многоугольника (24) умножено на 2 вместо деления на 2"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-21",
+      "type": "m_equations",
+      "passage": "",
+      "question": "How many integers $x$ satisfy both $5-2x\\le11$ and $\\frac{3x+1}{2}<8$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "7"
+        },
+        {
+          "key": "D",
+          "text": "8"
+        },
+        {
+          "key": "E",
+          "text": "9"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Первое: $-2x\\le6$, делим на $-2$ и переворачиваем знак: $x\\ge-3$. Второе: $3x+1<16$, $3x<15$, $x<5$. Целые числа от $-3$ до $4$: их $4-(-3)+1=8$.",
+      "whyWrong": {
+        "A": "знак неравенства не перевёрнут, и минус потерян: взято $x\\ge3$",
+        "B": "посчитаны только положительные числа 1, 2, 3, 4",
+        "C": "не включено $x=-3$, хотя неравенство нестрогое ($\\le$)",
+        "E": "включено $x=5$, хотя второе неравенство строгое ($<$)"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-22",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "The first four terms of a quadratic sequence are 5, 12, 23, 38. What is the 20th term?",
+      "options": [
+        {
+          "key": "A",
+          "text": "138"
+        },
+        {
+          "key": "B",
+          "text": "743"
+        },
+        {
+          "key": "C",
+          "text": "782"
+        },
+        {
+          "key": "D",
+          "text": "800"
+        },
+        {
+          "key": "E",
+          "text": "822"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Первые разности 7, 11, 15, вторая разность 4, значит старший член $\\frac42n^2=2n^2$. Вычитаем $2n^2$ (2, 8, 18, 32): остаётся 3, 4, 5, 6, то есть $n+2$. Формула: $2n^2+n+2$. При $n=20$: $800+20+2=822$.",
+      "whyWrong": {
+        "A": "последовательность принята за арифметическую с разностью 7",
+        "B": "это 19-й член: ошибка на один номер",
+        "C": "ошибка знака: взято $2n^2-n+2$ вместо $2n^2+n+2$",
+        "D": "учтён только член $2n^2$, остаток $n+2$ потерян"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-23",
+      "type": "m_number",
+      "passage": "",
+      "question": "Five different films are to be shown one after another. Two of them are comedies and one is a documentary. The documentary must be shown first or last, and the two comedies must not be shown one immediately after the other. In how many different orders can the five films be shown?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12"
+        },
+        {
+          "key": "B",
+          "text": "24"
+        },
+        {
+          "key": "C",
+          "text": "36"
+        },
+        {
+          "key": "D",
+          "text": "48"
+        },
+        {
+          "key": "E",
+          "text": "72"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Документальный фильм: 2 варианта (первый или последний). Остальные 4 фильма занимают 4 места подряд: всего $4!=24$ порядка. Из них комедии рядом: $3!\\times2=12$ (пара как один блок). Не рядом: $24-12=12$. Итого $2\\times12=24$.",
+      "whyWrong": {
+        "A": "учтён только один вариант места для документального фильма (первый или последний), нужно умножить на 2",
+        "C": "из 48 вычтены 12 порядков с соседними комедиями только для одного положения документального фильма; их $2\\times12=24$",
+        "D": "не учтено условие, что комедии не идут подряд",
+        "E": "не учтено место документального фильма: $120-48$"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-24",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "$a$ and $b$ are real numbers with $a<b<0$. Which of the following statements must be true?\n\n1. $a^2>ab$\n\n2. $\\frac1a<\\frac1b$\n\n3. $(a+b)^2>(a-b)^2$",
+      "options": [
+        {
+          "key": "A",
+          "text": "none of them"
+        },
+        {
+          "key": "B",
+          "text": "1 only"
+        },
+        {
+          "key": "C",
+          "text": "2 only"
+        },
+        {
+          "key": "D",
+          "text": "3 only"
+        },
+        {
+          "key": "E",
+          "text": "1 and 2 only"
+        },
+        {
+          "key": "F",
+          "text": "1 and 3 only"
+        },
+        {
+          "key": "G",
+          "text": "2 and 3 only"
+        },
+        {
+          "key": "H",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "answer": "F",
+      "explanation": "1: умножаем $a<b$ на отрицательное $a$, знак переворачивается: $a^2>ab$ — верно. 2: $\\frac1a-\\frac1b=\\frac{b-a}{ab}>0$, так как $b>a$ и $ab>0$, значит $\\frac1a>\\frac1b$ — ложно. 3: $(a+b)^2-(a-b)^2=4ab>0$, так как оба числа отрицательны — верно. Ответ: 1 и 3.",
+      "whyWrong": {
+        "A": "утверждения 1 и 3 верны всегда",
+        "B": "пропущено утверждение 3: разность квадратов равна $4ab>0$",
+        "C": "утверждение 2 ложно: при $a=-2$, $b=-1$ имеем $-\\frac12>-1$",
+        "D": "пропущено утверждение 1: при умножении $a<b$ на отрицательное $a$ знак переворачивается",
+        "E": "утверждение 2 ложно (для чисел одного знака обратные идут в обратном порядке), а 3 верно",
+        "G": "утверждение 2 ложно: при $a=-2$, $b=-1$ имеем $-\\frac12>-1$; а 1 верно",
+        "H": "утверждение 2 ложно: при $a=-2$, $b=-1$ имеем $-\\frac12>-1$"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-25",
+      "type": "m_equations",
+      "passage": "",
+      "question": "What is the positive difference between the squares of the two solutions of $x^2-6x+4=0$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2\\sqrt5$"
+        },
+        {
+          "key": "B",
+          "text": "$6\\sqrt5$"
+        },
+        {
+          "key": "C",
+          "text": "$12\\sqrt5$"
+        },
+        {
+          "key": "D",
+          "text": "$28$"
+        },
+        {
+          "key": "E",
+          "text": "$24\\sqrt5$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Дополняем до квадрата: $(x-3)^2=5$, корни $3\\pm\\sqrt5$. Разность квадратов: $p^2-q^2=(p-q)(p+q)$, где $p-q=2\\sqrt5$, $p+q=6$. Получаем $2\\sqrt5\\times6=12\\sqrt5$.",
+      "whyWrong": {
+        "A": "это разность самих корней, а не их квадратов",
+        "B": "разность корней взята как $\\sqrt5$; на самом деле $(3+\\sqrt5)-(3-\\sqrt5)=2\\sqrt5$",
+        "D": "это сумма квадратов корней: $36-8$",
+        "E": "разность корней взята как $4\\sqrt5$: в формуле корней забыто деление на 2"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-26",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "How many solutions does the equation $2\\cos^2x=\\cos x$ have for $0^\\circ\\le x\\le360^\\circ$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        },
+        {
+          "key": "E",
+          "text": "5"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Переносим и выносим множитель: $\\cos x(2\\cos x-1)=0$. На $\\cos x$ делить нельзя, он может быть нулём. $\\cos x=0$: $x=90^\\circ,\\ 270^\\circ$. $\\cos x=\\frac12$: $x=60^\\circ,\\ 300^\\circ$. Всего 4 решения.",
+      "whyWrong": {
+        "A": "разделили на $\\cos x$ и взяли только $x=60^\\circ$",
+        "B": "разделили на $\\cos x$ и потеряли корни уравнения $\\cos x=0$",
+        "C": "для $\\cos x=\\frac12$ взят только $60^\\circ$, пропущен $300^\\circ$",
+        "E": "нули $\\cos x$ перепутаны с нулями $\\sin x$ ($0^\\circ$, $180^\\circ$, $360^\\circ$)"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-27",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "In the diagram, $DE$, $FG$ and $BC$ are parallel. $AD=4$ cm, $DF=2$ cm and $FB=2$ cm. The area of $DEGF$ is 10 cm². What is the area of $FGCB$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 cm²"
+        },
+        {
+          "key": "B",
+          "text": "10 cm²"
+        },
+        {
+          "key": "C",
+          "text": "14 cm²"
+        },
+        {
+          "key": "D",
+          "text": "18 cm²"
+        },
+        {
+          "key": "E",
+          "text": "32 cm²"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Треугольники $ADE$, $AFG$, $ABC$ подобны, их стороны относятся как $4:6:8=2:3:4$, а площади как $4:9:16$. Тогда $DEGF$ — это $9-4=5$ частей, $FGCB$ — $16-9=7$ частей. Одна часть $10\\div5=2$ cm², поэтому $FGCB=7\\times2=14$ cm².",
+      "whyWrong": {
+        "A": "это площадь верхнего треугольника $ADE$",
+        "B": "предположено, что полосы равны, раз $DF=FB$; но нижняя полоса шире",
+        "D": "это площадь треугольника $AFG$",
+        "E": "это площадь всего треугольника $ABC$"
+      },
+      "difficulty": 3,
+      "image": "img/math-1-27.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-28",
+      "type": "m_equations",
+      "passage": "",
+      "question": "The equation $x^2-kx+36=0$, where $k$ is a positive integer, has two different integer solutions. What is the sum of all the possible values of $k$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "85"
+        },
+        {
+          "key": "B",
+          "text": "91"
+        },
+        {
+          "key": "C",
+          "text": "97"
+        },
+        {
+          "key": "D",
+          "text": "109"
+        },
+        {
+          "key": "E",
+          "text": "170"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Произведение корней 36, сумма $k>0$, значит оба корня положительны. Пары разных множителей: $1\\times36$, $2\\times18$, $3\\times12$, $4\\times9$. Соответствующие $k$: 37, 20, 15, 13. Пара $6\\times6$ не подходит (корни равны). Сумма: $37+20+15+13=85$.",
+      "whyWrong": {
+        "B": "это сумма всех делителей числа 36; делитель 6 даёт равные корни и не подходит",
+        "C": "включено $k=12$, но тогда оба корня равны 6, а они должны быть разными",
+        "D": "$k=12$ включено дважды, хотя при $6\\times6$ корни равны и это значение не подходит",
+        "E": "каждое $k$ посчитано дважды: пары $(1,\\,36)$ и $(36,\\,1)$ дают одно и то же значение"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-29",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "Alloy X contains copper and zinc in the ratio $3:2$ by mass. Alloy Y contains copper and zinc in the ratio $1:3$ by mass. In what ratio, by mass, should X and Y be melted together to make an alloy with equal masses of copper and zinc?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2:5$"
+        },
+        {
+          "key": "B",
+          "text": "$1:1$"
+        },
+        {
+          "key": "C",
+          "text": "$2:1$"
+        },
+        {
+          "key": "D",
+          "text": "$12:5$"
+        },
+        {
+          "key": "E",
+          "text": "$5:2$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Доля меди в X равна $\\frac35$, в Y — $\\frac14$. Пусть массы сплавов $x$ и $y$, меди должна быть половина: $\\frac35x+\\frac14y=\\frac12(x+y)$. Тогда $\\frac{1}{10}x=\\frac14y$, то есть $\\frac xy=\\frac{10}{4}=\\frac52$. Проверка: 5 kg X и 2 kg Y дают меди $3+0.5=3.5$ из 7 kg.",
+      "whyWrong": {
+        "A": "отношение записано в обратном порядке (Y к X)",
+        "B": "равные массы меди и цинка не означают равные массы сплавов",
+        "C": "части отношений приняты за массы: $3a+b=2a+3b$; но в X всего 5 частей, а в Y — 4",
+        "D": "взято отношение долей меди $\\frac35:\\frac14$ вместо уравнения на смесь"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-1-30",
+      "type": "m_trig",
+      "passage": "",
+      "question": "A vertical tower $PT$ stands on horizontal ground with its base at $P$. Point $A$ is due south of $P$ and point $B$ is due east of $P$. The angle of elevation of $T$ is $30^\\circ$ from $A$ and $45^\\circ$ from $B$. The distance $AB$ is 40 m. What is the height of the tower, in metres?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$20(\\sqrt3-1)$"
+        },
+        {
+          "key": "B",
+          "text": "$20$"
+        },
+        {
+          "key": "C",
+          "text": "$20\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "text": "$20\\sqrt3$"
+        },
+        {
+          "key": "E",
+          "text": "$40$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Пусть высота $h$. Из треугольника $PBT$: $PB=\\frac{h}{\\tan45^\\circ}=h$. Из треугольника $PAT$: $PA=\\frac{h}{\\tan30^\\circ}=h\\sqrt3$. Юг и восток перпендикулярны, поэтому $AB^2=PA^2+PB^2=3h^2+h^2=4h^2$, $AB=2h=40$, $h=20$ m.",
+      "whyWrong": {
+        "A": "точки $A$, $P$, $B$ приняты за лежащие на одной прямой: $PA+PB=40$",
+        "C": "предположено $PA=PB$, как если бы оба угла были $45^\\circ$",
+        "D": "это расстояние $PA$, а не высота",
+        "E": "это $AB$: в $AB^2=4h^2$ не извлечён корень из 4"
+      },
+      "difficulty": 3,
+      "image": "img/math-1-30.svg",
+      "source": "original",
+      "confidence": "high"
+    }
+  ]
+}

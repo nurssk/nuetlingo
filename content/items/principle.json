@@ -36,7 +36,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 01.54.36.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q3"
   },
   {
     "id": "pr-02",
@@ -75,7 +76,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 01.54.59.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q17"
   },
   {
     "id": "pr-03",
@@ -114,7 +116,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.44.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q17"
   },
   {
     "id": "pr-04",
@@ -153,7 +156,8 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.50.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q28"
   },
   {
     "id": "pr-05",
@@ -192,7 +196,8 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.55.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q39"
   },
   {
     "id": "pr-06",
@@ -231,7 +236,8 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.01.59.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2020 Q49"
   },
   {
     "id": "pr-07",
@@ -348,7 +354,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.52.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q23"
   },
   {
     "id": "pr-10",
@@ -387,7 +394,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.02.58.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q47"
   },
   {
     "id": "pr-11",
@@ -426,7 +434,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.09.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q23"
   },
   {
     "id": "pr-12",
@@ -465,7 +474,8 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.14.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2017 Q47"
   },
   {
     "id": "pr-13",
@@ -504,7 +514,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.24.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q23"
   },
   {
     "id": "pr-14",
@@ -543,7 +554,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.03.46.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2015 Q23"
   },
   {
     "id": "pr-15",
@@ -582,7 +594,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.05.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2011 Q23"
   },
   {
     "id": "pr-16",
@@ -621,7 +634,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.17.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2010 Q23"
   },
   {
     "id": "pr-17",
@@ -660,7 +674,8 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.26.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2010 Q47"
   },
   {
     "id": "pr-18",
@@ -699,7 +714,8 @@
     },
     "difficulty": 1,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.38.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2009 Q23"
   },
   {
     "id": "pr-19",
@@ -738,6 +754,7 @@
     },
     "difficulty": 2,
     "source": "principles ex/Снимок экрана 2025-12-28 в 02.05.42.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2009 Q47"
   }
 ]

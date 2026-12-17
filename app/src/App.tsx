@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { allItems, itemById, mockPapers, presentTypes, typeLabel, units } from './content'
+import { allItems, itemById, mockPapers, presentTypes, subjectLabel, subjectOf, typeLabel, units } from './content'
 import { Lesson } from './Lesson'
 import { Mock } from './Mock'
 import { liveStreak, mistakeIds, resetProgress, todayXp, useProgress, type Progress } from './store'
 import { Theory } from './Theory'
-import type { Item, QType, Unit } from './types'
+import type { Item, QType, Subject, Unit } from './types'
 import { ProgressBar, shuffle } from './ui'
 
 type Tab = 'path' | 'review' | 'mock' | 'me'
@@ -14,13 +14,16 @@ type Screen =
   | { kind: 'lesson'; items: Item[]; title: string; color: string; lessonKey?: string }
   | { kind: 'mock'; items: Item[]; minutes: number; title: string }
 
-// Full mock: mixed types, exam pace (~2 min per question). Format to be confirmed against the official NUET spec.
+// NUET format: each section is 30 questions in 60 minutes, no calculator, no penalties.
 const MOCK_SIZE = 30
 const MOCK_MINUTES = 60
 const PRACTICE_SIZE = 10
+const SUBJECT_KEY = 'oila.subject'
 
 export default function App() {
   const [tab, setTab] = useState<Tab>('path')
+  const [subject, setSubjectState] = useState<Subject>(() => (localStorage.getItem(SUBJECT_KEY) === 'ct' ? 'ct' : 'math'))
+  const setSubject = (s: Subject) => (localStorage.setItem(SUBJECT_KEY, s), setSubjectState(s))
   const [screen, setScreen] = useState<Screen>({ kind: 'tabs' })
   const p = useProgress()
   const home = () => setScreen({ kind: 'tabs' })
@@ -40,15 +43,23 @@ export default function App() {
     <div className="screen app">
       <TopBar p={p} />
       <main className="page">
-        {tab === 'path' && <PathView p={p} onTheory={(u) => setScreen({ kind: 'theory', unit: u })} onLesson={startLesson} />}
+        <div className="subjects" role="tablist" aria-label="Предмет">
+          {(['math', 'ct'] as const).map((s) => (
+            <button key={s} role="tab" aria-selected={subject === s} className={subject === s ? 'active' : ''} onClick={() => setSubject(s)}>
+              {subjectLabel[s]}
+            </button>
+          ))}
+        </div>
+        {tab === 'path' && <PathView p={p} subject={subject} onTheory={(u) => setScreen({ kind: 'theory', unit: u })} onLesson={startLesson} />}
         {tab === 'review' && (
           <ReviewView
             p={p}
+            subject={subject}
             onStart={(items, title) => setScreen({ kind: 'lesson', items, title, color: '#ff5a5f' })}
           />
         )}
-        {tab === 'mock' && <MockView p={p} onStart={(items, minutes, title) => setScreen({ kind: 'mock', items, minutes, title })} />}
-        {tab === 'me' && <MeView p={p} />}
+        {tab === 'mock' && <MockView p={p} subject={subject} onStart={(items, minutes, title) => setScreen({ kind: 'mock', items, minutes, title })} />}
+        {tab === 'me' && <MeView p={p} subject={subject} />}
       </main>
       <nav className="tabbar">
         {([
@@ -72,7 +83,7 @@ function TopBar({ p }: { p: Progress }) {
   const tx = todayXp(p)
   return (
     <header className="topbar">
-      <div className="brand">ойла<span>NUET · Critical Thinking</span></div>
+      <div className="brand">ойла<span>NUET · Math + Critical Thinking</span></div>
       <div className="chips">
         <span className={`chip ${streak ? 'fire' : ''}`} title="Дней подряд">🔥 {streak}</span>
         <span className="chip xp" title="Опыт">⚡ {p.xp}</span>
@@ -85,10 +96,10 @@ function TopBar({ p }: { p: Progress }) {
   )
 }
 
-function PathView({ p, onTheory, onLesson }: { p: Progress; onTheory: (u: Unit) => void; onLesson: (u: Unit, i: number) => void }) {
+function PathView({ p, subject, onTheory, onLesson }: { p: Progress; subject: Subject; onTheory: (u: Unit) => void; onLesson: (u: Unit, i: number) => void }) {
   return (
     <div className="path">
-      {units.map((u) => {
+      {units.filter((u) => u.subject === subject).map((u) => {
         const doneN = u.lessons.filter((_, i) => p.done[`${u.id}:${i}`] !== undefined).length
         const total = u.lessons.length
         return (
@@ -135,9 +146,9 @@ function PathView({ p, onTheory, onLesson }: { p: Progress; onTheory: (u: Unit) 
   )
 }
 
-function ReviewView({ p, onStart }: { p: Progress; onStart: (items: Item[], title: string) => void }) {
-  const mistakes = mistakeIds(p).map((id) => itemById.get(id)).filter((x): x is Item => !!x)
-  const types = presentTypes
+function ReviewView({ p, subject, onStart }: { p: Progress; subject: Subject; onStart: (items: Item[], title: string) => void }) {
+  const mistakes = mistakeIds(p).map((id) => itemById.get(id)).filter((x): x is Item => !!x && subjectOf(x.type) === subject)
+  const types = presentTypes.filter((t) => subjectOf(t) === subject)
   return (
     <div>
       <div className="card hero-card">
@@ -167,15 +178,17 @@ function ReviewView({ p, onStart }: { p: Progress; onStart: (items: Item[], titl
   )
 }
 
-function MockView({ p, onStart }: { p: Progress; onStart: (items: Item[], minutes: number, title: string) => void }) {
-  const size = Math.min(MOCK_SIZE, allItems.length)
+function MockView({ p, subject, onStart }: { p: Progress; subject: Subject; onStart: (items: Item[], minutes: number, title: string) => void }) {
+  const size = Math.min(MOCK_SIZE, allItems.filter((i) => subjectOf(i.type) === subject).length)
+  const papers = mockPapers.filter((m) => subjectOf(m.items[0].type) === subject)
+  const mixed = `Смешанный · ${subjectLabel[subject]}`
   const best = (title: string) => p.mocks.filter((m) => m.title === title).sort((a, b) => b.score / b.total - a.score / a.total)[0]
   return (
     <div>
       <h2>Пробники</h2>
-      <p className="muted">Ответы и разбор только после сдачи, как на экзамене.</p>
+      <p className="muted">В NUET каждая секция — 30 вопросов за 60 минут, без калькулятора и без штрафов. Разбор откроется после сдачи.</p>
       <div className="paper-list">
-        {mockPapers.map((m) => {
+        {papers.map((m) => {
           const b = best(m.title)
           return (
             <button key={m.id} className="paper" onClick={() => onStart(m.items, m.minutes, m.title)}>
@@ -187,9 +200,9 @@ function MockView({ p, onStart }: { p: Progress; onStart: (items: Item[], minute
             </button>
           )
         })}
-        <button className="paper" disabled={!size} onClick={() => onStart(buildMock(), MOCK_MINUTES, 'Смешанный пробник')}>
+        <button className="paper" disabled={!size} onClick={() => onStart(buildMock(subject), MOCK_MINUTES, mixed)}>
           <div>
-            <strong>Смешанный пробник</strong>
+            <strong>{mixed}</strong>
             <span className="muted">{size} вопросов из тренировочной базы · {MOCK_MINUTES} мин</span>
           </div>
           <span className="paper-go">Начать</span>
@@ -215,8 +228,8 @@ function MockView({ p, onStart }: { p: Progress; onStart: (items: Item[], minute
   )
 }
 
-function MeView({ p }: { p: Progress }) {
-  const types = presentTypes
+function MeView({ p, subject }: { p: Progress; subject: Subject }) {
+  const types = presentTypes.filter((t) => subjectOf(t) === subject)
   return (
     <div>
       <h2>Прогресс по типам</h2>
@@ -243,11 +256,12 @@ function MeView({ p }: { p: Progress }) {
 }
 
 /** Mixed mock with roughly even coverage of every question type. */
-function buildMock(): Item[] {
+function buildMock(subject: Subject): Item[] {
+  const bank = allItems.filter((i) => subjectOf(i.type) === subject)
   const byType = new Map<QType, Item[]>()
-  shuffle(allItems).forEach((i) => byType.set(i.type, [...(byType.get(i.type) ?? []), i]))
+  shuffle(bank).forEach((i) => byType.set(i.type, [...(byType.get(i.type) ?? []), i]))
   const out: Item[] = []
-  while (out.length < Math.min(MOCK_SIZE, allItems.length)) {
+  while (out.length < Math.min(MOCK_SIZE, bank.length)) {
     for (const pool of byType.values()) {
       const it = pool.pop()
       if (it && out.length < MOCK_SIZE) out.push(it)

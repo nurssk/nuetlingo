@@ -36,7 +36,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.48.53.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q10"
   },
   {
     "id": "fl-02",
@@ -75,7 +76,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.49.22.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q22"
   },
   {
     "id": "fl-03",
@@ -109,7 +111,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.25.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2010 Q2"
   },
   {
     "id": "fl-04",
@@ -148,7 +151,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.34.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2010 Q13"
   },
   {
     "id": "fl-05",
@@ -187,7 +191,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.41.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "BMAT 2010 Q17"
   },
   {
     "id": "fl-06",
@@ -226,7 +231,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.50.53.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2009 Q28"
   },
   {
     "id": "fl-07",
@@ -265,7 +271,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.05.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q15"
   },
   {
     "id": "fl-08",
@@ -304,7 +311,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.11.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q27"
   },
   {
     "id": "fl-09",
@@ -343,7 +351,8 @@
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.18.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q33"
   },
   {
     "id": "fl-10",
@@ -382,7 +391,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.36.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2012 Q2"
   },
   {
     "id": "fl-11",
@@ -421,7 +431,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.42.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2012 Q13"
   },
   {
     "id": "fl-12",
@@ -460,7 +471,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2012 Q15"
   },
   {
     "id": "fl-13",
@@ -499,7 +511,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.51.55.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2012 Q38"
   },
   {
     "id": "fl-14",
@@ -538,7 +551,8 @@
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.13.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q5"
   },
   {
     "id": "fl-15",
@@ -577,7 +591,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.24.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q8"
   },
   {
     "id": "fl-16",
@@ -616,7 +631,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.29.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q17"
   },
   {
     "id": "fl-17",
@@ -655,7 +671,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.41.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q6"
   },
   {
     "id": "fl-18",
@@ -694,7 +711,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.52.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q19"
   },
   {
     "id": "fl-19",
@@ -728,7 +746,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.30.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q4"
   },
   {
     "id": "fl-20",
@@ -762,7 +781,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.36.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q26"
   },
   {
     "id": "fl-21",
@@ -796,7 +816,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.41.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q30"
   },
   {
     "id": "fl-22",
@@ -835,7 +856,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.53.52.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q10"
   },
   {
     "id": "fl-23",
@@ -874,7 +896,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.02.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q19"
   },
   {
     "id": "fl-24",
@@ -908,7 +931,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.16.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q6"
   },
   {
     "id": "fl-25",
@@ -933,16 +957,17 @@
         "text": "neither 1 nor 2"
       }
     ],
-    "answer": "A",
-    "explanation": "Conclusion: шоу-бизнес неизбежно ломает детей → запретить детям там работать. Утверждение 1 — flaw: расставания и срывы бывают у кого угодно, значит, автор приписывает их шоу-бизнесу, не рассматривая других причин (causality error; плюс опора на истории из жёлтой прессы). Утверждение 2 — не flaw: автор нигде не утверждает, что причина — то, что ребёнка обожали; он винит среду шоу-бизнеса.",
+    "answer": "D",
+    "explanation": "Conclusion: отдавать ребёнка в шоу-бизнес должно быть незаконно. Reason: среда шоу-бизнеса (секс, алкоголь, наркотики) ломает детей. Flaw обязан бить в связь premise → conclusion. Утверждение 1 не бьёт: автор не говорит, что срывы бывают только у детей-звёзд, поэтому то, что они случаются и у других, аргумент не ломает. Утверждение 2 тоже мимо: автор винит среду, а не то, что ребёнка обожали. Значит, ни одно из двух не называет flaw.",
     "whyWrong": {
-      "B": "Утверждение 2 спорит с тезисом, которого у автора нет (он винит среду, а не обожание).",
-      "C": "Утверждение 2 не описывает ошибку автора, поэтому «оба» неверно.",
-      "D": "Утверждение 1 действительно указывает на игнорирование альтернативных причин."
+      "A": "Автор не утверждает, что срывы бывают ТОЛЬКО у детей-звёзд, так что это не ошибка его рассуждения",
+      "B": "Автор не объясняет проблемы обожанием, он винит среду шоу-бизнеса",
+      "C": "Ни одно из утверждений не бьёт в связь premise → conclusion"
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.22.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q17"
   },
   {
     "id": "fl-26",
@@ -981,7 +1006,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.28.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q24"
   },
   {
     "id": "fl-27",
@@ -1015,7 +1041,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.33.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q30"
   },
   {
     "id": "fl-28",
@@ -1054,7 +1081,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.45.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2018 Q11"
   },
   {
     "id": "fl-29",
@@ -1093,7 +1121,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.54.51.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2018 Q12"
   },
   {
     "id": "fl-30",
@@ -1127,7 +1156,8 @@
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.22.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2019 Q4"
   },
   {
     "id": "fl-31",
@@ -1166,7 +1196,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.53.png; drawing ex/Снимок экрана 2025-11-03 в 18.25.10.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2019 Q2"
   },
   {
     "id": "fl-32",
@@ -1205,7 +1236,8 @@
     },
     "difficulty": 1,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.08.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q21"
   },
   {
     "id": "fl-33",
@@ -1244,7 +1276,8 @@
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.14.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2017 Q34"
   },
   {
     "id": "fl-34",
@@ -1283,7 +1316,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.28.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2016 Q21"
   },
   {
     "id": "fl-35",
@@ -1322,7 +1356,8 @@
     },
     "difficulty": 3,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.36.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2016 Q34"
   },
   {
     "id": "fl-36",
@@ -1361,7 +1396,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q21"
   },
   {
     "id": "fl-37",
@@ -1400,7 +1436,8 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.59.53.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q34"
   },
   {
     "id": "fl-38",
@@ -1449,6 +1486,7 @@
     },
     "difficulty": 2,
     "source": "Flaws/Снимок экрана 2025-12-11 в 23.58.35.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2019 Q28"
   }
 ]

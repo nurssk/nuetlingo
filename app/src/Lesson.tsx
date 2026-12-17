@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { typeLabel } from './content'
+import { subjectOf, typeLabel } from './content'
 import { finishSession, recordAnswer } from './store'
 import type { Item, Key } from './types'
-import { Figure, ProgressBar, Rich } from './ui'
+import { Figure, Line, ProgressBar, Rich } from './ui'
 
 interface Props {
   items: Item[]
@@ -96,6 +96,7 @@ export function Lesson({ items, title, color, lessonKey, onExit }: Props) {
   }
 
   if (!item) return null
+  const math = subjectOf(item.type) === 'math'
 
   return (
     <div className="screen lesson">
@@ -113,11 +114,11 @@ export function Lesson({ items, title, color, lessonKey, onExit }: Props) {
         </div>
         {item.passage && (
           <div className="passage">
-            <Rich text={item.passage} />
+            <Rich text={item.passage} math={math} />
           </div>
         )}
         {item.image && <Figure src={item.image} />}
-        <h2 className="question">{item.question}</h2>
+        <h2 className="question"><Line text={item.question} math={math} /></h2>
         <div className="options">
           {item.options.map((o) => {
             const state = !checked
@@ -126,7 +127,7 @@ export function Lesson({ items, title, color, lessonKey, onExit }: Props) {
             return (
               <button key={o.key} className={`option ${state}`} disabled={checked} onClick={() => setPicked(o.key)}>
                 <span className="opt-key">{o.key}</span>
-                <span>{o.text}</span>
+                <span><Line text={o.text} math={math} /></span>
               </button>
             )
           })}
@@ -139,13 +140,14 @@ export function Lesson({ items, title, color, lessonKey, onExit }: Props) {
             <h3>{correct ? '✓ Верно!' : `✗ Правильный ответ: ${item.answer}`}</h3>
             {!correct && picked && item.whyWrong[picked] && (
               <p className="why-wrong">
-                <strong>Почему не {picked}:</strong> {item.whyWrong[picked]}
+                <strong>Почему не {picked}:</strong> <Line text={item.whyWrong[picked]} math={math} />
               </p>
             )}
             <div className="explain">
-              <Rich text={item.explanation} />
+              <Rich text={item.explanation} math={math} />
             </div>
             {item.confidence !== 'high' && <p className="flag">Ответ на проверке у преподавателя</p>}
+            {item.verified && <p className="verified">Сверено с ключом {item.verified}</p>}
           </div>
         )}
         <button

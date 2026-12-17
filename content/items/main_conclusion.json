@@ -36,7 +36,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.21.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q3"
   },
   {
     "id": "mc-02",
@@ -65,17 +66,18 @@
         "text": "It is important that gap year students consider the impact of their travel on the communities they work in."
       }
     ],
-    "answer": "B",
-    "explanation": "Автор начинает с чужого мнения (поездки за границу полезны), частично соглашается («may offer some benefits»), а затем делает свой главный вывод: «it is wrong to assume that foreign travel alone can provide this» — то есть заграница не единственный путь к уверенности и самостоятельности. Утверждение, что проекты внутри страны «equally rewarding», — это premise, которая поддерживает этот вывод.",
+    "answer": "C",
+    "explanation": "Автор начинает с чужого мнения (поездки за границу полезны), частично соглашается, затем спорит. «It is wrong to assume that foreign travel alone can provide this» — intermediate conclusion, который вместе с вредом от туризма ведёт к последней мысли: проекты внутри своей страны «can be equally rewarding». Это и есть Main Conclusion: остальное его поддерживает.",
     "whyWrong": {
-      "A": "Вне текста: про обязательную общественную работу ничего не сказано.",
-      "C": "Это premise: она доказывает, что заграница — не единственный путь.",
-      "D": "Это мнение оппонентов, которое автор оспаривает.",
-      "E": "Вне текста / слишком узко: про негативное влияние сказано мимоходом, вывод не об этом."
+      "A": "Вне текста: автор не ставит условий для зарубежных проектов",
+      "B": "Ловушка: это intermediate conclusion, он сам поддерживает мысль о проектах внутри страны",
+      "D": "Это чужое мнение, с которым автор спорит",
+      "E": "Вред местным культурам — лишь premise, а рекомендации студентам в тексте нет"
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.27.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q4"
   },
   {
     "id": "mc-03",
@@ -114,7 +116,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.46.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q16"
   },
   {
     "id": "mc-04",
@@ -153,7 +156,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.47.56.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q18"
   },
   {
     "id": "mc-05",
@@ -192,7 +196,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.21.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q31"
   },
   {
     "id": "mc-06",
@@ -231,7 +236,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.33.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q37"
   },
   {
     "id": "mc-07",
@@ -270,7 +276,8 @@
     },
     "difficulty": 3,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.49.50.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q3"
   },
   {
     "id": "mc-08",
@@ -309,7 +316,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.50.09.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q14"
   },
   {
     "id": "mc-09",
@@ -348,7 +356,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.20.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q1"
   },
   {
     "id": "mc-10",
@@ -387,7 +396,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.35.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q8"
   },
   {
     "id": "mc-11",
@@ -426,7 +436,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.51.56.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q23"
   },
   {
     "id": "mc-12",
@@ -465,7 +476,8 @@
     },
     "difficulty": 3,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.52.51.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q11"
   },
   {
     "id": "mc-13",
@@ -504,7 +516,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.01.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q17"
   },
   {
     "id": "mc-14",
@@ -543,7 +556,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.22.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2012 Q1"
   },
   {
     "id": "mc-15",
@@ -582,7 +596,8 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.53.52.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q1"
   },
   {
     "id": "mc-16",
@@ -621,7 +636,8 @@
     },
     "difficulty": 1,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.54.08.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q27"
   },
   {
     "id": "mc-17",
@@ -660,6 +676,7 @@
     },
     "difficulty": 2,
     "source": "MAIN CONC EXER/Снимок экрана 2025-10-19 в 14.54.25.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q45"
   }
 ]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<polygon points="40.0,124.2 271.4,124.2 320.0,89.5 88.6,89.5" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="40.0,124.2 271.4,124.2 271.4,170.5 40.0,147.4" fill="#d9d9d9" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="271.4,124.2 320.0,89.5 320.0,135.8 271.4,170.5" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="88.6" y1="89.5" x2="88.6" y2="112.6" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="88.6" y1="112.6" x2="320.0" y2="135.8" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="40.0" y1="147.4" x2="88.6" y2="112.6" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="204.3" y="83.1" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">10 m</text>
+<text x="333.7" y="122.5" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">5 m</text>
+<text x="18.0" y="141.4" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">1 m</text>
+<text x="251.4" y="153.0" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">2 m</text>
+</svg>

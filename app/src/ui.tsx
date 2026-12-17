@@ -1,7 +1,8 @@
+import katex from 'katex'
 import { Fragment, type ReactNode } from 'react'
 
-/** Tiny formatter for content text: **bold**, "- " bullets, blank line = paragraph. No HTML from content is ever injected. */
-export function Rich({ text }: { text: string }) {
+/** Tiny formatter for content text: **bold**, "- " bullets, blank line = paragraph; with `math`, $...$ is LaTeX. Content HTML is never injected: KaTeX escapes its input. */
+export function Rich({ text, math }: { text: string; math?: boolean }) {
   const blocks = text.split(/\n{2,}/)
   return (
     <>
@@ -10,7 +11,7 @@ export function Rich({ text }: { text: string }) {
         if (lines.every((l) => /^\s*[-•]\s+/.test(l))) {
           return (
             <ul key={bi}>
-              {lines.map((l, li) => <li key={li}>{inline(l.replace(/^\s*[-•]\s+/, ''))}</li>)}
+              {lines.map((l, li) => <li key={li}>{inline(l.replace(/^\s*[-•]\s+/, ''), math)}</li>)}
             </ul>
           )
         }
@@ -19,7 +20,7 @@ export function Rich({ text }: { text: string }) {
             {lines.map((l, li) => (
               <Fragment key={li}>
                 {li > 0 && <br />}
-                {inline(l)}
+                {inline(l, math)}
               </Fragment>
             ))}
           </p>
@@ -29,9 +30,22 @@ export function Rich({ text }: { text: string }) {
   )
 }
 
-function inline(s: string): ReactNode[] {
-  return s.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
-    part.startsWith('**') && part.endsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> : part,
+/** One line of text with the same **bold** / $math$ rules, for questions and options. */
+export function Line({ text, math }: { text: string; math?: boolean }) {
+  return <>{inline(text, math)}</>
+}
+
+/** Full-size fractions: inline ones are too small to read on a phone. */
+const tex = (s: string) => (s.includes('\\frac') ? `\\displaystyle ${s}` : s)
+
+function inline(s: string, math?: boolean): ReactNode[] {
+  // split on maths first, so a ** inside a formula is never read as bold
+  return (math ? s.split(/(\$[^$]+\$)/g) : [s]).flatMap((part, i) =>
+    math && part.length > 2 && part.startsWith('$') && part.endsWith('$')
+      ? [<span key={`m${i}`} dangerouslySetInnerHTML={{ __html: katex.renderToString(tex(part.slice(1, -1)), { throwOnError: false }) }} />]
+      : part.split(/(\*\*[^*]+\*\*)/g).map((b, j) =>
+          b.startsWith('**') && b.endsWith('**') ? <strong key={`${i}-${j}`}>{b.slice(2, -2)}</strong> : b,
+        ),
   )
 }
 

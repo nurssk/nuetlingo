@@ -1,0 +1,782 @@
+[
+  {
+    "id": "mnu-01",
+    "type": "m_number",
+    "passage": "",
+    "question": "A cyclist rides at a constant speed of 5 m/s for 40 minutes. How many kilometres does the cyclist travel?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.2"
+      },
+      {
+        "key": "B",
+        "text": "7.2"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "18"
+      },
+      {
+        "key": "E",
+        "text": "720"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Переводим время в секунды: $40 \\times 60 = 2400$ s. Путь: $5 \\times 2400 = 12000$ m, то есть 12 km. Другой способ: 5 m/s это 18 km/h, а 40 минут это $\\frac{2}{3}$ часа, $18 \\times \\frac{2}{3} = 12$.",
+    "whyWrong": {
+      "A": "умножили 5 на 40, не переведя минуты в секунды",
+      "B": "40 минут приняли за 0.4 часа: 18 × 0.4",
+      "D": "это путь за целый час (скорость 18 km/h)",
+      "E": "18 km/h умножили на 40, то есть посчитали 40 часов"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-02",
+    "type": "m_number",
+    "passage": "",
+    "question": "What is the smallest positive integer $n$ for which $504n$ is a square number?",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "14"
+      },
+      {
+        "key": "C",
+        "text": "42"
+      },
+      {
+        "key": "D",
+        "text": "126"
+      },
+      {
+        "key": "E",
+        "text": "504"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Раскладываем: $504 = 2^3 \\times 3^2 \\times 7$. В точном квадрате все показатели чётные. Не хватает одной двойки и одной семёрки, поэтому $n = 2 \\times 7 = 14$. Проверка: $504 \\times 14 = 7056 = 84^2$.",
+    "whyWrong": {
+      "A": "сделали чётной только степень семёрки, а $2^3$ осталось",
+      "C": "перемножили все разные простые множители, но у тройки степень уже чётная",
+      "D": "лишний множитель $3^2$: квадрат получится, но число не наименьшее",
+      "E": "$504^2$ это квадрат, но множитель не наименьший"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-03",
+    "type": "m_number",
+    "passage": "",
+    "question": "What is the value of $8^{\\frac{2}{3}} \\times 25^{-\\frac{1}{2}}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{16}{15}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{5}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{80}{3}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Знаменатель показателя означает корень, числитель степень: $8^{\\frac{2}{3}} = (\\sqrt[3]{8})^2 = 4$. Минус в показателе переворачивает число: $25^{-\\frac{1}{2}} = \\frac{1}{\\sqrt{25}} = \\frac{1}{5}$. Произведение равно $\\frac{4}{5}$.",
+    "whyWrong": {
+      "B": "умножили 8 на $\\frac{2}{3}$ вместо возведения в степень: $\\frac{16}{3} \\times \\frac{1}{5}$",
+      "C": "минус отнесли не к той степени: перевернули дробь",
+      "D": "забыли про минус: $25^{-\\frac{1}{2}}$ приняли за 5",
+      "E": "обе ошибки сразу: $\\frac{16}{3} \\times 5$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-04",
+    "type": "m_number",
+    "passage": "",
+    "question": "One grain of a fine powder has a mass of $4 \\times 10^{-7}$ kg. How many grains are there in 0.2 kg of the powder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$8 \\times 10^{-8}$"
+      },
+      {
+        "key": "B",
+        "text": "$5 \\times 10^{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$2 \\times 10^{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$5 \\times 10^{6}$"
+      },
+      {
+        "key": "E",
+        "text": "$5 \\times 10^{9}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Делим общую массу на массу одного зерна: $\\frac{2 \\times 10^{-1}}{4 \\times 10^{-7}} = 0.5 \\times 10^{6}$. В стандартном виде первый множитель должен быть от 1 до 10, поэтому ответ $5 \\times 10^{5}$.",
+    "whyWrong": {
+      "A": "умножили массы вместо деления; число зёрен не может быть меньше 1",
+      "C": "разделили наоборот, $4 \\div 0.2$, и потеряли минус в показателе",
+      "D": "0.2 записали как $2 \\times 10^0$ вместо $2 \\times 10^{-1}$",
+      "E": "0.05 записали как $5 \\times 10^{2}$ вместо $5 \\times 10^{-2}$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-05",
+    "type": "m_number",
+    "passage": "",
+    "question": "A thermometer truncates every reading to 1 decimal place. It shows 36.7 °C. Which inequality describes all possible values of the true temperature $T$ °C?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$36.6 < T \\le 36.7$"
+      },
+      {
+        "key": "B",
+        "text": "$36.65 \\le T < 36.75$"
+      },
+      {
+        "key": "C",
+        "text": "$36.65 < T \\le 36.75$"
+      },
+      {
+        "key": "D",
+        "text": "$36.7 < T \\le 36.8$"
+      },
+      {
+        "key": "E",
+        "text": "$36.7 \\le T < 36.8$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Truncation просто отбрасывает лишние цифры: 36.70, 36.74 и 36.799 дают на экране 36.7. Значение 36.7 подходит, а при 36.8 экран покажет уже 36.8. Поэтому $36.7 \\le T < 36.8$.",
+    "whyWrong": {
+      "A": "усечение отбрасывает цифры, поэтому истинное значение не меньше показания",
+      "B": "это интервал для округления, а не для усечения (truncation)",
+      "C": "интервал для округления, да ещё с перепутанными концами",
+      "D": "концы перепутаны: ровно 36.7 подходит, а 36.8 показалось бы как 36.8"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-06",
+    "type": "m_number",
+    "passage": "",
+    "question": "Which fraction is equal to the recurring decimal $0.4\\dot{5} = 0.4555\\ldots$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{41}{99}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{9}{20}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{5}{11}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{41}{90}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Пусть $x = 0.4555\\ldots$ Тогда $100x = 45.555\\ldots$ и $10x = 4.555\\ldots$ Вычитаем: $90x = 41$, значит $x = \\frac{41}{90}$.",
+    "whyWrong": {
+      "A": "числитель верный, но знаменатель взят для двух повторяющихся цифр",
+      "B": "это конечная дробь 0.45",
+      "C": "это $0.\\dot{4}\\dot{5} = 0.4545\\ldots$, где повторяются обе цифры",
+      "E": "взяли $\\frac{45}{90}$ и забыли вычесть неповторяющуюся часть 4"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-07",
+    "type": "m_number",
+    "passage": "",
+    "question": "The operation $\\diamond$ is defined for positive numbers by $a \\diamond b = a^{b} \\times b^{-\\frac{1}{2}}$. What is the value of $16 \\diamond (1 \\diamond 16)$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      },
+      {
+        "key": "E",
+        "text": "$2^{15}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Сначала скобка: $1 \\diamond 16 = 1^{16} \\times 16^{-\\frac{1}{2}} = \\frac{1}{4}$. Затем $16 \\diamond \\frac{1}{4} = 16^{\\frac{1}{4}} \\times (\\frac{1}{4})^{-\\frac{1}{2}}$. Первый множитель равен 2, второй равен $\\sqrt{4} = 2$. Ответ 4.",
+    "whyWrong": {
+      "A": "$(\\frac{1}{4})^{-\\frac{1}{2}}$ приняли за $\\frac{1}{2}$, потеряв минус в показателе",
+      "C": "$16^{\\frac{1}{4}}$ приняли за 4: взяли квадратный корень вместо корня четвёртой степени",
+      "D": "$(\\frac{1}{4})^{-\\frac{1}{2}}$ посчитали как $4^2 = 16$",
+      "E": "в скобках получили 4 вместо $\\frac{1}{4}$, дальше $16^4 \\times \\frac{1}{2}$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-08",
+    "type": "m_number",
+    "passage": "",
+    "question": "Which of the following is equal to $\\frac{6}{3-\\sqrt{3}} - \\sqrt{12}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3-\\sqrt{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$3+\\sqrt{3}$"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "$3+3\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$3+4\\sqrt{3}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Умножаем числитель и знаменатель на сопряжённое $3+\\sqrt{3}$: $\\frac{6(3+\\sqrt{3})}{9-3} = 3+\\sqrt{3}$. Далее $\\sqrt{12} = 2\\sqrt{3}$. Остаётся $3+\\sqrt{3}-2\\sqrt{3} = 3-\\sqrt{3}$.",
+    "whyWrong": {
+      "B": "избавились от корня в знаменателе, но не вычли $\\sqrt{12}$",
+      "C": "знаменатель $9-3$ посчитали как 3 вместо 6",
+      "D": "прибавили $\\sqrt{12}$ вместо вычитания",
+      "E": "в $\\frac{18+6\\sqrt{3}}{6}$ сократили только первое слагаемое"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-09",
+    "type": "m_number",
+    "passage": "",
+    "question": "A rope is 12 m long, correct to the nearest metre. It is cut into equal pieces, each 40 cm long, correct to the nearest 10 cm. What is the greatest possible number of complete pieces?",
+    "options": [
+      {
+        "key": "A",
+        "text": "25"
+      },
+      {
+        "key": "B",
+        "text": "27"
+      },
+      {
+        "key": "C",
+        "text": "30"
+      },
+      {
+        "key": "D",
+        "text": "35"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Чтобы кусков было больше всего, верёвка должна быть как можно длиннее (почти 12.5 m), а кусок как можно короче (0.35 m). $12.5 \\div 0.35 = \\frac{250}{7} \\approx 35.7$. Полных кусков 35.",
+    "whyWrong": {
+      "A": "взяли самую короткую верёвку и самые длинные куски: это наименьшее число",
+      "B": "верхнюю границу взяли и для верёвки, и для куска",
+      "C": "поделили округлённые значения, не учитывая границы",
+      "E": "35.7 округлили вверх, но нужны только целые куски"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-10",
+    "type": "m_number",
+    "passage": "",
+    "question": "Trams on three routes leave a depot every 12 minutes, every 18 minutes and every 20 minutes. One tram on each route leaves at 06:00. How many times from 06:00 to midnight, including both of these times, do trams on all three routes leave together?",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "7"
+      },
+      {
+        "key": "C",
+        "text": "19"
+      },
+      {
+        "key": "D",
+        "text": "31"
+      },
+      {
+        "key": "E",
+        "text": "541"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$12 = 2^2 \\times 3$, $18 = 2 \\times 3^2$, $20 = 2^2 \\times 5$, поэтому LCM $= 2^2 \\times 3^2 \\times 5 = 180$ минут, то есть 3 часа. С 06:00 до 24:00 проходит 18 часов, это 6 интервалов. Моментов на один больше, чем интервалов: 7.",
+    "whyWrong": {
+      "A": "забыли посчитать самый первый выезд в 06:00",
+      "C": "взяли LCM только для 12 и 20 (60 минут)",
+      "D": "взяли LCM только для 12 и 18 (36 минут)",
+      "E": "вместо LCM взяли HCF, то есть 2 минуты"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-11",
+    "type": "m_number",
+    "passage": "",
+    "question": "Three-digit numbers are formed using the digits 0, 2, 3, 5 and 7. No digit is used more than once in a number, and the first digit is not 0. How many of these numbers are multiples of 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "12"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Кратное 5 заканчивается на 0 или на 5, считаем отдельно. На конце 0: $4 \\times 3 = 12$ чисел. На конце 5: первая цифра 2, 3 или 7 (3 способа), вторая любая из трёх оставшихся, включая 0: $3 \\times 3 = 9$. Всего $12 + 9 = 21$.",
+    "whyWrong": {
+      "A": "посчитали только числа, которые заканчиваются на 0",
+      "B": "запрет нуля в начале применили и к числам, где 0 уже стоит в конце",
+      "D": "для чисел с 5 на конце разрешили 0 на первом месте",
+      "E": "разрешили повторять цифры"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-12",
+    "type": "m_number",
+    "passage": "",
+    "question": "An empty tank has a volume of $V$ m³. Water flows into it at a constant rate of $x$ litres per minute. Which expression gives the time, in hours, needed to fill the tank?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{50V}{3x}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5V}{3x}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1000V}{x}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3x}{50V}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{60000V}{x}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "В 1 m³ 1000 литров, поэтому объём бака $1000V$ литров. Время в минутах: $\\frac{1000V}{x}$. Чтобы получить часы, делим на 60: $\\frac{1000V}{60x} = \\frac{50V}{3x}$.",
+    "whyWrong": {
+      "B": "считали, что в 1 m³ 100 литров, а их 1000",
+      "C": "это время в минутах, а не в часах",
+      "D": "перевернули дробь: поделили скорость на объём",
+      "E": "при переводе минут в часы умножили на 60 вместо деления"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-13",
+    "type": "m_number",
+    "passage": "",
+    "question": "A solid cuboid measures 20 cm by 30 cm by 50 cm. When it rests on a 30 cm by 50 cm face, the pressure on the ground is 800 N/m². What is the pressure, in N/cm², when it rests on a 20 cm by 30 cm face? (pressure = force ÷ area)",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.032"
+      },
+      {
+        "key": "B",
+        "text": "0.08"
+      },
+      {
+        "key": "C",
+        "text": "0.12"
+      },
+      {
+        "key": "D",
+        "text": "0.2"
+      },
+      {
+        "key": "E",
+        "text": "20"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Вес не меняется: $800 \\times 0.3 \\times 0.5 = 120$ N. Площадь новой грани $20 \\times 30 = 600$ cm². Давление $\\frac{120}{600} = 0.2$ N/cm². Удобно сразу считать площадь в cm², тогда давление не надо переводить.",
+    "whyWrong": {
+      "A": "изменили давление в обратную сторону: площадь меньше, значит давление больше",
+      "B": "просто перевели 800 N/m² в N/cm², не учитывая новую грань",
+      "C": "взяли грань 20 cm на 50 cm",
+      "E": "поделили на 100 вместо 10 000: в 1 m² 10 000 cm²"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-14",
+    "type": "m_number",
+    "passage": "",
+    "question": "Which of the following is the best estimate of $\\frac{\\sqrt{82} \\times 19.7^2}{0.0502 \\times \\pi^2}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "720"
+      },
+      {
+        "key": "B",
+        "text": "1800"
+      },
+      {
+        "key": "C",
+        "text": "7200"
+      },
+      {
+        "key": "D",
+        "text": "24 000"
+      },
+      {
+        "key": "E",
+        "text": "72 000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Округляем: $\\sqrt{82} \\approx 9$, $19.7^2 \\approx 400$, $0.0502 \\approx 0.05$, $\\pi^2 \\approx 10$. Получаем $\\frac{9 \\times 400}{0.05 \\times 10} = \\frac{3600}{0.5} = 7200$. Деление на 0.5 удваивает число.",
+    "whyWrong": {
+      "A": "ошиблись в порядке: 0.05 приняли за 0.5",
+      "B": "умножили на 0.5 вместо деления на 0.5",
+      "D": "взяли $\\pi^2 \\approx 3$, забыв про квадрат",
+      "E": "потеряли множитель $\\pi^2 \\approx 10$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-15",
+    "type": "m_number",
+    "passage": "$p$ and $q$ are two different prime numbers, both greater than 2.\n\nI. $pq + 1$ is not prime.\n\nII. $p + q + 1$ is prime.\n\nIII. $p^2q$ has exactly 6 positive factors.",
+    "question": "Which of the following statements must be true?",
+    "options": [
+      {
+        "key": "A",
+        "text": "I only"
+      },
+      {
+        "key": "B",
+        "text": "II only"
+      },
+      {
+        "key": "C",
+        "text": "III only"
+      },
+      {
+        "key": "D",
+        "text": "I and II only"
+      },
+      {
+        "key": "E",
+        "text": "I and III only"
+      }
+    ],
+    "answer": "E",
+    "explanation": "I: оба числа нечётные, значит $pq$ нечётное, а $pq+1$ чётное и больше 2, то есть составное. Верно. II: контрпример $3+5+1 = 9$. Неверно. III: делители имеют вид $p^a q^b$, где $a$ равно 0, 1 или 2, а $b$ равно 0 или 1, всего $3 \\times 2 = 6$. Верно.",
+    "whyWrong": {
+      "A": "пропустили III: у $p^2q$ всегда $3 \\times 2 = 6$ делителей",
+      "B": "II ломается на $p = 3$, $q = 5$: получается 9",
+      "C": "пропустили I: $pq + 1$ чётное и больше 2",
+      "D": "II неверно при $p = 3$, $q = 5$, а III верно всегда"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-16",
+    "type": "m_number",
+    "passage": "",
+    "question": "The highest common factor of two positive integers is 12 and their lowest common multiple is 720. What is the smallest possible difference between the two integers?",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "48"
+      },
+      {
+        "key": "C",
+        "text": "84"
+      },
+      {
+        "key": "D",
+        "text": "132"
+      },
+      {
+        "key": "E",
+        "text": "204"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Пусть числа $12a$ и $12b$, где $a$ и $b$ взаимно просты. LCM $= 12ab = 720$, значит $ab = 60$. Взаимно простые пары: 1 и 60, 3 и 20, 4 и 15, 5 и 12. Ближе всего 5 и 12: числа 60 и 144, разность 84.",
+    "whyWrong": {
+      "A": "нашли разность взаимно простых частей 12 и 5, но не умножили на HCF",
+      "B": "взяли 6 и 10: они не взаимно простые, и HCF был бы 24",
+      "D": "взяли пару 4 и 15: подходит, но разность не наименьшая",
+      "E": "взяли пару 3 и 20 (или сумму чисел 60 и 144)"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-17",
+    "type": "m_number",
+    "passage": "",
+    "question": "A rectangle has area 8 cm² and width $(3-\\sqrt{5})$ cm. What is the square of the length of its diagonal, in cm²?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$70$"
+      },
+      {
+        "key": "B",
+        "text": "$60+18\\sqrt{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$56+24\\sqrt{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$70+18\\sqrt{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$70+30\\sqrt{5}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Длина: $\\frac{8}{3-\\sqrt{5}} = \\frac{8(3+\\sqrt{5})}{9-5} = 6+2\\sqrt{5}$. По теореме Пифагора квадрат диагонали равен $(3-\\sqrt{5})^2 + (6+2\\sqrt{5})^2 = (14-6\\sqrt{5}) + (56+24\\sqrt{5}) = 70+18\\sqrt{5}$.",
+    "whyWrong": {
+      "A": "возвели в квадрат каждое слагаемое и забыли удвоенные произведения",
+      "B": "$(2\\sqrt{5})^2$ посчитали как 10 вместо 20",
+      "C": "это квадрат только длины, без квадрата ширины",
+      "E": "потеряли минус: $(3-\\sqrt{5})^2 = 14 - 6\\sqrt{5}$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-18",
+    "type": "m_number",
+    "passage": "",
+    "question": "How many positive factors of $6^4 \\times 10^3$ are cube numbers? (1 is a cube number.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "7"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "160"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Собираем простые множители: $6^4 \\times 10^3 = 2^7 \\times 3^4 \\times 5^3$. В кубе все показатели кратны 3. Для двойки подходят 0, 3, 6 (3 варианта), для тройки 0, 3 (2 варианта), для пятёрки 0, 3 (2 варианта). Всего $3 \\times 2 \\times 2 = 12$.",
+    "whyWrong": {
+      "A": "не учли показатель 0, то есть что простой множитель может отсутствовать",
+      "B": "сложили варианты $3+2+2$ вместо умножения",
+      "D": "посчитали делители, которые являются квадратами",
+      "E": "посчитали все делители"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-19",
+    "type": "m_number",
+    "passage": "",
+    "question": "$a$ and $b$ are digits such that $0.\\dot{a}\\dot{b} + 0.\\dot{b}\\dot{a} = \\frac{4}{3}$. (For example, $0.\\dot{2}\\dot{7} = 0.272727\\ldots$) What is the largest possible value of $0.\\dot{a}\\dot{b}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{13}{33}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{28}{33}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{93}{100}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{31}{33}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Две повторяющиеся цифры дают знаменатель 99: $0.\\dot{a}\\dot{b} = \\frac{10a+b}{99}$. Сумма равна $\\frac{11(a+b)}{99} = \\frac{a+b}{9} = \\frac{12}{9}$, значит $a+b = 12$. Наибольшее значение при $a = 9$, $b = 3$: $\\frac{93}{99} = \\frac{31}{33}$.",
+    "whyWrong": {
+      "A": "это $\\frac{39}{99}$, наименьшее возможное значение",
+      "B": "решили, что слагаемые равны: $\\frac{66}{99}$, это не максимум",
+      "C": "это $\\frac{84}{99}$: цифры 8 и 4 подходят, но 9 и 3 дают больше",
+      "D": "перевели 0.93 как конечную дробь"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mnu-20",
+    "type": "m_number",
+    "passage": "The numbers $p = a \\times 10^m$ and $q = b \\times 10^n$ are both written in standard form.\n\nI. When $p \\div q$ is written in standard form, the power of 10 is $m - n$.\n\nII. If $m > n$, then $p > q$.\n\nIII. When $pq$ is written in standard form, the power of 10 is either $m + n$ or $m + n + 1$.",
+    "question": "Which of the following statements must be true?",
+    "options": [
+      {
+        "key": "A",
+        "text": "I only"
+      },
+      {
+        "key": "B",
+        "text": "II only"
+      },
+      {
+        "key": "C",
+        "text": "III only"
+      },
+      {
+        "key": "D",
+        "text": "I and III only"
+      },
+      {
+        "key": "E",
+        "text": "II and III only"
+      }
+    ],
+    "answer": "E",
+    "explanation": "По определению $1 \\le a < 10$ и $1 \\le b < 10$. I: если $a < b$, то $\\frac{a}{b} < 1$ и показатель станет $m-n-1$. Неверно. II: $q < 10^{n+1} \\le 10^m \\le p$. Верно. III: $1 \\le ab < 100$, поэтому показатель либо $m+n$, либо на 1 больше. Верно.",
+    "whyWrong": {
+      "A": "I неверно, если $a < b$: $\\frac{2 \\times 10^5}{4 \\times 10^2} = 5 \\times 10^2$",
+      "B": "пропустили III: $1 \\le ab < 100$, других случаев нет",
+      "C": "пропустили II: $p \\ge 10^m$, а $q < 10^{n+1} \\le 10^m$",
+      "D": "I неверно при $a < b$, а II верно всегда"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,796 @@
+[
+  {
+    "id": "man-01",
+    "type": "m_angles",
+    "passage": "",
+    "question": "In the diagram, $AB$ is parallel to $CD$. The point $E$ lies between the two lines, to the right of $A$ and $C$. Angle $BAE = 38^\\circ$ and angle $DCE = 54^\\circ$. What is the size of the acute or obtuse angle $AEC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$16^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$88^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$92^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$126^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$142^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Проведи через $E$ прямую, параллельную $AB$ и $CD$. Она делит угол $AEC$ на две части, и каждая равна данному углу как накрест лежащая (alternate angles): $38^\\circ$ и $54^\\circ$. Значит, $\\angle AEC = 38^\\circ + 54^\\circ = 92^\\circ$.",
+    "whyWrong": {
+      "A": "углы вычли ($54^\\circ-38^\\circ$), а их надо сложить",
+      "B": "лишний шаг: $180^\\circ - 92^\\circ$, как будто углы односторонние",
+      "D": "это $180^\\circ-54^\\circ$: учтён только один из двух углов",
+      "E": "это $180^\\circ-38^\\circ$: учтён только один из двух углов"
+    },
+    "difficulty": 1,
+    "image": "img/man-01.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-02",
+    "type": "m_angles",
+    "passage": "",
+    "question": "In a regular polygon, each interior angle is $140^\\circ$ larger than each exterior angle. How many sides does the polygon have?",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "36"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Внутренний и внешний углы в сумме дают $180^\\circ$, а их разность равна $140^\\circ$. Значит, внешний угол равен $(180^\\circ-140^\\circ)\\div 2 = 20^\\circ$. Сумма внешних углов всегда $360^\\circ$, поэтому сторон $360 \\div 20 = 18$.",
+    "whyWrong": {
+      "A": "внешний угол взят равным $180^\\circ-140^\\circ=40^\\circ$, то есть $140^\\circ$ приняли за внутренний угол",
+      "C": "это величина внешнего угла в градусах, а не число сторон",
+      "D": "внешний угол поделили пополам лишний раз: $360\\div 10$",
+      "E": "это просто $180-140$, а не число сторон"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-03",
+    "type": "m_angles",
+    "passage": "",
+    "question": "In triangle $ABC$, $AB = AC$. The side $BC$ is extended beyond $C$ to the point $D$, and angle $ACD = 118^\\circ$. What is the size of angle $BAC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$56^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$59^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$62^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$118^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$124^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Углы на прямой: $\\angle ACB = 180^\\circ-118^\\circ = 62^\\circ$. Так как $AB=AC$, углы при основании $BC$ равны, и $\\angle ABC$ тоже $62^\\circ$. Тогда $\\angle BAC = 180^\\circ - 2\\cdot 62^\\circ = 56^\\circ$.",
+    "whyWrong": {
+      "B": "угол $62^\\circ$ приняли за угол при вершине: $(180^\\circ-62^\\circ)\\div 2$",
+      "C": "это угол при основании $ACB$, а не угол при вершине $A$",
+      "D": "это сам внешний угол из условия",
+      "E": "это $2\\cdot 62^\\circ$: забыли вычесть из $180^\\circ$"
+    },
+    "difficulty": 1,
+    "image": "img/man-03.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-04",
+    "type": "m_angles",
+    "passage": "",
+    "question": "The point $P(5, -2)$ is reflected in the line $y = x$. The image is then translated by the vector $\\begin{pmatrix}-3\\\\1\\end{pmatrix}$. What are the coordinates of the final point?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(2, 3)$"
+      },
+      {
+        "key": "B",
+        "text": "$(2, -1)$"
+      },
+      {
+        "key": "C",
+        "text": "$(-1, 2)$"
+      },
+      {
+        "key": "D",
+        "text": "$(-1, -4)$"
+      },
+      {
+        "key": "E",
+        "text": "$(-5, 6)$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Отражение в прямой $y=x$ меняет координаты местами: $(5,-2)\\to(-2,5)$. Затем сдвиг: $x$ уменьшается на 3, $y$ растёт на 1, получаем $(-5,6)$. Порядок шагов важен: сначала отражение, потом сдвиг.",
+    "whyWrong": {
+      "A": "отразили в оси $x$ вместо прямой $y=x$",
+      "B": "сделали только сдвиг, отражение пропустили",
+      "C": "перепутан порядок: сначала сдвиг, потом отражение",
+      "D": "отразили в прямой $y=-x$: координаты поменяли местами и сменили знаки"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-05",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$TA$ and $TB$ are tangents to a circle with centre $O$, touching the circle at $A$ and $B$. Angle $ATB = 48^\\circ$. What is the size of angle $OAB$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$24^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$42^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$48^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$66^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$132^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Касательные из одной точки равны: $TA=TB$, поэтому $\\angle TAB = (180^\\circ-48^\\circ)\\div 2 = 66^\\circ$. Радиус перпендикулярен касательной: $\\angle OAT = 90^\\circ$. Значит, $\\angle OAB = 90^\\circ-66^\\circ = 24^\\circ$.",
+    "whyWrong": {
+      "B": "это $90^\\circ-48^\\circ$: из прямого угла вычли угол $ATB$, а надо вычесть угол $TAB$",
+      "C": "решили, что угол $OAB$ равен углу между касательными; на самом деле он вдвое меньше",
+      "D": "это угол $TAB$ между касательной и хордой, а нужен угол между радиусом и хордой",
+      "E": "это угол $AOB$ в центре"
+    },
+    "difficulty": 1,
+    "image": "img/man-05.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-06",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$A$, $B$, $C$ and $D$ lie, in that order, on a circle. $AB$ is a diameter of the circle and angle $BAC = 35^\\circ$. What is the size of angle $ADC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$35^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$55^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$110^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$125^\\circ$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$AB$ — диаметр, поэтому $\\angle ACB = 90^\\circ$, и $\\angle ABC = 180^\\circ-90^\\circ-35^\\circ = 55^\\circ$. $ABCD$ — вписанный четырёхугольник, его противоположные углы в сумме дают $180^\\circ$. Значит, $\\angle ADC = 180^\\circ-55^\\circ = 125^\\circ$.",
+    "whyWrong": {
+      "A": "углы $BAC$ и $ADC$ опираются на разные дуги, они не равны",
+      "B": "это угол $ABC$: противоположный угол вписанного четырёхугольника не равен ему, а дополняет до $180^\\circ$",
+      "C": "прямой угол — это $ACB$, он опирается на диаметр; $ADC$ на диаметр не опирается",
+      "D": "угол $ABC$ удвоили, как будто $ADC$ — центральный угол"
+    },
+    "difficulty": 1,
+    "image": "img/man-06.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-07",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$ABCDE$ is a regular pentagon. The square $ABXY$ is drawn inside the pentagon, with side $AB$ in common. What is the size of angle $DEY$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$18^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$27^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$36^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$54^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$81^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Угол правильного пятиугольника $108^\\circ$, угол квадрата $90^\\circ$, поэтому $\\angle EAY = 108^\\circ-90^\\circ = 18^\\circ$. Стороны $AE$, $AB$ и $AY$ равны, значит треугольник $AEY$ равнобедренный: $\\angle AEY = (180^\\circ-18^\\circ)\\div 2 = 81^\\circ$. Тогда $\\angle DEY = 108^\\circ-81^\\circ = 27^\\circ$.",
+    "whyWrong": {
+      "A": "это угол $EAY$, первый шаг решения",
+      "C": "это $108^\\circ-72^\\circ$: из угла пятиугольника вычли внешний угол, а не $\\angle AEY$",
+      "D": "решили, что $EY$ делит угол пятиугольника пополам",
+      "E": "это угол $AEY$, его ещё надо вычесть из $108^\\circ$"
+    },
+    "difficulty": 2,
+    "image": "img/man-07.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-08",
+    "type": "m_angles",
+    "passage": "",
+    "question": "Three of the interior angles of a convex polygon are $120^\\circ$, $130^\\circ$ and $140^\\circ$. Each of the other interior angles is $165^\\circ$. How many sides does the polygon have?",
+    "options": [
+      {
+        "key": "A",
+        "text": "14"
+      },
+      {
+        "key": "B",
+        "text": "17"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "27"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Удобнее считать внешние углы: $60^\\circ+50^\\circ+40^\\circ = 150^\\circ$. Сумма всех внешних углов $360^\\circ$, на остальные приходится $210^\\circ$, и каждый из них равен $180^\\circ-165^\\circ=15^\\circ$. Это $210\\div 15 = 14$ углов, а всего сторон $14+3 = 17$.",
+    "whyWrong": {
+      "A": "посчитали только углы по $165^\\circ$ и забыли прибавить первые три",
+      "C": "взяли $360\\div 15 = 24$ и просто вычли 3 угла",
+      "D": "решили, что все углы равны $165^\\circ$: $360\\div 15$",
+      "E": "все $360^\\circ$ отдали углам по $15^\\circ$, а потом прибавили ещё 3"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-09",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$ABCD$ is a square. The point $E$ lies on $BC$ and the point $F$ lies on $CD$ so that $BE = CF$. The lines $AE$ and $BF$ cross at $P$. Angle $BAE = 27^\\circ$. What is the size of angle $PFD$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$27^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$54^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$63^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$117^\\circ$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Треугольники $ABE$ и $BCF$ равны по двум сторонам и углу между ними (SAS): $AB=BC$, $BE=CF$, прямые углы при $B$ и $C$. Поэтому $\\angle CBF = \\angle BAE = 27^\\circ$, и $\\angle BFC = 90^\\circ-27^\\circ = 63^\\circ$. Углы $BFC$ и $PFD$ лежат на прямой $CD$: $\\angle PFD = 180^\\circ-63^\\circ = 117^\\circ$.",
+    "whyWrong": {
+      "A": "это угол $CBF$, равный данному, а не угол при $F$",
+      "B": "данный угол просто удвоили",
+      "C": "это угол $BFC$ по другую сторону от прямой $BF$",
+      "D": "прямой угол — при точке $P$, между $AE$ и $BF$, а не при $F$"
+    },
+    "difficulty": 2,
+    "image": "img/man-09.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-10",
+    "type": "m_angles",
+    "passage": "",
+    "question": "An enlargement with scale factor $-\\frac{1}{2}$ maps the point $P(8, 3)$ to the point $P^\\prime(-1, 9)$. What is the image of the point $Q(6, 1)$ under the same enlargement?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(4, 4)$"
+      },
+      {
+        "key": "B",
+        "text": "$(0, 10)$"
+      },
+      {
+        "key": "C",
+        "text": "$(-3, 7)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\left(-3, -\\frac{1}{2}\\right)$"
+      },
+      {
+        "key": "E",
+        "text": "$(-6, 19)$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Отрезок $PQ$ переходит в отрезок, умноженный на $-\\frac{1}{2}$. Вектор от $P$ к $Q$ равен $(-2,-2)$, значит вектор от $P^\\prime$ к образу $Q$ равен $(1,1)$. Образ: $(-1+1,\\ 9+1) = (0,10)$. Проверка через центр: он в точке $(2,7)$, и $(2,7)-\\frac{1}{2}(4,-6) = (0,10)$.",
+    "whyWrong": {
+      "A": "центр $(2,7)$ верный, но взяли коэффициент $+\\frac{1}{2}$ и потеряли минус",
+      "C": "сдвинули $Q$ на тот же вектор, что и $P$: это перенос, а не гомотетия",
+      "D": "умножили координаты $Q$ на $-\\frac{1}{2}$, как будто центр в начале координат",
+      "E": "взяли коэффициент $-2$ вместо $-\\frac{1}{2}$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-11",
+    "type": "m_angles",
+    "passage": "",
+    "question": "The points $A$, $B$ and $T$ lie on a circle, and $BA = BT$. The line $PTQ$ is the tangent to the circle at $T$, with $P$ on the same side of $T$ as $A$. Angle $PTA = 52^\\circ$. What is the size of angle $BTQ$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$38^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$52^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$64^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$76^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$128^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "По теореме об угле между касательной и хордой (alternate segment theorem) $\\angle ABT = \\angle PTA = 52^\\circ$. Так как $BA=BT$, углы при основании $AT$ равны: $\\angle BAT = (180^\\circ-52^\\circ)\\div 2 = 64^\\circ$. По той же теореме $\\angle BTQ = \\angle BAT = 64^\\circ$.",
+    "whyWrong": {
+      "A": "это $90^\\circ-52^\\circ$, как будто $AT$ или $BT$ проходит через центр",
+      "B": "углы при касательной приняли равными, но это было бы верно только при $TA=TB$",
+      "D": "перепутали равные стороны: взяли $AB=AT$, тогда $180^\\circ-2\\cdot 52^\\circ$",
+      "E": "это угол $ATQ$ целиком, $180^\\circ-52^\\circ$; из него надо вычесть угол $ATB$"
+    },
+    "difficulty": 2,
+    "image": "img/man-11.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-12",
+    "type": "m_angles",
+    "passage": "",
+    "question": "The points $A$, $B$ and $C$ lie on a circle with centre $O$. The point $B$ is on the minor arc $AC$ and angle $ABC = 112^\\circ$. What is the size of angle $OAC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$22^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$34^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$44^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$56^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$68^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Угол $ABC$ опирается на большую дугу $AC$, поэтому центральный угол с той же стороны (reflex) равен $2\\cdot 112^\\circ = 224^\\circ$. Тогда $\\angle AOC = 360^\\circ-224^\\circ = 136^\\circ$. Треугольник $OAC$ равнобедренный ($OA=OC$), значит $\\angle OAC = (180^\\circ-136^\\circ)\\div 2 = 22^\\circ$.",
+    "whyWrong": {
+      "B": "приняли $\\angle AOC = 112^\\circ$: $(180^\\circ-112^\\circ)\\div 2$",
+      "C": "это сумма двух углов при основании, $180^\\circ-136^\\circ$; забыли поделить пополам",
+      "D": "это $112^\\circ\\div 2$: центральный и вписанный углы перепутаны местами",
+      "E": "это вписанный угол с другой стороны хорды, $180^\\circ-112^\\circ$"
+    },
+    "difficulty": 2,
+    "image": "img/man-12.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-13",
+    "type": "m_angles",
+    "passage": "",
+    "question": "A shape is reflected in the line $x = k$. The image is then reflected in the line $x = 5$. The final result is the same as translating the original shape by the vector $\\begin{pmatrix}-6\\\\0\\end{pmatrix}$. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$8$"
+      },
+      {
+        "key": "D",
+        "text": "$11$"
+      },
+      {
+        "key": "E",
+        "text": "$17$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Отражение в прямой $x=k$ переводит $x$ в $2k-x$, а второе отражение даёт $10-(2k-x) = x+10-2k$. Это сдвиг на $10-2k$, и он равен $-6$. Значит, $2k=16$, $k=8$. Правило: два отражения в параллельных прямых дают сдвиг на удвоенное расстояние между ними, в направлении от первой прямой ко второй.",
+    "whyWrong": {
+      "A": "это $5-6$: забыли, что сдвиг вдвое больше расстояния, и перепутали направление",
+      "B": "расстояние 3 верное, но направление обратное: при $k=2$ сдвиг был бы $+6$",
+      "D": "это $5+6$: расстояние между прямыми приняли равным всему сдвигу",
+      "E": "это $5+12$: сдвиг удвоили, а надо делить на 2"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-14",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$ABCD$ is a parallelogram with angle $ADC = 104^\\circ$. The point $E$ lies on side $DC$ so that $AE$ bisects angle $DAB$ and $BE = BC$. What is the size of angle $AEB$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$28^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$38^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$52^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$66^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$76^\\circ$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Соседние углы параллелограмма дают $180^\\circ$: $\\angle DAB = \\angle DCB = 76^\\circ$. Биссектриса: $\\angle EAB = 38^\\circ$, и $\\angle DEA = 38^\\circ$ как накрест лежащий. Из $BE=BC$ следует $\\angle BEC = \\angle BCE = 76^\\circ$. На прямой $DC$: $\\angle AEB = 180^\\circ-38^\\circ-76^\\circ = 66^\\circ$.",
+    "whyWrong": {
+      "A": "это угол $EBC$ в равнобедренном треугольнике $BEC$",
+      "B": "это угол $DEA$, только одна из трёх частей развёрнутого угла при $E$",
+      "C": "пополам поделили угол $104^\\circ$, но $AE$ делит угол $DAB = 76^\\circ$",
+      "E": "это угол $BEC$ при основании равнобедренного треугольника"
+    },
+    "difficulty": 2,
+    "image": "img/man-14.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-15",
+    "type": "m_angles",
+    "passage": "",
+    "question": "In triangles $ABC$ and $PQR$, $AB = PQ = 7$ cm and $BC = QR = 5$ cm. Consider three possible extra facts:\n\nI. Angle $BAC$ = angle $QPR$ = $40^\\circ$\n\nII. Angle $ABC$ = angle $PQR$ = $40^\\circ$\n\nIII. Angle $BCA$ = angle $QRP$ = $90^\\circ$\n\nWhich of these facts, taken on its own, is enough to guarantee that the two triangles are congruent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "II only"
+      },
+      {
+        "key": "B",
+        "text": "III only"
+      },
+      {
+        "key": "C",
+        "text": "I and II only"
+      },
+      {
+        "key": "D",
+        "text": "II and III only"
+      },
+      {
+        "key": "E",
+        "text": "I, II and III"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Во II угол лежит между данными сторонами — это признак SAS, треугольники равны. В III угол прямой, $AB$ — гипотенуза, $BC$ — катет: это признак RHS. В I угол лежит против стороны 5 см, не между сторонами (SSA): сторону 5 см можно «качнуть» в два положения и получить два разных треугольника, поэтому равенство не гарантировано.",
+    "whyWrong": {
+      "A": "пропущен признак RHS: прямой угол, гипотенуза и катет тоже фиксируют треугольник",
+      "B": "пропущен признак SAS: в факте II угол лежит между данными сторонами",
+      "C": "факт I — это SSA, такого признака нет; а RHS в факте III пропущен",
+      "E": "факт I (SSA) лишний: угол не лежит между данными сторонами, возможны два разных треугольника"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-16",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$TA$ and $TB$ are tangents to a circle with centre $O$, touching it at $A$ and $B$. The point $C$ lies on the major arc $AB$ so that $AC$ is parallel to $TB$. Angle $ATB = 44^\\circ$. What is the size of angle $OAC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$22^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$34^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$44^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$46^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$68^\\circ$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$TA=TB$, поэтому $\\angle TAB = \\angle TBA = (180^\\circ-44^\\circ)\\div 2 = 68^\\circ$. Так как $AC \\parallel TB$, $\\angle CAB = \\angle ABT = 68^\\circ$ (накрест лежащие). Радиус перпендикулярен касательной: $\\angle OAB = 90^\\circ-68^\\circ = 22^\\circ$. Значит, $\\angle OAC = 68^\\circ-22^\\circ = 46^\\circ$.",
+    "whyWrong": {
+      "A": "это угол $OAB$, его ещё надо вычесть из $\\angle CAB$",
+      "B": "решили, что $OA$ делит угол $CAB = 68^\\circ$ пополам",
+      "C": "это угол $ABC$ (он равен углу при $T$), а не $OAC$",
+      "E": "это весь угол $CAB$, из него надо вычесть $\\angle OAB$"
+    },
+    "difficulty": 3,
+    "image": "img/man-16.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-17",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$ABCD$ is a cyclic quadrilateral. The sides $AB$ and $DC$ are extended to meet at $E$, with $B$ between $A$ and $E$. The sides $AD$ and $BC$ are extended to meet at $F$, with $D$ between $A$ and $F$. Angle $AED = 34^\\circ$ and angle $AFB = 42^\\circ$. What is the size of angle $BCD$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$38^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$52^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$76^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$104^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$128^\\circ$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Обозначь $\\angle BAD = x$. Из треугольника $AED$: $\\angle ADC = 180^\\circ-x-34^\\circ$. Из треугольника $AFB$: $\\angle ABC = 180^\\circ-x-42^\\circ$. Это противоположные углы вписанного четырёхугольника, их сумма $180^\\circ$: $360^\\circ-2x-76^\\circ = 180^\\circ$, откуда $x = 52^\\circ$. Тогда $\\angle BCD = 180^\\circ-52^\\circ = 128^\\circ$.",
+    "whyWrong": {
+      "A": "это полусумма данных углов, $(34^\\circ+42^\\circ)\\div 2$",
+      "B": "это угол $BAD$, а нужен противоположный ему",
+      "C": "данные углы просто сложили",
+      "D": "это $180^\\circ-76^\\circ = 2x$: забыли поделить на 2 и взять противоположный угол"
+    },
+    "difficulty": 3,
+    "image": "img/man-17.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-18",
+    "type": "m_angles",
+    "passage": "",
+    "question": "A rotation of $90^\\circ$ anticlockwise about some centre maps the point $A(6, 1)$ to the point $A^\\prime(4, 7)$. What is the image of the point $B(-1, 4)$ under the same rotation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(-4, -1)$"
+      },
+      {
+        "key": "B",
+        "text": "$(-3, 10)$"
+      },
+      {
+        "key": "C",
+        "text": "$(1, 0)$"
+      },
+      {
+        "key": "D",
+        "text": "$(3, 6)$"
+      },
+      {
+        "key": "E",
+        "text": "$(7, 14)$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Поворот на $90^\\circ$ против часовой стрелки превращает вектор $(a,b)$ в $(-b,a)$, центр искать не обязательно. Вектор от $A$ к $B$ равен $(-7,3)$, после поворота он станет $(-3,-7)$. Откладываем его от $A^\\prime$: $(4-3,\\ 7-7) = (1,0)$. Проверка: центр поворота — точка $(2,3)$.",
+    "whyWrong": {
+      "A": "повернули $B$ вокруг начала координат, но центр поворота не там",
+      "B": "сдвинули $B$ на вектор от $A$ к $A^\\prime$: это перенос, а не поворот",
+      "D": "центр $(2,3)$ верный, но $B$ повернули по часовой стрелке",
+      "E": "повернули по часовой стрелке: вектор $(-7,3)$ превратили в $(3,7)$"
+    },
+    "difficulty": 3,
+    "image": "img/man-18.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-19",
+    "type": "m_angles",
+    "passage": "",
+    "question": "$ABCDEFGHI$ is a regular nonagon (nine sides) whose vertices lie on a circle. The diagonals $AD$ and $BG$ cross at $X$. What is the size of angle $AXB$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$40^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$70^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$80^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$100^\\circ$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Девять вершин делят окружность на равные дуги по $40^\\circ$. В треугольнике $AXB$: $\\angle BAD$ опирается на дугу $BD = 80^\\circ$, он равен $40^\\circ$; $\\angle ABG$ опирается на дугу $AG$ (через $H$ и $I$) $= 120^\\circ$, он равен $60^\\circ$. Значит, $\\angle AXB = 180^\\circ-40^\\circ-60^\\circ = 80^\\circ$.",
+    "whyWrong": {
+      "A": "это центральный угол на одну сторону (и угол $BAD$), а не угол при $X$",
+      "B": "это угол $ABG$, промежуточный шаг",
+      "C": "это половина внутреннего угла девятиугольника, $140^\\circ\\div 2$",
+      "E": "это смежный угол $BXD$, $180^\\circ-80^\\circ$"
+    },
+    "difficulty": 3,
+    "image": "img/man-19.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "man-20",
+    "type": "m_angles",
+    "passage": "",
+    "question": "A circle touches the sides $BC$, $CA$ and $AB$ of triangle $ABC$ at $D$, $E$ and $F$ respectively. The angles of triangle $DEF$ are in the ratio $5:6:7$. What is the size of the largest angle of triangle $ABC$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$40^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$70^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$80^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$100^\\circ$"
+      },
+      {
+        "key": "E",
+        "text": "$110^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Углы треугольника $DEF$: $180^\\circ\\div 18 = 10^\\circ$ на часть, то есть $50^\\circ$, $60^\\circ$, $70^\\circ$. По теореме об угле между касательной и хордой углы $AEF$ и $AFE$ равны углу $EDF$, поэтому $\\angle A = 180^\\circ-2\\angle EDF$, и так же для других вершин. Самый большой угол $ABC$ соответствует самому маленькому углу $DEF$: $180^\\circ-2\\cdot 50^\\circ = 80^\\circ$.",
+    "whyWrong": {
+      "A": "взяли наибольший угол $70^\\circ$: $180^\\circ-140^\\circ$ — это наименьший угол $ABC$",
+      "B": "это наибольший угол треугольника $DEF$, а не $ABC$",
+      "D": "угол $50^\\circ$ просто удвоили; это центральный угол $EOF$, не угол при вершине",
+      "E": "это $180^\\circ-70^\\circ$: $AEDF$ не является вписанным четырёхугольником"
+    },
+    "difficulty": 3,
+    "image": "img/man-20.svg",
+    "source": "original",
+    "confidence": "high"
+  }
+]

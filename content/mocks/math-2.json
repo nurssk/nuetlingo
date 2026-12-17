@@ -1,0 +1,1202 @@
+{
+  "id": "math-2",
+  "title": "Math · Вариант 2",
+  "source": "original",
+  "minutes": 60,
+  "items": [
+    {
+      "id": "math-2-01",
+      "type": "m_number",
+      "passage": "",
+      "question": "What is the value of $2\\frac13-1\\frac12\\div\\frac94$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-1\\frac{1}{24}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{10}{27}$"
+        },
+        {
+          "key": "C",
+          "text": "$1\\frac23$"
+        },
+        {
+          "key": "D",
+          "text": "$3$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Сначала деление: $1\\frac12\\div\\frac94=\\frac32\\times\\frac49=\\frac23$. Потом вычитание: $2\\frac13-\\frac23=\\frac73-\\frac23=\\frac53=1\\frac23$.",
+      "whyWrong": {
+        "A": "вместо деления выполнено умножение: $\\frac32\\times\\frac94=\\frac{27}{8}$",
+        "B": "нарушен порядок действий: сначала вычтено, потом разделено",
+        "D": "$\\frac23$ прибавлено, а не вычтено"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-02",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "Which of the following is equivalent to $(3x-2)^2-(x+1)(9x-4)$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$8-17x$"
+        },
+        {
+          "key": "B",
+          "text": "$-17x$"
+        },
+        {
+          "key": "C",
+          "text": "$8-7x$"
+        },
+        {
+          "key": "D",
+          "text": "$8-5x$"
+        },
+        {
+          "key": "E",
+          "text": "$18x^2-7x$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "$(3x-2)^2=9x^2-12x+4$. $(x+1)(9x-4)=9x^2+5x-4$. Вычитаем, меняя все знаки второй скобки: $9x^2-12x+4-9x^2-5x+4=8-17x$. Проверка при $x=0$: $4-(-4)=8$.",
+      "whyWrong": {
+        "B": "не сменён знак у $-4$ второй скобки: взято $4-4$ вместо $4+4$",
+        "C": "не сменён знак у $5x$: взято $-12x+5x$ вместо $-12x-5x$",
+        "D": "потерян удвоенный член: взято $(3x-2)^2=9x^2+4$",
+        "E": "скобки сложены, а не вычтены"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-03",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "Line $L$ has equation $2x+3y=12$. Which of the following is the equation of the line that is perpendicular to $L$ and passes through the point $(4,\\,-1)$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2x+3y=5$"
+        },
+        {
+          "key": "B",
+          "text": "$3x+2y=10$"
+        },
+        {
+          "key": "C",
+          "text": "$2x-3y=11$"
+        },
+        {
+          "key": "D",
+          "text": "$3x-2y=14$"
+        },
+        {
+          "key": "E",
+          "text": "$3x-2y=10$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "$L$: $y=-\\frac23x+4$, gradient $-\\frac23$. У перпендикулярной прямой gradient $\\frac32$ (произведение равно $-1$). Прямые с таким gradient имеют вид $3x-2y=c$. Подставляем $(4,\\,-1)$: $c=12+2=14$.",
+      "whyWrong": {
+        "A": "это параллельная прямая: тот же gradient $-\\frac23$",
+        "B": "gradient $-\\frac32$: дробь перевёрнута, но знак не сменён",
+        "C": "gradient $\\frac23$: знак сменён, но дробь не перевёрнута",
+        "E": "gradient верный, но ошибка знака при подстановке: $3\\times4-2\\times(-1)=14$, а не 10"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-04",
+      "type": "m_angles",
+      "passage": "",
+      "question": "$ABCD$ is a parallelogram with angle $BCD=112^\\circ$. The point $E$ lies on $BC$ and $AE=AB$. What is the size of angle $BAE$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$34^\\circ$"
+        },
+        {
+          "key": "B",
+          "text": "$44^\\circ$"
+        },
+        {
+          "key": "C",
+          "text": "$56^\\circ$"
+        },
+        {
+          "key": "D",
+          "text": "$68^\\circ$"
+        },
+        {
+          "key": "E",
+          "text": "$112^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Соседние углы параллелограмма дают в сумме $180^\\circ$: $\\angle ABC=180^\\circ-112^\\circ=68^\\circ$. Треугольник $ABE$ равнобедренный ($AB=AE$), поэтому $\\angle AEB=\\angle ABE=68^\\circ$. Тогда $\\angle BAE=180^\\circ-2\\times68^\\circ=44^\\circ$.",
+      "whyWrong": {
+        "A": "угол $ABC=68^\\circ$ разделён пополам; но равны углы $ABE$ и $AEB$, а не части угла $B$",
+        "C": "предположено, что $AE$ делит угол $BAD=112^\\circ$ пополам",
+        "D": "это угол $ABE$ (и равный ему $AEB$), а не угол при вершине $A$",
+        "E": "это весь угол $BAD$, противоположный углу $BCD$"
+      },
+      "difficulty": 1,
+      "image": "img/math-2-04.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-05",
+      "type": "m_equations",
+      "passage": "",
+      "question": "Adding 7 to a number and then multiplying the result by 3 gives the same answer as multiplying the number by 5 and then subtracting 5. What is the number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$2$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{13}{4}$"
+        },
+        {
+          "key": "C",
+          "text": "$6$"
+        },
+        {
+          "key": "D",
+          "text": "$8$"
+        },
+        {
+          "key": "E",
+          "text": "$13$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Порядок слов задаёт скобки: $3(x+7)=5x-5$. Раскрываем: $3x+21=5x-5$, $26=2x$, $x=13$. Проверка: $3\\times20=60$ и $5\\times13-5=60$.",
+      "whyWrong": {
+        "A": "ошибка знака при переносе: $3x+5x=21-5$ вместо $5x-3x=21+5$",
+        "B": "неизвестные сложены: $8x=26$ вместо $2x=26$",
+        "C": "скобки потеряны: решено $3x+7=5x-5$",
+        "D": "5 прибавлено вместо вычитания: $3x+21=5x+5$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-06",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "A map has a scale of $1:50\\,000$. On the map a lake has an area of 6 cm². What is the actual area of the lake, in km²?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.5"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "15"
+        },
+        {
+          "key": "E",
+          "text": "24"
+        }
+      ],
+      "answer": "A",
+      "explanation": "1 cm на карте — это 50000 cm = 500 m = 0.5 km. Тогда 1 cm² на карте — это $0.5^2=0.25$ km². Площадь озера: $6\\times0.25=1.5$ km².",
+      "whyWrong": {
+        "B": "использован линейный масштаб (1 cm = 0.5 km), а для площади его нужно возвести в квадрат",
+        "C": "линейный масштаб применён наоборот: $6\\times2$",
+        "D": "ошибка в 10 раз при переводе сантиметров в километры",
+        "E": "множитель площади применён наоборот: $6\\times2^2$ вместо $6\\div2^2$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-07",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "The diagram shows a swimming pool in the shape of a prism. The pool is 10 m long and 5 m wide, and its depth increases steadily from 1 m at one end to 2 m at the other end. The empty pool is filled at a rate of 500 litres per minute. How long does it take to fill the pool completely, in hours?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac14$"
+        },
+        {
+          "key": "B",
+          "text": "$1\\frac23$"
+        },
+        {
+          "key": "C",
+          "text": "$2\\frac12$"
+        },
+        {
+          "key": "D",
+          "text": "$3\\frac13$"
+        },
+        {
+          "key": "E",
+          "text": "$5$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Поперечное сечение — трапеция: $\\frac12(1+2)\\times10=15$ m². Объём призмы $15\\times5=75$ m³ $=75000$ litres. Время: $75000\\div500=150$ минут $=2\\frac12$ часа.",
+      "whyWrong": {
+        "A": "ошибка перевода: взято 1 m³ = 100 litres вместо 1000",
+        "B": "глубина взята 1 m по всей длине",
+        "D": "глубина взята 2 m по всей длине",
+        "E": "в площади трапеции забыт множитель $\\frac12$"
+      },
+      "difficulty": 1,
+      "image": "img/math-2-07.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-08",
+      "type": "m_equations",
+      "passage": "",
+      "question": "What is the complete set of values of $x$ for which $7-3(x+2)>2x-9$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x<-2$"
+        },
+        {
+          "key": "B",
+          "text": "$x>-\\frac{17}{2}$"
+        },
+        {
+          "key": "C",
+          "text": "$x>2$"
+        },
+        {
+          "key": "D",
+          "text": "$x<\\frac{18}{5}$"
+        },
+        {
+          "key": "E",
+          "text": "$x<2$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Раскрываем скобку: $7-3x-6>2x-9$, то есть $1-3x>2x-9$. Переносим: $10>5x$, $x<2$. Проверка: при $x=0$ получаем $1>-9$, верно; при $x=3$ — $-8>-3$, неверно.",
+      "whyWrong": {
+        "A": "ошибка знака при делении: обе части имеют одинаковый знак, граница равна $+2$",
+        "B": "нарушен порядок действий: сначала посчитано $7-3=4$ и взято $4(x+2)$",
+        "C": "не перевёрнут знак неравенства при делении на отрицательное число",
+        "D": "минус не распространён на вторую часть скобки: взято $7-3x+2$"
+      },
+      "difficulty": 1,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-09",
+      "type": "m_number",
+      "passage": "",
+      "question": "How many of the positive factors of 720 are multiples of 12?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "30"
+        },
+        {
+          "key": "E",
+          "text": "60"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Делитель вида $12m$ делит 720 ровно тогда, когда $m$ делит $720\\div12=60$. Значит нужно число делителей 60. $60=2^2\\times3\\times5$, делителей $(2+1)(1+1)(1+1)=12$.",
+      "whyWrong": {
+        "A": "посчитаны только делители без множителя 5",
+        "B": "забыты крайние значения: сами числа 12 и 720",
+        "D": "это число всех делителей 720, без условия кратности 12",
+        "E": "это частное $720\\div12$, а нужно число его делителей"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-10",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "Given that $\\frac1p=\\frac2q+\\frac3r$, which of the following is a correct expression for $q$ in terms of $p$ and $r$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac{r-3p}{2pr}$"
+        },
+        {
+          "key": "B",
+          "text": "$2p-\\frac{2r}{3}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{2pr}{3p-r}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{pr}{2(r-3p)}$"
+        },
+        {
+          "key": "E",
+          "text": "$\\frac{2pr}{r+3p}$"
+        },
+        {
+          "key": "F",
+          "text": "$\\frac{2pr}{r-3p}$"
+        }
+      ],
+      "answer": "F",
+      "explanation": "Оставляем член с $q$: $\\frac2q=\\frac1p-\\frac3r=\\frac{r-3p}{pr}$. Теперь обе части — одна дробь, переворачиваем: $\\frac q2=\\frac{pr}{r-3p}$. Умножаем на 2: $q=\\frac{2pr}{r-3p}$.",
+      "whyWrong": {
+        "A": "это $\\frac1q$: дробь не перевёрнута",
+        "B": "каждая дробь перевёрнута отдельно: взято $p=\\frac q2+\\frac r3$, так делать нельзя",
+        "C": "ошибка знака: взято $\\frac2q=\\frac3r-\\frac1p$",
+        "D": "двойка оказалась в знаменателе: на 2 разделено вместо умножения",
+        "E": "при переносе $\\frac3r$ знак не сменён"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-11",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "The diagram shows the speed-time graph of a car. The car travels a total distance of 420 m in the 30 seconds. What is the magnitude of the car's deceleration during the last 10 seconds, in m/s²?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\frac23$"
+        },
+        {
+          "key": "B",
+          "text": "$1$"
+        },
+        {
+          "key": "C",
+          "text": "$1.4$"
+        },
+        {
+          "key": "D",
+          "text": "$2$"
+        },
+        {
+          "key": "E",
+          "text": "$2.5$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Расстояние — площадь под графиком, здесь трапеция с основаниями 30 и $20-8=12$ и высотой $V$: $\\frac12(30+12)V=21V=420$, $V=20$ m/s. На последнем участке скорость падает с 20 до 0 за 10 s: замедление $20\\div10=2$ m/s².",
+      "whyWrong": {
+        "A": "наибольшая скорость 20 разделена на всё время 30 s, а не на 10 s торможения",
+        "B": "в площади трапеции забыт множитель $\\frac12$: получилось $V=10$",
+        "C": "за $V$ взята средняя скорость $420\\div30=14$",
+        "E": "это ускорение на первых 8 секундах: $20\\div8$"
+      },
+      "difficulty": 2,
+      "image": "img/math-2-11.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-12",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "In the first year a machine loses 10% of its value. In each of the next two years it loses 20% of the value it had at the start of that year. What is the overall percentage decrease in the value of the machine over the three years?",
+      "options": [
+        {
+          "key": "A",
+          "text": "35.2%"
+        },
+        {
+          "key": "B",
+          "text": "42.4%"
+        },
+        {
+          "key": "C",
+          "text": "48.8%"
+        },
+        {
+          "key": "D",
+          "text": "50%"
+        },
+        {
+          "key": "E",
+          "text": "57.6%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Перемножаем множители: $0.9\\times0.8\\times0.8=0.9\\times0.64=0.576$. Осталось 57.6% стоимости, значит уменьшение $100\\%-57.6\\%=42.4\\%$.",
+      "whyWrong": {
+        "A": "10% взято для двух лет и 20% для одного: $0.9^2\\times0.8=0.648$",
+        "C": "20% взято для всех трёх лет: $0.8^3=0.512$",
+        "D": "проценты сложены: $10+20+20$, но каждый берётся от новой стоимости",
+        "E": "это оставшаяся доля стоимости, а не уменьшение"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-13",
+      "type": "m_equations",
+      "passage": "",
+      "question": "The line $2x-y=3$ meets the curve $x^2-xy+y^2=9$ at the points $P$ and $Q$. What is the length of $PQ$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$3$"
+        },
+        {
+          "key": "B",
+          "text": "$3\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "text": "$3\\sqrt5$"
+        },
+        {
+          "key": "D",
+          "text": "$9$"
+        },
+        {
+          "key": "E",
+          "text": "$45$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "$y=2x-3$. Подставляем: $x^2-x(2x-3)+(2x-3)^2=9$, то есть $3x^2-9x+9=9$, $3x(x-3)=0$. Корни $x=0$ ($y=-3$) и $x=3$ ($y=3$). Расстояние между $(0,\\,-3)$ и $(3,\\,3)$: $\\sqrt{3^2+6^2}=\\sqrt{45}=3\\sqrt5$.",
+      "whyWrong": {
+        "A": "потерян минус у $y=-3$: разность $y$ посчитана как $3-3=0$",
+        "B": "в формуле расстояния квадраты вычтены: $\\sqrt{36-9}$",
+        "D": "разности координат просто сложены: $3+6$",
+        "E": "не извлечён квадратный корень"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-14",
+      "type": "m_trig",
+      "passage": "",
+      "question": "In the diagram, $\\overrightarrow{OA}=\\mathbf{a}$ and $\\overrightarrow{OB}=\\mathbf{b}$. The point $M$ lies on $AB$ with $AM:MB=1:3$, and $N$ is the midpoint of $OM$. Which of the following is equal to $\\overrightarrow{AN}$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-\\frac58\\mathbf{a}+\\frac18\\mathbf{b}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac38\\mathbf{a}+\\frac18\\mathbf{b}$"
+        },
+        {
+          "key": "C",
+          "text": "$-\\frac78\\mathbf{a}+\\frac38\\mathbf{b}$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac58\\mathbf{a}-\\frac18\\mathbf{b}$"
+        },
+        {
+          "key": "E",
+          "text": "$-\\frac14\\mathbf{a}+\\frac14\\mathbf{b}$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "$\\overrightarrow{AM}=\\frac14\\overrightarrow{AB}=\\frac14(\\mathbf b-\\mathbf a)$. Тогда $\\overrightarrow{OM}=\\mathbf a+\\frac14(\\mathbf b-\\mathbf a)=\\frac34\\mathbf a+\\frac14\\mathbf b$, а $\\overrightarrow{ON}=\\frac38\\mathbf a+\\frac18\\mathbf b$. $\\overrightarrow{AN}=\\overrightarrow{ON}-\\overrightarrow{OA}=-\\frac58\\mathbf a+\\frac18\\mathbf b$.",
+      "whyWrong": {
+        "B": "это $\\overrightarrow{ON}$: не вычтен $\\overrightarrow{OA}$",
+        "C": "отношение прочитано наоборот: взято $AM:MB=3:1$",
+        "D": "это противоположный вектор $\\overrightarrow{NA}$",
+        "E": "это $\\overrightarrow{AM}$, а не $\\overrightarrow{AN}$"
+      },
+      "difficulty": 2,
+      "image": "img/math-2-14.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-15",
+      "type": "m_number",
+      "passage": "",
+      "question": "What is the value of $\\frac{6}{3-\\sqrt3}-\\sqrt{27}$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$3-8\\sqrt3$"
+        },
+        {
+          "key": "B",
+          "text": "$3-4\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac{3-5\\sqrt3}{2}$"
+        },
+        {
+          "key": "D",
+          "text": "$3-2\\sqrt3$"
+        },
+        {
+          "key": "E",
+          "text": "$3+4\\sqrt3$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Домножаем на сопряжённое: $\\frac{6(3+\\sqrt3)}{(3-\\sqrt3)(3+\\sqrt3)}=\\frac{6(3+\\sqrt3)}{9-3}=3+\\sqrt3$. Далее $\\sqrt{27}=\\sqrt{9\\times3}=3\\sqrt3$. Итого $3+\\sqrt3-3\\sqrt3=3-2\\sqrt3$.",
+      "whyWrong": {
+        "A": "взято $\\sqrt{27}=9\\sqrt3$ вместо $3\\sqrt3$",
+        "B": "числитель умножен на $3-\\sqrt3$ вместо сопряжённого $3+\\sqrt3$",
+        "C": "знаменатель посчитан как $9+3=12$ вместо $9-3=6$",
+        "E": "$\\sqrt{27}$ прибавлен, а не вычтен"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-16",
+      "type": "m_angles",
+      "passage": "",
+      "question": "The point $P(5,\\,2)$ is enlarged with scale factor $-2$ and centre $(2,\\,1)$. The image is then rotated through $90^\\circ$ clockwise about the origin. What are the coordinates of the final image of $P$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$(-4,\\,-1)$"
+        },
+        {
+          "key": "B",
+          "text": "$(-4,\\,10)$"
+        },
+        {
+          "key": "C",
+          "text": "$(1,\\,-4)$"
+        },
+        {
+          "key": "D",
+          "text": "$(3,\\,-8)$"
+        },
+        {
+          "key": "E",
+          "text": "$(-1,\\,4)$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Вектор от центра к $P$: $(5-2,\\,2-1)=(3,\\,1)$. Умножаем на $-2$: $(-6,\\,-2)$ и откладываем от центра: $(2-6,\\,1-2)=(-4,\\,-1)$. Поворот на $90^\\circ$ по часовой стрелке переводит $(x,\\,y)$ в $(y,\\,-x)$: получаем $(-1,\\,4)$.",
+      "whyWrong": {
+        "A": "выполнено только enlargement, без поворота",
+        "B": "центром enlargement взято начало координат вместо $(2,\\,1)$",
+        "C": "поворот выполнен против часовой стрелки",
+        "D": "взят scale factor $+2$: потерян минус"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-17",
+      "type": "m_equations",
+      "passage": "",
+      "question": "A rectangular photograph measures 15 cm by 10 cm. It is surrounded by a frame of uniform width, as shown in the diagram. The total area of the photograph and the frame is twice the area of the photograph. What is the width of the frame?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.5 cm"
+        },
+        {
+          "key": "B",
+          "text": "3 cm"
+        },
+        {
+          "key": "C",
+          "text": "5 cm"
+        },
+        {
+          "key": "D",
+          "text": "6 cm"
+        },
+        {
+          "key": "E",
+          "text": "15 cm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Пусть ширина рамки $x$. Она добавляется с каждой стороны: $(15+2x)(10+2x)=2\\times150=300$. Раскрываем: $4x^2+50x-150=0$, $2x^2+25x-75=0$, $(2x-5)(x+15)=0$. Ширина положительна, поэтому $x=2.5$ cm. Проверка: $20\\times15=300$.",
+      "whyWrong": {
+        "B": "не учтены четыре угловых квадрата: $50x=150$",
+        "C": "ширина прибавлена только с одной стороны: $(15+x)(10+x)=300$",
+        "D": "рамка посчитана только с двух сторон и без углов: $25x=150$",
+        "E": "взят отрицательный корень $x=-15$ без минуса"
+      },
+      "difficulty": 2,
+      "image": "img/math-2-17.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-18",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "A solid is made from a cylinder of radius 3 cm and height 10 cm, with a hemisphere of radius 3 cm fixed to one end, as shown. What is the total surface area of the solid, in cm²?\n\n[The surface area of a sphere of radius $r$ is $4\\pi r^2$.]",
+      "options": [
+        {
+          "key": "A",
+          "text": "$78\\pi$"
+        },
+        {
+          "key": "B",
+          "text": "$87\\pi$"
+        },
+        {
+          "key": "C",
+          "text": "$96\\pi$"
+        },
+        {
+          "key": "D",
+          "text": "$105\\pi$"
+        },
+        {
+          "key": "E",
+          "text": "$114\\pi$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Наружные части: боковая поверхность цилиндра $2\\pi\\times3\\times10=60\\pi$; одно основание $\\pi\\times3^2=9\\pi$; полусфера $\\frac12\\times4\\pi\\times3^2=18\\pi$. Круг, где тела соединены, не считается. Сумма: $60\\pi+9\\pi+18\\pi=87\\pi$.",
+      "whyWrong": {
+        "A": "забыто плоское основание цилиндра, $9\\pi$",
+        "C": "посчитаны оба круга цилиндра, но один из них закрыт полусферой",
+        "D": "взята поверхность целой сферы вместо половины",
+        "E": "взяты целая сфера и оба круга цилиндра"
+      },
+      "difficulty": 2,
+      "image": "img/math-2-18.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-19",
+      "type": "m_equations",
+      "passage": "",
+      "question": "What is the sum of the solutions of the equation $\\frac2x+\\frac{3}{x+1}=2$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-\\frac32$"
+        },
+        {
+          "key": "B",
+          "text": "$-1$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac32$"
+        },
+        {
+          "key": "D",
+          "text": "$2$"
+        },
+        {
+          "key": "E",
+          "text": "$\\frac52$"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Умножаем на $x(x+1)$: $2(x+1)+3x=2x(x+1)$, то есть $5x+2=2x^2+2x$, $2x^2-3x-2=0$, $(2x+1)(x-2)=0$. Корни $x=2$ и $x=-\\frac12$, оба допустимы (знаменатели не равны нулю). Сумма: $2-\\frac12=\\frac32$.",
+      "whyWrong": {
+        "A": "ошибка знака: сумма корней $ax^2+bx+c=0$ равна $-\\frac ba$, а не $\\frac ba$",
+        "B": "это произведение корней, а не сумма",
+        "D": "взят только положительный корень",
+        "E": "это разность корней: $2-\\left(-\\frac12\\right)$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-20",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "The ratio of adults to children in a club is $5:3$. Then 6 adults leave the club and 6 children join it. The ratio of adults to children is now $7:5$. How many members does the club have now?",
+      "options": [
+        {
+          "key": "A",
+          "text": "48"
+        },
+        {
+          "key": "B",
+          "text": "54"
+        },
+        {
+          "key": "C",
+          "text": "84"
+        },
+        {
+          "key": "D",
+          "text": "90"
+        },
+        {
+          "key": "E",
+          "text": "144"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Пусть вначале $5k$ взрослых и $3k$ детей. Тогда $\\frac{5k-6}{3k+6}=\\frac75$, $25k-30=21k+42$, $4k=72$, $k=18$. Общее число не меняется: $8k=144$. Проверка: $84:60=7:5$.",
+      "whyWrong": {
+        "A": "предположено, что 6 человек — это одна часть из 8: $6\\times8$",
+        "B": "это число детей в начале",
+        "C": "это число взрослых после изменений, а не всех членов клуба",
+        "D": "это число взрослых в начале"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-21",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "Given that $x>0$, which of the following is equal to $(27x^6)^{\\frac23}\\times(9x^4)^{-\\frac12}$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$3x^2$"
+        },
+        {
+          "key": "B",
+          "text": "$6x^2$"
+        },
+        {
+          "key": "C",
+          "text": "$3x^6$"
+        },
+        {
+          "key": "D",
+          "text": "$27x^6$"
+        },
+        {
+          "key": "E",
+          "text": "$-27x^6$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "$(27x^6)^{\\frac23}=(\\sqrt[3]{27})^2\\,x^{6\\times\\frac23}=9x^4$. $(9x^4)^{-\\frac12}=\\frac{1}{\\sqrt{9x^4}}=\\frac{1}{3x^2}$. Произведение: $\\frac{9x^4}{3x^2}=3x^2$.",
+      "whyWrong": {
+        "B": "27 умножено на показатель: взято $27\\times\\frac23=18$ вместо $27^{\\frac23}=9$",
+        "C": "показатели $x$ сложены как $4+2$, хотя второй отрицателен: $4-2$",
+        "D": "минус в показателе $-\\frac12$ не учтён: умножено на $3x^2$ вместо деления",
+        "E": "отрицательный показатель принят за отрицательное число: взято $-3x^2$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-22",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "The graph of $y=k^x$, where $k>0$, passes through the point $(-2,\\,9)$. What is the $y$-coordinate of the point on the graph where $x=\\frac32$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-\\frac{27}{4}$"
+        },
+        {
+          "key": "B",
+          "text": "$\\frac{\\sqrt3}{9}$"
+        },
+        {
+          "key": "C",
+          "text": "$\\frac12$"
+        },
+        {
+          "key": "D",
+          "text": "$\\frac{\\sqrt3}{3}$"
+        },
+        {
+          "key": "E",
+          "text": "$3\\sqrt3$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "$k^{-2}=9$ означает $\\frac{1}{k^2}=9$, $k^2=\\frac19$, и при $k>0$ получаем $k=\\frac13$. Тогда $\\left(\\frac13\\right)^{\\frac32}=\\frac{1}{3\\sqrt3}=\\frac{\\sqrt3}{9}$.",
+      "whyWrong": {
+        "A": "функция принята за $y=kx$: $k=-\\frac92$",
+        "C": "основание умножено на показатель: $\\frac13\\times\\frac32$",
+        "D": "взята степень $\\frac12$ вместо $\\frac32$: потерян множитель $\\frac13$",
+        "E": "минус в показателе $-2$ потерян: взято $k=3$ вместо $\\frac13$"
+      },
+      "difficulty": 2,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-23",
+      "type": "m_number",
+      "passage": "",
+      "question": "The four-digit number $5a3b$ has digits 5, $a$, 3 and $b$, in that order. The number is divisible by 12. How many different numbers of this form are there?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "3"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "10"
+        },
+        {
+          "key": "E",
+          "text": "20"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Делимость на 12 — это делимость на 4 и на 3. На 4: число $3b$ из последних двух цифр должно быть 32 или 36, то есть $b=2$ или $b=6$. На 3 проверяем сумму цифр. При $b=2$: $10+a$ кратно 3, $a=2,\\ 5,\\ 8$. При $b=6$: $14+a$ кратно 3, $a=1,\\ 4,\\ 7$. Всего 6 чисел.",
+      "whyWrong": {
+        "A": "проверена делимость на 9 вместо 3: подходят только 5832 и 5436",
+        "B": "рассмотрено только одно значение $b$, а их два: 2 и 6",
+        "D": "признак делимости на 4 применён к одной цифре: взято $b=0,\\ 4,\\ 8$, но 30, 34 и 38 не делятся на 4",
+        "E": "проверена только делимость на 4; условие делимости на 3 не учтено"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-24",
+      "type": "m_algebra",
+      "passage": "",
+      "question": "$n$ is a positive integer. Which of the following expressions must be a multiple of 8?\n\n1. $(n+1)^2-(n-1)^2$\n\n2. $(2n+3)^2-(2n-1)^2$\n\n3. $(2n+1)^2-1$",
+      "options": [
+        {
+          "key": "A",
+          "text": "none of them"
+        },
+        {
+          "key": "B",
+          "text": "1 only"
+        },
+        {
+          "key": "C",
+          "text": "2 only"
+        },
+        {
+          "key": "D",
+          "text": "3 only"
+        },
+        {
+          "key": "E",
+          "text": "1 and 2 only"
+        },
+        {
+          "key": "F",
+          "text": "1 and 3 only"
+        },
+        {
+          "key": "G",
+          "text": "2 and 3 only"
+        },
+        {
+          "key": "H",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "answer": "G",
+      "explanation": "Используем разность квадратов. 1: $2\\times2n=4n$, при $n=1$ это 4 — не подходит. 2: $4\\times(4n+2)=16n+8=8(2n+1)$ — всегда кратно 8. 3: $2n(2n+2)=4n(n+1)$; одно из соседних чисел $n$, $n+1$ чётное, поэтому выражение кратно 8. Ответ: 2 и 3.",
+      "whyWrong": {
+        "A": "выражения 2 и 3 всегда кратны 8",
+        "B": "выражение 1 равно $4n$ и не кратно 8 при нечётном $n$",
+        "C": "пропущено выражение 3: $4n(n+1)$, а $n(n+1)$ всегда чётно",
+        "D": "пропущено выражение 2: $16n+8=8(2n+1)$",
+        "E": "выражение 1 равно $4n$: при $n=1$ это 4",
+        "F": "выражение 1 равно $4n$: при $n=1$ это 4; а выражение 2 подходит",
+        "H": "выражение 1 равно $4n$: при $n=1$ это 4, не кратно 8"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-25",
+      "type": "m_ratio",
+      "passage": "",
+      "question": "Two solid statues are mathematically similar and made of the same material. The surface area of the larger statue is 44% greater than the surface area of the smaller statue. By what percentage is the mass of the larger statue greater than the mass of the smaller statue?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20%"
+        },
+        {
+          "key": "B",
+          "text": "44%"
+        },
+        {
+          "key": "C",
+          "text": "66%"
+        },
+        {
+          "key": "D",
+          "text": "72.8%"
+        },
+        {
+          "key": "E",
+          "text": "107.36%"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Множитель площади $1.44=k^2$, значит множитель длины $k=1.2$. Масса пропорциональна объёму, а объём растёт как $k^3=1.2^3=1.728$. Увеличение: 72.8%.",
+      "whyWrong": {
+        "A": "это увеличение длины: $\\sqrt{1.44}=1.2$",
+        "B": "предположено, что масса растёт так же, как площадь",
+        "C": "проценты умножены на $\\frac32$: $44\\times1.5$; степень применяется к множителю 1.44, а не к процентам",
+        "E": "множитель площади возведён в квадрат: $1.44^2=2.0736$"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-26",
+      "type": "m_angles",
+      "passage": "",
+      "question": "$A$, $B$, $C$ and $D$ are points on a circle. The lines $AD$ and $BC$ are extended to meet at $E$, and the lines $AB$ and $DC$ are extended to meet at $F$. Angle $AEB=30^\\circ$ and angle $AFD=44^\\circ$. What is the size of angle $BAD$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$37^\\circ$"
+        },
+        {
+          "key": "B",
+          "text": "$53^\\circ$"
+        },
+        {
+          "key": "C",
+          "text": "$74^\\circ$"
+        },
+        {
+          "key": "D",
+          "text": "$106^\\circ$"
+        },
+        {
+          "key": "E",
+          "text": "$127^\\circ$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Пусть $\\angle BAD=x$. Из треугольника $ABE$: $\\angle ABC=180^\\circ-x-30^\\circ=150^\\circ-x$. Из треугольника $ADF$: $\\angle ADC=180^\\circ-x-44^\\circ=136^\\circ-x$. $ABCD$ — вписанный четырёхугольник, его противоположные углы дают $180^\\circ$: $(150-x)+(136-x)=180$, $2x=106$, $x=53$.",
+      "whyWrong": {
+        "A": "взята полусумма данных углов: $\\frac{30+44}{2}$",
+        "C": "взята просто сумма данных углов: $30+44$",
+        "D": "не выполнено последнее деление на 2: $2x=106$",
+        "E": "это противоположный угол $BCD$"
+      },
+      "difficulty": 3,
+      "image": "img/math-2-26.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-27",
+      "type": "m_graphs",
+      "passage": "",
+      "question": "The diagram shows the graph of the cubic function $y=f(x)$. The graph touches the $x$-axis at $(-1,\\,0)$, crosses the $x$-axis at $(2,\\,0)$ and crosses the $y$-axis at $(0,\\,-4)$. What is the value of $f(3)$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-40$"
+        },
+        {
+          "key": "B",
+          "text": "$-4$"
+        },
+        {
+          "key": "C",
+          "text": "$8$"
+        },
+        {
+          "key": "D",
+          "text": "$16$"
+        },
+        {
+          "key": "E",
+          "text": "$32$"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Касание оси в $x=-1$ означает двойной корень: $f(x)=k(x+1)^2(x-2)$. При $x=0$: $-2k=-4$, $k=2$. Тогда $f(3)=2\\times4^2\\times1=32$.",
+      "whyWrong": {
+        "A": "знаки корней перепутаны: взято $k(x-1)^2(x+2)$",
+        "B": "квадрат поставлен не у того множителя: взято $k(x+1)(x-2)^2$",
+        "C": "касание не учтено: взято $k(x+1)(x-2)$ без квадрата",
+        "D": "забыт коэффициент: взято $k=1$, хотя из точки $(0,\\,-4)$ следует $k=2$"
+      },
+      "difficulty": 3,
+      "image": "img/math-2-27.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-28",
+      "type": "m_equations",
+      "passage": "",
+      "question": "$x$ and $y$ are real numbers with $-4\\le x\\le3$ and $-2\\le y\\le4$. Which of the following gives all the possible values of $x^2-xy$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-4\\le x^2-xy\\le32$"
+        },
+        {
+          "key": "B",
+          "text": "$-3\\le x^2-xy\\le32$"
+        },
+        {
+          "key": "C",
+          "text": "$0\\le x^2-xy\\le32$"
+        },
+        {
+          "key": "D",
+          "text": "$-12\\le x^2-xy\\le32$"
+        },
+        {
+          "key": "E",
+          "text": "$-3\\le x^2-xy\\le15$"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Запишем $x(x-y)$. Наибольшее: $x=-4$, $y=4$ даёт $16+16=32$; при $x>0$ больше $9+6=15$ не получить. Наименьшее: при $x>0$ берём наибольший $y=4$: $x^2-4x=(x-2)^2-4$, минимум $-4$ при $x=2$. При $x<0$ берём $y=-2$: $x^2+2x=(x+1)^2-1\\ge-1$. Значит, от $-4$ до $32$.",
+      "whyWrong": {
+        "B": "проверены только концы промежутков; наименьшее значение достигается внутри, при $x=2$",
+        "C": "предположено, что выражение не бывает отрицательным, раз $x^2\\ge0$; но $xy$ может быть больше $x^2$",
+        "D": "$x^2$ и $xy$ оценены отдельно ($0-12$), но $x^2=0$ и $xy=12$ не бывают при одном и том же $x$",
+        "E": "рассмотрено только $x=3$; при $x=-4$ значения больше"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-29",
+      "type": "m_mensuration",
+      "passage": "",
+      "question": "$ABCD$ is a rhombus with side 6 cm and angle $BAD=60^\\circ$. One arc from $B$ to $D$ has centre $A$ and the other arc from $B$ to $D$ has centre $C$. What is the area of the shaded region between the two arcs, in cm²?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$6\\pi-9\\sqrt3$"
+        },
+        {
+          "key": "B",
+          "text": "$12\\pi-18\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "text": "$18\\sqrt3-6\\pi$"
+        },
+        {
+          "key": "D",
+          "text": "$12\\pi-18$"
+        },
+        {
+          "key": "E",
+          "text": "$12\\pi-9\\sqrt3$"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Каждый сектор с углом $60^\\circ$ и радиусом 6 имеет площадь $\\frac16\\times36\\pi=6\\pi$. Площадь ромба: два равносторонних треугольника, $2\\times\\frac12\\times6\\times3\\sqrt3=18\\sqrt3$. Два сектора вместе покрывают ромб, а область между дугами считают дважды, поэтому её площадь $2\\times6\\pi-18\\sqrt3=12\\pi-18\\sqrt3$.",
+      "whyWrong": {
+        "A": "это только половина фигуры: один сегмент вместо двух",
+        "C": "это ромб минус один сектор, а не область между дугами",
+        "D": "взято $\\sin60^\\circ=\\frac12$, и площадь ромба получилась 18",
+        "E": "из двух секторов вычтена только половина ромба (треугольник $ABD$)"
+      },
+      "difficulty": 3,
+      "image": "img/math-2-29.svg",
+      "source": "original",
+      "confidence": "high"
+    },
+    {
+      "id": "math-2-30",
+      "type": "m_trig",
+      "passage": "",
+      "question": "A ship sails $8\\sqrt3$ km from port $A$ on a bearing of $050^\\circ$ to point $B$. It then sails 8 km on a bearing of $140^\\circ$ to point $C$. What is the bearing of $A$ from $C$?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$080^\\circ$"
+        },
+        {
+          "key": "B",
+          "text": "$110^\\circ$"
+        },
+        {
+          "key": "C",
+          "text": "$200^\\circ$"
+        },
+        {
+          "key": "D",
+          "text": "$260^\\circ$"
+        },
+        {
+          "key": "E",
+          "text": "$290^\\circ$"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Поворот между курсами $140^\\circ-50^\\circ=90^\\circ$, поэтому $\\angle ABC=90^\\circ$. $\\tan BAC=\\frac{BC}{AB}=\\frac{8}{8\\sqrt3}=\\frac{1}{\\sqrt3}$, значит $\\angle BAC=30^\\circ$. Корабль повернул направо, поэтому bearing $C$ из $A$ равен $050^\\circ+30^\\circ=080^\\circ$. Обратный bearing: $80^\\circ+180^\\circ=260^\\circ$.",
+      "whyWrong": {
+        "A": "это обратное направление: bearing точки $C$ из $A$",
+        "B": "угол $BAC$ взят $60^\\circ$ (перевёрнут $\\tan$), и направление взято из $A$ в $C$",
+        "C": "угол $30^\\circ$ вычтен из $50^\\circ$ вместо прибавления: путь поворачивает направо",
+        "E": "перевёрнут $\\tan$: угол $BAC$ взят $60^\\circ$ вместо $30^\\circ$"
+      },
+      "difficulty": 3,
+      "source": "original",
+      "confidence": "high"
+    }
+  ]
+}

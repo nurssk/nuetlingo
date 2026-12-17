@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<path d="M180.0 216.5 L320.0 114.8 L316.7 110.5 L313.3 106.2 L309.8 102.1 L306.1 98.1 L302.4 94.2 L298.5 90.4 L294.4 86.7 L290.3 83.2 L286.1 79.8 L281.7 76.5 L277.3 73.4 L272.7 70.4 L268.1 67.6 L263.4 64.9 L258.6 62.3 L253.7 59.9 L248.7 57.7 L243.7 55.6 L238.6 53.7 L233.5 51.9 L228.3 50.3 L223.0 48.9 L217.7 47.6 L212.4 46.5 L207.1 45.6 L201.7 44.8 L196.3 44.2 L190.9 43.8 L185.4 43.6 L180.0 43.5 L174.6 43.6 L169.1 43.8 L163.7 44.2 L158.3 44.8 L152.9 45.6 L147.6 46.5 L142.3 47.6 L137.0 48.9 L131.7 50.3 L126.5 51.9 L121.4 53.7 L116.3 55.6 L111.3 57.7 L106.3 59.9 L101.4 62.3 L96.6 64.9 L91.9 67.6 L87.3 70.4 L82.7 73.4 L78.3 76.5 L73.9 79.8 L69.7 83.2 L65.6 86.7 L61.5 90.4 L57.6 94.2 L53.9 98.1 L50.2 102.1 L46.7 106.2 L43.3 110.5 L40.0 114.8 Z" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="280.0" y="177.3" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">10 cm</text>
+<text x="180.0" y="237.1" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">O</text>
+</svg>

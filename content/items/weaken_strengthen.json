@@ -36,7 +36,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 17.59.38.png; Weak:str arguments/Снимок экрана 2025-12-15 в 18.01.34.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q9"
   },
   {
     "id": "ws-02",
@@ -75,7 +76,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 17.59.43.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT specimen Q23"
   },
   {
     "id": "ws-03",
@@ -119,7 +121,8 @@
     },
     "difficulty": 3,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.02.27.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2010 Q28"
   },
   {
     "id": "ws-04",
@@ -158,7 +161,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.02.38.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "BMAT 2009 Q12"
   },
   {
     "id": "ws-05",
@@ -197,7 +201,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.03.15.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q20"
   },
   {
     "id": "ws-06",
@@ -236,7 +241,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.03.22.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2011 Q32"
   },
   {
     "id": "ws-07",
@@ -275,7 +281,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.28.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2013 Q2"
   },
   {
     "id": "ws-08",
@@ -314,7 +321,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.43.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q10"
   },
   {
     "id": "ws-09",
@@ -353,7 +361,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.36.49.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2014 Q13"
   },
   {
     "id": "ws-10",
@@ -392,7 +401,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.11.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q1"
   },
   {
     "id": "ws-11",
@@ -431,7 +441,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.20.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2015 Q5"
   },
   {
     "id": "ws-12",
@@ -470,7 +481,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.36.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q18"
   },
   {
     "id": "ws-13",
@@ -509,7 +521,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.44.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q19"
   },
   {
     "id": "ws-14",
@@ -548,7 +561,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.37.57.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q14"
   },
   {
     "id": "ws-15",
@@ -587,7 +601,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.04.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "IMAT 2016 Q15"
   },
   {
     "id": "ws-16",
@@ -621,7 +636,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.29.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q24"
   },
   {
     "id": "ws-17",
@@ -655,7 +671,8 @@
     },
     "difficulty": 3,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.39.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2016 Q17"
   },
   {
     "id": "ws-18",
@@ -694,7 +711,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.52.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q11"
   },
   {
     "id": "ws-19",
@@ -733,7 +751,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 18.38.59.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2017 Q14"
   },
   {
     "id": "ws-20",
@@ -767,7 +786,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.21.38.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "BMAT 2017 Q4"
   },
   {
     "id": "ws-21",
@@ -806,7 +826,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.02.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2018 Q16"
   },
   {
     "id": "ws-22",
@@ -845,7 +866,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.24.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2018 Q8"
   },
   {
     "id": "ws-23",
@@ -879,7 +901,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.22.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "BMAT 2019 Q2"
   },
   {
     "id": "ws-24",
@@ -918,7 +941,8 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.23.00.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "IMAT 2019 Q4"
   },
   {
     "id": "ws-25",
@@ -957,7 +981,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.23.48.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q41"
   },
   {
     "id": "ws-26",
@@ -996,7 +1021,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.02.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2017 Q17"
   },
   {
     "id": "ws-27",
@@ -1025,17 +1051,18 @@
         "text": "Believers often disagree about how best to interpret their own religious text."
       }
     ],
-    "answer": "B",
-    "explanation": "Тип текста: They say — I say. They say: без религии люди потеряют мораль. I say (MC): греки доказывают, что без веры в Бога мораль сохраняется. Assumption: мораль греков НЕ опиралась на религию (боги — не пример, священного текста нет). B бьёт в этот мост: греки брали моральные ориентиры из религии не меньше, чем из поэзии и драмы — значит, их мораль всё-таки была связана с религией, и пример не доказывает тезис.",
+    "answer": "C",
+    "explanation": "Conclusion: потеря веры в Бога не означает потери морали. Единственное доказательство — пример древних греков: сильной религиозной морали не было, а мораль была. Чтобы ослабить, нужно сломать сам пример. C это делает: если многие греки сомневались, зачем вообще быть моральными, они не доказывают, что мораль держится и без религии.",
     "whyWrong": {
-      "A": "Героические подвиги ≠ моральный пример; не меняет premise о «неморальных» богах.",
-      "C": "Сомневаться в ценности морали — это часть философского обсуждения этики, а не доказательство, что мораль держалась на религии.",
-      "D": "Современная вера — irrelevant к примеру греков.",
-      "E": "Споры верующих о текстах — вне линии аргумента."
+      "A": "Героические поступки богов не показывают, что мораль греков шла от религии",
+      "B": "Ловушка: ориентиры шли и из поэзии, и из драмы, то есть не только из религии; это скорее на стороне автора",
+      "D": "Вне аргумента: рост веры сегодня ничего не говорит о связи веры и морали",
+      "E": "Споры верующих о тексте не затрагивают пример греков"
     },
     "difficulty": 3,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.12.png",
-    "confidence": "medium"
+    "confidence": "high",
+    "verified": "TSA 2016 Q17"
   },
   {
     "id": "ws-28",
@@ -1074,7 +1101,8 @@
     },
     "difficulty": 2,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.28.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q17"
   },
   {
     "id": "ws-29",
@@ -1113,6 +1141,7 @@
     },
     "difficulty": 1,
     "source": "Weak:str arguments/Снимок экрана 2025-12-15 в 19.24.35.png",
-    "confidence": "high"
+    "confidence": "high",
+    "verified": "TSA 2018 Q41"
   }
 ]

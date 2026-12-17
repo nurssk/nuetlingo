@@ -41,7 +41,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.3",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q1"
     },
     {
       "id": "tsa-2020-02",
@@ -80,7 +81,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.3",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q2"
     },
     {
       "id": "tsa-2020-03",
@@ -119,7 +121,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.4",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q3"
     },
     {
       "id": "tsa-2020-04",
@@ -158,7 +161,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.4",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q4"
     },
     {
       "id": "tsa-2020-05",
@@ -197,7 +201,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.5",
-      "confidence": "medium"
+      "confidence": "high",
+      "verified": "TSA 2020 Q5"
     },
     {
       "id": "tsa-2020-06",
@@ -236,7 +241,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.5",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q6"
     },
     {
       "id": "tsa-2020-07",
@@ -276,7 +282,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-07.png",
       "source": "tsa-oxford-2020-section-1.pdf p.6",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q7"
     },
     {
       "id": "tsa-2020-08",
@@ -316,7 +323,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-08.png",
       "source": "tsa-oxford-2020-section-1.pdf p.7",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q8"
     },
     {
       "id": "tsa-2020-09",
@@ -355,7 +363,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.8",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q9"
     },
     {
       "id": "tsa-2020-10",
@@ -394,7 +403,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.8",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q10"
     },
     {
       "id": "tsa-2020-11",
@@ -433,7 +443,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.9",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q11"
     },
     {
       "id": "tsa-2020-12",
@@ -472,7 +483,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.9",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q12"
     },
     {
       "id": "tsa-2020-13",
@@ -512,7 +524,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-13.png",
       "source": "tsa-oxford-2020-section-1.pdf p.10",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q13"
     },
     {
       "id": "tsa-2020-14",
@@ -551,7 +564,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.11",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q14"
     },
     {
       "id": "tsa-2020-15",
@@ -590,7 +604,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.11",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q15"
     },
     {
       "id": "tsa-2020-16",
@@ -629,7 +644,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.12",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q16"
     },
     {
       "id": "tsa-2020-17",
@@ -668,7 +684,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.12",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q17"
     },
     {
       "id": "tsa-2020-18",
@@ -707,7 +724,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.13",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q18"
     },
     {
       "id": "tsa-2020-19",
@@ -746,7 +764,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.14",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q19"
     },
     {
       "id": "tsa-2020-20",
@@ -785,7 +804,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.15",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q20"
     },
     {
       "id": "tsa-2020-21",
@@ -824,7 +844,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.15",
-      "confidence": "medium"
+      "confidence": "high",
+      "verified": "TSA 2020 Q21"
     },
     {
       "id": "tsa-2020-22",
@@ -863,7 +884,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.16",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q22"
     },
     {
       "id": "tsa-2020-23",
@@ -902,7 +924,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.16",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q23"
     },
     {
       "id": "tsa-2020-24",
@@ -942,7 +965,8 @@
       "difficulty": 3,
       "image": "img/tsa-2020-24.png",
       "source": "tsa-oxford-2020-section-1.pdf p.17",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q24"
     },
     {
       "id": "tsa-2020-25",
@@ -982,7 +1006,8 @@
       "difficulty": 3,
       "image": "img/tsa-2020-25.png",
       "source": "tsa-oxford-2020-section-1.pdf p.18",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q25"
     },
     {
       "id": "tsa-2020-26",
@@ -1021,7 +1046,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.19",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q26"
     },
     {
       "id": "tsa-2020-27",
@@ -1060,7 +1086,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.19",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q27"
     },
     {
       "id": "tsa-2020-28",
@@ -1099,7 +1126,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.20",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q28"
     },
     {
       "id": "tsa-2020-29",
@@ -1138,7 +1166,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.20",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q29"
     },
     {
       "id": "tsa-2020-30",
@@ -1177,7 +1206,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.21",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q30"
     },
     {
       "id": "tsa-2020-31",
@@ -1217,7 +1247,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-31.png",
       "source": "tsa-oxford-2020-section-1.pdf p.21",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q31"
     },
     {
       "id": "tsa-2020-32",
@@ -1257,7 +1288,8 @@
       "difficulty": 3,
       "image": "img/tsa-2020-32.png",
       "source": "tsa-oxford-2020-section-1.pdf p.22",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q32"
     },
     {
       "id": "tsa-2020-33",
@@ -1296,7 +1328,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.22",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q33"
     },
     {
       "id": "tsa-2020-34",
@@ -1335,7 +1368,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.23",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q34"
     },
     {
       "id": "tsa-2020-35",
@@ -1374,7 +1408,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.23",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q35"
     },
     {
       "id": "tsa-2020-36",
@@ -1414,7 +1449,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-36.png",
       "source": "tsa-oxford-2020-section-1.pdf p.24",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q36"
     },
     {
       "id": "tsa-2020-37",
@@ -1454,7 +1490,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-37.png",
       "source": "tsa-oxford-2020-section-1.pdf p.25",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q37"
     },
     {
       "id": "tsa-2020-38",
@@ -1494,7 +1531,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-38.png",
       "source": "tsa-oxford-2020-section-1.pdf p.26",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q38"
     },
     {
       "id": "tsa-2020-39",
@@ -1533,7 +1571,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.27",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q39"
     },
     {
       "id": "tsa-2020-40",
@@ -1572,7 +1611,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.27",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q40"
     },
     {
       "id": "tsa-2020-41",
@@ -1611,7 +1651,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.28",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q41"
     },
     {
       "id": "tsa-2020-42",
@@ -1650,7 +1691,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.28",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q42"
     },
     {
       "id": "tsa-2020-43",
@@ -1690,7 +1732,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-43.png",
       "source": "tsa-oxford-2020-section-1.pdf p.29",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q43"
     },
     {
       "id": "tsa-2020-44",
@@ -1730,7 +1773,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-44.png",
       "source": "tsa-oxford-2020-section-1.pdf p.30",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q44"
     },
     {
       "id": "tsa-2020-45",
@@ -1769,7 +1813,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.31",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q45"
     },
     {
       "id": "tsa-2020-46",
@@ -1808,7 +1853,8 @@
       },
       "difficulty": 3,
       "source": "tsa-oxford-2020-section-1.pdf p.31",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q46"
     },
     {
       "id": "tsa-2020-47",
@@ -1847,7 +1893,8 @@
       },
       "difficulty": 2,
       "source": "tsa-oxford-2020-section-1.pdf p.32",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q47"
     },
     {
       "id": "tsa-2020-48",
@@ -1887,7 +1934,8 @@
       "difficulty": 2,
       "image": "img/tsa-2020-48.png",
       "source": "tsa-oxford-2020-section-1.pdf p.32",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q48"
     },
     {
       "id": "tsa-2020-49",
@@ -1926,7 +1974,8 @@
       },
       "difficulty": 1,
       "source": "tsa-oxford-2020-section-1.pdf p.33",
-      "confidence": "high"
+      "confidence": "high",
+      "verified": "TSA 2020 Q49"
     },
     {
       "id": "tsa-2020-50",
@@ -1966,7 +2015,8 @@
       "difficulty": 3,
       "image": "img/tsa-2020-50.png",
       "source": "tsa-oxford-2020-section-1.pdf p.34",
-      "confidence": "medium"
+      "confidence": "high",
+      "verified": "TSA 2020 Q50"
     }
   ]
 }

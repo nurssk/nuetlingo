@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { fmtTime, Stat } from './Lesson'
-import { typeLabel } from './content'
+import { subjectOf, typeLabel } from './content'
 import { finishSession, recordAnswer, saveMock } from './store'
 import type { Item, Key } from './types'
-import { Figure, Rich } from './ui'
+import { Figure, Line, Rich } from './ui'
 
 /** Exam mode: no feedback until the end, a countdown, free navigation and flags — like the real test. */
 export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes: number; title: string; onExit: () => void }) {
@@ -14,12 +14,13 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
   const [submitted, setSubmitted] = useState(false)
   const [reviewI, setReviewI] = useState<number | null>(null)
   const started = useRef(Date.now())
+  const [seconds, setSeconds] = useState(0) // time taken, frozen at submission
 
   useEffect(() => {
     if (submitted) return
-    const t = setInterval(() => setLeft((s) => s - 1), 1000)
+    const t = setInterval(() => setLeft(minutes * 60 - Math.floor((Date.now() - started.current) / 1000)), 1000)
     return () => clearInterval(t)
-  }, [submitted])
+  }, [submitted, minutes])
 
   useEffect(() => {
     if (left <= 0 && !submitted) submit()
@@ -29,7 +30,9 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
     if (submitted) return
     const score = items.filter((it) => answers[it.id] === it.answer).length
     items.forEach((it) => answers[it.id] && recordAnswer(it.id, answers[it.id] === it.answer))
-    saveMock(title, score, items.length, Math.round((Date.now() - started.current) / 1000))
+    const taken = Math.min(minutes * 60, Math.round((Date.now() - started.current) / 1000))
+    setSeconds(taken)
+    saveMock(title, score, items.length, taken)
     finishSession(score * 2)
     setSubmitted(true)
   }
@@ -50,7 +53,7 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
           <div className="stats-row">
             <Stat label="Баллы" value={`${score}/${items.length}`} tone="green" />
             <Stat label="Процент" value={`${Math.round((score / items.length) * 100)}%`} tone="blue" />
-            <Stat label="Время" value={fmtTime(Math.round((Date.now() - started.current) / 1000))} tone="amber" />
+            <Stat label="Время" value={fmtTime(seconds)} tone="amber" />
           </div>
           <h3>По типам вопросов</h3>
           <div className="type-table">
@@ -80,6 +83,7 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
   const idx = reviewI ?? i
   const item = items[idx]
   const mine = answers[item.id]
+  const math = subjectOf(item.type) === 'math'
 
   return (
     <div className="screen lesson">
@@ -95,9 +99,9 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
 
       <div className="lesson-body">
         <div className="eyebrow">{typeLabel[item.type]}</div>
-        {item.passage && <div className="passage"><Rich text={item.passage} /></div>}
+        {item.passage && <div className="passage"><Rich text={item.passage} math={math} /></div>}
         {item.image && <Figure src={item.image} />}
-        <h2 className="question">{item.question}</h2>
+        <h2 className="question"><Line text={item.question} math={math} /></h2>
         <div className="options">
           {item.options.map((o) => {
             const state = !submitted
@@ -106,15 +110,17 @@ export function Mock({ items, minutes, title, onExit }: { items: Item[]; minutes
             return (
               <button key={o.key} className={`option ${state}`} disabled={submitted} onClick={() => setAnswers({ ...answers, [item.id]: o.key })}>
                 <span className="opt-key">{o.key}</span>
-                <span>{o.text}</span>
+                <span><Line text={o.text} math={math} /></span>
               </button>
             )
           })}
         </div>
         {submitted && (
           <div className="explain boxed">
-            {mine && mine !== item.answer && item.whyWrong[mine] && <p><strong>Почему не {mine}:</strong> {item.whyWrong[mine]}</p>}
-            <Rich text={item.explanation} />
+            {mine && mine !== item.answer && item.whyWrong[mine] && <p><strong>Почему не {mine}:</strong> <Line text={item.whyWrong[mine]} math={math} /></p>}
+            <Rich text={item.explanation} math={math} />
+            {item.confidence !== 'high' && <p className="flag">Ответ на проверке у преподавателя</p>}
+            {item.verified && <p className="verified">Сверено с ключом {item.verified}</p>}
           </div>
         )}
       </div>

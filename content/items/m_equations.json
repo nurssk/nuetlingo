@@ -1,0 +1,783 @@
+[
+  {
+    "id": "meq-01",
+    "type": "m_equations",
+    "passage": "",
+    "question": "Solve $\\frac{2x-1}{3}-\\frac{x+2}{4}=5$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x=3$"
+      },
+      {
+        "key": "B",
+        "text": "$x=8$"
+      },
+      {
+        "key": "C",
+        "text": "$x=9$"
+      },
+      {
+        "key": "D",
+        "text": "$x=11.6$"
+      },
+      {
+        "key": "E",
+        "text": "$x=14$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Умножаем **всё** уравнение на 12: $4(2x-1)-3(x+2)=60$. Раскрываем: $8x-4-3x-6=60$, то есть $5x=70$ и $x=14$. Проверка: $\\frac{27}{3}-\\frac{16}{4}=9-4=5$.",
+    "whyWrong": {
+      "A": "не умножили правую часть на 12: $5x-10=5$",
+      "B": "просто отбросили знаменатели: $(2x-1)-(x+2)=5$",
+      "C": "правую часть умножили на $3+4=7$ вместо 12",
+      "D": "не сменили знак у второго члена скобки: $-3(x+2)=-3x-6$, а не $-3x+6$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-02",
+    "type": "m_equations",
+    "passage": "",
+    "question": "$x$ and $y$ satisfy the simultaneous equations $4x+3y=6$ and $5x-2y=19$. What is the value of $2x+y$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-1"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Уравниваем коэффициенты при $y$: первое умножаем на 2, второе на 3 — $8x+6y=12$ и $15x-6y=57$. Складываем: $23x=69$, $x=3$. Тогда $12+3y=6$, $y=-2$. Искомое: $2\\times3-2=4$.",
+    "whyWrong": {
+      "A": "перепутали переменные: это $x+2y$",
+      "B": "это $x+y$",
+      "D": "это $x-y$",
+      "E": "потеряли минус: взяли $y=2$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-03",
+    "type": "m_equations",
+    "passage": "",
+    "question": "What is the positive solution of $x(x-4)=21$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "$2+\\sqrt{21}$"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Сначала собираем всё слева, чтобы справа был ноль: $x^2-4x-21=0$. Раскладываем: $(x-7)(x+3)=0$, корни $7$ и $-3$. Положительный корень — 7. Проверка: $7\\times3=21$.",
+    "whyWrong": {
+      "A": "перепутали знаки корней: из $(x+3)=0$ следует $x=-3$",
+      "B": "из $(x-2)^2=25$ взяли $x=5$ и забыли прибавить 2",
+      "C": "при выделении квадрата не прибавили 4 к правой части: $(x-2)^2=25$, а не 21",
+      "E": "приравняли множитель к 21; так можно делать только с нулём"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-04",
+    "type": "m_equations",
+    "passage": "",
+    "question": "Solve the inequality $7-3x\\geq2(x-4)$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x\\leq3$"
+      },
+      {
+        "key": "B",
+        "text": "$x\\geq3$"
+      },
+      {
+        "key": "C",
+        "text": "$x\\leq15$"
+      },
+      {
+        "key": "D",
+        "text": "$x\\leq\\frac{11}{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$x\\leq-\\frac{1}{5}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Раскрываем скобку: $7-3x\\geq2x-8$. Переносим $x$ туда, где коэффициент положительный: $15\\geq5x$. Делим на 5: $3\\geq x$, то есть $x\\leq3$. Проверка: при $x=0$ имеем $7\\geq-8$ — верно.",
+    "whyWrong": {
+      "B": "делили на отрицательное число и не перевернули знак",
+      "C": "неверно собрали подобные: $-3x-2x=-5x$, а не $-x$",
+      "D": "раскрыли $2(x-4)$ как $2x-4$",
+      "E": "раскрыли $2(x-4)$ как $2x+8$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-05",
+    "type": "m_equations",
+    "passage": "",
+    "question": "At a climbing centre, an adult pass costs 800 tenge more than a child pass. A family buys 3 adult passes and 2 child passes and pays 8400 tenge in total. What is the cost, in tenge, of one child pass?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1200"
+      },
+      {
+        "key": "B",
+        "text": "1520"
+      },
+      {
+        "key": "C",
+        "text": "1680"
+      },
+      {
+        "key": "D",
+        "text": "2000"
+      },
+      {
+        "key": "E",
+        "text": "2160"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Пусть детский билет стоит $c$, тогда взрослый — $c+800$. Уравнение: $3(c+800)+2c=8400$, то есть $5c+2400=8400$. Отсюда $c=1200$. Проверка: $3\\times2000+2\\times1200=8400$.",
+    "whyWrong": {
+      "B": "прибавили 800 один раз, а взрослых билетов три",
+      "C": "разделили сумму на 5, будто цены одинаковы",
+      "D": "это цена взрослого билета",
+      "E": "ошибка знака: приняли, что взрослый билет дешевле детского"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-06",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The equation $2x^2-8x+k=0$ has exactly one real solution. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-8"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "32"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Один корень — значит дискриминант равен нулю: $b^2-4ac=0$. Подставляем: $64-4\\times2\\times k=0$, откуда $8k=64$ и $k=8$. Проверка: $2x^2-8x+8=2(x-2)^2$.",
+    "whyWrong": {
+      "A": "ошибка знака: $64-8k=0$ даёт $k=8$",
+      "B": "вынесли 2 и нашли $x^2-4x+4$, но не умножили 4 обратно на 2",
+      "D": "забыли $a=2$: решили $64-4k=0$",
+      "E": "забыли множитель 4: решили $64-2k=0$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-07",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The simultaneous equations $2x-y=5$ and $x^2+y^2=10$ have two solutions. What is the sum of the two possible values of $y$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-4"
+      },
+      {
+        "key": "B",
+        "text": "-2"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      },
+      {
+        "key": "E",
+        "text": "4"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Из первого уравнения $y=2x-5$. Подставляем: $x^2+(2x-5)^2=10$, то есть $5x^2-20x+15=0$, или $x^2-4x+3=0$. Корни $x=1$ и $x=3$, им отвечают $y=-3$ и $y=1$. Сумма значений $y$ равна $-2$.",
+    "whyWrong": {
+      "A": "ошибка знака в сумме корней, и к тому же это про $x$, а не про $y$",
+      "C": "перепутали знаки: взяли $y=3$ и $y=-1$",
+      "D": "это произведение двух значений $x$",
+      "E": "это сумма значений $x$, а спрашивают про $y$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-08",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The equation $x^2-7x+3=0$ has solutions $p$ and $q$. What is the value of $(p-2)(q-2)$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-11"
+      },
+      {
+        "key": "B",
+        "text": "-7"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Корни искать не нужно: $p+q=7$ и $pq=3$. Раскрываем скобки: $(p-2)(q-2)=pq-2(p+q)+4$. Подставляем: $3-14+4=-7$.",
+    "whyWrong": {
+      "A": "забыли последний член $(-2)\\times(-2)=4$",
+      "C": "не удвоили сумму корней: $3-7+4$",
+      "D": "потеряли средние члены: $3+4$",
+      "E": "взяли $p+q=-7$; сумма корней равна $-\\frac{b}{a}=7$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-09",
+    "type": "m_equations",
+    "passage": "",
+    "question": "A group of students agreed to share equally the 72 000 tenge cost of hiring a minibus. On the day, 3 of them did not come, so each of the remaining students had to pay 2000 tenge more than planned. How much, in tenge, did each of the remaining students pay?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4000"
+      },
+      {
+        "key": "B",
+        "text": "6000"
+      },
+      {
+        "key": "C",
+        "text": "8000"
+      },
+      {
+        "key": "D",
+        "text": "10 000"
+      },
+      {
+        "key": "E",
+        "text": "12 000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Пусть сначала было $n$ студентов: $\\frac{72}{n-3}-\\frac{72}{n}=2$ (в тысячах). Умножаем на $n(n-3)$: $216=2n(n-3)$, то есть $n^2-3n-108=0$. Раскладываем: $(n-12)(n+9)=0$, $n=12$. Приехали 9 человек, каждый заплатил $\\frac{72000}{9}=8000$.",
+    "whyWrong": {
+      "A": "вычли 2000 из плановых 6000 вместо прибавления",
+      "B": "это плановая сумма на 12 человек, а заплатили больше",
+      "D": "прибавили 2000 дважды",
+      "E": "перепутали знаки корней: взяли $n=9$, тогда приехали 6 человек"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-10",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The solutions of $3x^2-12x+5=0$ can be written as $x=p\\pm\\sqrt{q}$, where $p$ and $q$ are rational numbers. What is the value of $q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{17}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "14"
+      },
+      {
+        "key": "E",
+        "text": "84"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Делим на 3: $x^2-4x+\\frac53=0$. Выделяем полный квадрат: $(x-2)^2=4-\\frac53=\\frac73$. Значит $x=2\\pm\\sqrt{\\frac73}$ и $q=\\frac73$. По формуле то же самое: $\\frac{\\sqrt{84}}{6}=\\sqrt{\\frac{84}{36}}=\\sqrt{\\frac73}$.",
+    "whyWrong": {
+      "B": "ошибка знака: $4+\\frac53$ вместо $4-\\frac53$",
+      "C": "не разделили на 3: $3(x-2)^2=7$",
+      "D": "под корень 6 вносится как 36: $\\frac{84}{36}$, а не $\\frac{84}{6}$",
+      "E": "это дискриминант; забыли знаменатель $2a=6$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-11",
+    "type": "m_equations",
+    "passage": "",
+    "question": "How many integers $x$ satisfy the inequality $x^2-x\\leq2(x+5)$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Собираем всё слева: $x^2-3x-10\\leq0$, то есть $(x-5)(x+2)\\leq0$. Парабола ветвями вверх не выше нуля между корнями: $-2\\leq x\\leq5$. Концы входят, поэтому целых чисел $5-(-2)+1=8$.",
+    "whyWrong": {
+      "A": "посчитали только корни $-2$ и $5$, а не числа между ними",
+      "B": "посчитали только положительные числа от 1 до 5",
+      "C": "исключили концы, но знак нестрогий, и они входят",
+      "D": "нашли $5-(-2)=7$ и забыли прибавить 1"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-12",
+    "type": "m_equations",
+    "passage": "",
+    "question": "Given that $-3\\leq x\\leq2$ and $1\\leq y\\leq4$, what is the least possible value of $x^2-2y$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-17"
+      },
+      {
+        "key": "B",
+        "text": "-8"
+      },
+      {
+        "key": "C",
+        "text": "-4"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      },
+      {
+        "key": "E",
+        "text": "7"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Минимум разности: $x^2$ берём наименьшим, $2y$ — наибольшим. Ноль лежит между $-3$ и $2$, поэтому наименьшее значение $x^2$ равно 0 (при $x=0$). Наибольшее $2y=8$. Итого $0-8=-8$.",
+    "whyWrong": {
+      "A": "посчитали $(-3)^2$ как $-9$: $-9-8$",
+      "C": "проверили только концы: взяли $x=2$, а $x=0$ даёт меньше",
+      "D": "подставили наименьший $x=-3$, но его квадрат наибольший: $9-8$",
+      "E": "это наибольшее значение: $9-2$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-13",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The shaded region in the diagram, including its boundary, is defined by three inequalities. Which one of the following sets of inequalities defines the region?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y\\geq1$, $y\\leq2x$, $x+y\\geq6$"
+      },
+      {
+        "key": "B",
+        "text": "$y\\geq1$, $y\\geq2x$, $x+y\\leq6$"
+      },
+      {
+        "key": "C",
+        "text": "$x\\geq1$, $y\\leq2x$, $x+y\\leq6$"
+      },
+      {
+        "key": "D",
+        "text": "$y\\geq1$, $y\\leq2x$, $x+y\\leq6$"
+      },
+      {
+        "key": "E",
+        "text": "$y\\geq1$, $2y\\leq x$, $x+y\\leq6$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Сначала читаем границы: горизонталь $y=1$, прямая через начало координат и $(2,4)$ — это $y=2x$, прямая через $(0,6)$ и $(6,0)$ — это $x+y=6$. Знаки проверяем точкой внутри, например $(2,2)$: $2\\geq1$, $2\\leq4$, $4\\leq6$. Все три условия подходят только к набору D.",
+    "whyWrong": {
+      "A": "точка $(2,2)$ из области не проходит: $2+2\\geq6$ неверно",
+      "B": "точка $(2,2)$ не проходит: $2\\geq4$ неверно; область лежит под прямой $y=2x$",
+      "C": "горизонтальная прямая — это $y=1$, а не $x=1$",
+      "E": "перепутали угловой коэффициент: прямая идёт через $(2,4)$, это $y=2x$, а не $2y=x$"
+    },
+    "difficulty": 2,
+    "image": "img/meq-13.svg",
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-14",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The equation $x^2-2kx+3k+4=0$ has no real solutions. Which one of the following gives all possible values of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k<-1$ or $k>4$"
+      },
+      {
+        "key": "B",
+        "text": "$-4<k<1$"
+      },
+      {
+        "key": "C",
+        "text": "$k<4$"
+      },
+      {
+        "key": "D",
+        "text": "$-1<k<4$"
+      },
+      {
+        "key": "E",
+        "text": "$-1\\leq k\\leq4$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Нет действительных корней — дискриминант отрицательный: $(-2k)^2-4(3k+4)<0$. Делим на 4: $k^2-3k-4<0$, то есть $(k-4)(k+1)<0$. Произведение отрицательно между корнями: $-1<k<4$.",
+    "whyWrong": {
+      "A": "здесь дискриминант положителен, то есть корней два",
+      "B": "перепутали знаки корней: $(k-4)(k+1)=0$ даёт $4$ и $-1$",
+      "C": "взяли только одну границу; при $k=-2$ корни есть",
+      "E": "на концах $k=-1$ и $k=4$ дискриминант равен нулю, и один корень есть"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-15",
+    "type": "m_equations",
+    "passage": "",
+    "question": "Which one of the following gives all the real solutions of $\\frac{x^2}{x-3}=\\frac{x+6}{x-3}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x=2$ only"
+      },
+      {
+        "key": "B",
+        "text": "$x=3$ only"
+      },
+      {
+        "key": "C",
+        "text": "$x=-2$ and $x=3$"
+      },
+      {
+        "key": "D",
+        "text": "$x=-3$ and $x=2$"
+      },
+      {
+        "key": "E",
+        "text": "$x=-2$ only"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Знаменатели одинаковы, поэтому $x^2=x+6$, то есть $(x-3)(x+2)=0$. Кандидаты: $3$ и $-2$. Но при $x=3$ знаменатель равен нулю, такой корень не годится. Остаётся $x=-2$: обе части равны $-\\frac45$.",
+    "whyWrong": {
+      "A": "перепутали знак: корень $-2$, а не $2$",
+      "B": "именно $x=3$ запрещён: знаменатель равен нулю",
+      "C": "не исключили $x=3$, при котором дроби не определены",
+      "D": "неверное разложение: $(x+3)(x-2)=x^2+x-6$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-16",
+    "type": "m_equations",
+    "passage": "",
+    "question": "The simultaneous equations $y=2x+k$ and $y=x^2-4x+5$ have exactly one solution. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-31"
+      },
+      {
+        "key": "B",
+        "text": "-4"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Приравниваем: $x^2-4x+5=2x+k$, то есть $x^2-6x+(5-k)=0$. Одно решение — дискриминант равен нулю: $36-4(5-k)=0$. Отсюда $16+4k=0$ и $k=-4$. Проверка: $x^2-6x+9=(x-3)^2$.",
+    "whyWrong": {
+      "A": "в дискриминанте забыли множитель 4: $36-(5-k)=0$",
+      "C": "это значение $x$ в точке касания, а не $k$",
+      "D": "ошибка знака: $-4(5-k)=-20+4k$",
+      "E": "приравняли свободные члены; тогда $x^2-6x=0$ имеет два корня"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-17",
+    "type": "m_equations",
+    "passage": "",
+    "question": "For which value or values of the constant $k$ do the simultaneous equations $2x+ky=6$ and $kx+8y=12$ have no solution?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$k=-4$ only"
+      },
+      {
+        "key": "B",
+        "text": "$k=0$ only"
+      },
+      {
+        "key": "C",
+        "text": "$k=4$ only"
+      },
+      {
+        "key": "D",
+        "text": "$k=-4$ and $k=4$"
+      },
+      {
+        "key": "E",
+        "text": "There is no such value of $k$."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Единственное решение пропадает, когда коэффициенты пропорциональны: $\\frac{2}{k}=\\frac{k}{8}$, то есть $k^2=16$ и $k=\\pm4$. При $k=4$ второе уравнение — это удвоенное первое, решений бесконечно много. При $k=-4$ второе после деления на $-2$ даёт $2x-4y=-6$, а первое — $2x-4y=6$: противоречие. Значит, только $k=-4$.",
+    "whyWrong": {
+      "B": "при $k=0$ решение есть: $x=3$, $y=1.5$",
+      "C": "при $k=4$ уравнения совпадают, решений бесконечно много",
+      "D": "не проверили правые части: при $k=4$ решения есть",
+      "E": "при $k=-4$ левые части совпадают, а правые равны $6$ и $-6$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-18",
+    "type": "m_equations",
+    "passage": "",
+    "question": "One solution of the equation $2x^2-kx+9=0$ is twice the other solution, and $k>0$. What is the value of $k$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{9}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "9"
+      },
+      {
+        "key": "E",
+        "text": "$9\\sqrt{2}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Пусть корни $r$ и $2r$. Произведение корней: $2r^2=\\frac92$, поэтому $r=\\frac32$ (при $k>0$ корни положительны). Сумма корней: $3r=\\frac{k}{2}$, то есть $\\frac92=\\frac{k}{2}$ и $k=9$. Проверка: $2x^2-9x+9=(2x-3)(x-3)$, корни $1.5$ и $3$.",
+    "whyWrong": {
+      "A": "это больший корень, а не $k$",
+      "B": "это сумма корней; она равна $\\frac{k}{2}$, а не $k$",
+      "C": "приравняли дискриминант к нулю, но тогда корни равны, а не отличаются вдвое",
+      "E": "взяли произведение корней равным 9, забыв разделить на $a=2$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-19",
+    "type": "m_equations",
+    "passage": "",
+    "question": "What is the greatest possible value of $\\frac{30}{x^2-8x+21}$, where $x$ is a real number?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{30}{37}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{10}{7}$"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      },
+      {
+        "key": "E",
+        "text": "6"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Дробь с положительным знаменателем наибольшая, когда знаменатель наименьший. Выделяем квадрат: $x^2-8x+21=(x-4)^2+5$. Наименьшее значение равно 5 (при $x=4$), поэтому максимум дроби равен $\\frac{30}{5}=6$.",
+    "whyWrong": {
+      "A": "ошибка при выделении квадрата: $21+16=37$ вместо $21-16=5$",
+      "B": "подставили $x=0$: $\\frac{30}{21}$, но это не минимум знаменателя",
+      "C": "это значение $x$, при котором достигается максимум",
+      "D": "это наименьшее значение знаменателя, а не всей дроби"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "meq-20",
+    "type": "m_equations",
+    "passage": "",
+    "question": "What is the sum of all the real solutions of $9^x-12\\times3^x+27=0$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "27"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Замечаем, что $9^x=(3^x)^2$, и обозначаем $u=3^x$: $u^2-12u+27=0$. Раскладываем: $(u-3)(u-9)=0$, значит $3^x=3$ или $3^x=9$. Отсюда $x=1$ и $x=2$, их сумма равна 3.",
+    "whyWrong": {
+      "A": "взяли только один корень или заменили $9^x$ на $3\\times3^x$",
+      "B": "взяли только больший корень (или произведение корней)",
+      "D": "это сумма значений $3^x$, а не $x$",
+      "E": "это произведение значений $3^x$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  }
+]

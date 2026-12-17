@@ -36,7 +36,8 @@
     "difficulty": 1,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.43.46.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "IMAT 2014 Q9"
   },
   {
     "id": "ps-02",
@@ -75,7 +76,8 @@
     "difficulty": 3,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.43.55.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "IMAT 2014 Q11"
   },
   {
     "id": "ps-03",
@@ -115,7 +117,8 @@
     "difficulty": 3,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.09.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "IMAT 2014 Q15"
   },
   {
     "id": "ps-04",
@@ -155,7 +158,8 @@
     "difficulty": 3,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.27.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "IMAT 2014 Q17"
   },
   {
     "id": "ps-05",
@@ -194,7 +198,8 @@
     "difficulty": 1,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.44.58.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q2"
   },
   {
     "id": "ps-06",
@@ -233,7 +238,8 @@
     "difficulty": 1,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.06.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q6"
   },
   {
     "id": "ps-07",
@@ -272,7 +278,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.15.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q30"
   },
   {
     "id": "ps-08",
@@ -312,7 +319,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.25.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q31"
   },
   {
     "id": "ps-09",
@@ -351,7 +359,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.34.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q42"
   },
   {
     "id": "ps-10",
@@ -390,7 +399,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.39.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2017 Q43"
   },
   {
     "id": "ps-11",
@@ -429,7 +439,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.45.59.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2016 Q6"
   },
   {
     "id": "ps-12",
@@ -469,7 +480,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.12.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2016 Q13"
   },
   {
     "id": "ps-13",
@@ -509,7 +521,8 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.22.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2016 Q30"
   },
   {
     "id": "ps-14",
@@ -548,6 +561,7 @@
     "difficulty": 2,
     "source": "prob solv exer/Снимок экрана 2025-11-07 в 19.46.33.png",
     "confidence": "high",
-    "type": "problem_solving"
+    "type": "problem_solving",
+    "verified": "TSA 2016 Q42"
   }
 ]

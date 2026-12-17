@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<circle cx="168.0" cy="126.6" r="95.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<line x1="43.4" y1="222.5" x2="316.6" y2="222.5" stroke="#000" stroke-width="1.6"/>
+<polygon points="168.0,222.5 243.6,67.6 75.0,103.5" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="168.0" y1="126.6" x2="168.0" y2="222.5" stroke="#000" stroke-width="1.6"/>
+<circle cx="168.0" cy="126.6" r="2.5" fill="#000"/>
+<path d="M192.0 222.5 L192.0 222.1 L192.0 221.6 L192.0 221.2 L192.0 220.7 L191.9 220.3 L191.9 219.8 L191.8 219.4 L191.8 218.9 L191.7 218.5 L191.6 218.1 L191.5 217.6 L191.4 217.2 L191.3 216.7 L191.2 216.3 L191.1 215.9 L191.0 215.5 L190.8 215.0 L190.7 214.6 L190.5 214.2 L190.4 213.8 L190.2 213.4 L190.0 212.9 L189.9 212.5 L189.7 212.1 L189.5 211.7 L189.3 211.3 L189.0 210.9 L188.8 210.5 L188.6 210.2 L188.4 209.8 L188.1 209.4 L187.9 209.0 L187.6 208.7 L187.4 208.3 L187.1 207.9 L186.8 207.6 L186.5 207.2 L186.3 206.9 L186.0 206.6 L185.7 206.2 L185.4 205.9 L185.0 205.6 L184.7 205.3 L184.4 205.0 L184.1 204.7 L183.7 204.4 L183.4 204.1 L183.1 203.8 L182.7 203.5 L182.4 203.2 L182.0 203.0 L181.6 202.7 L181.3 202.5 L180.9 202.2 L180.5 202.0 L180.1 201.8 L179.7 201.5 L179.3 201.3 L178.9 201.1 L178.5 200.9" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="202.6" y="206.1" font-size="15" font-family="Times New Roman, Times, serif" text-anchor="middle">64°</text>
+<line x1="211.2" y1="147.7" x2="200.4" y2="142.4" stroke="#000" stroke-width="1.4"/>
+<line x1="158.0" y1="79.7" x2="160.5" y2="91.4" stroke="#000" stroke-width="1.4"/>
+<text x="164.0" y="243.1" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">A</text>
+<text x="256.6" y="67.2" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">B</text>
+<text x="62.0" y="103.1" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">C</text>
+<text x="156.0" y="126.2" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">O</text>
+<text x="316.6" y="215.1" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">T</text>
+</svg>

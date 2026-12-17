@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Distance-time graph: 0 to 6 km in 20 min, stop until 35 min, 16 km at 60 min">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="360" height="260" fill="#fff"/>
+<line x1="58.0" y1="208.0" x2="58.0" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="58.0" y1="208.0" x2="58.0" y2="213.0" stroke="#000" stroke-width="1.5"/>
+<text x="58.0" y="228.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0</text>
+<line x1="105.0" y1="208.0" x2="105.0" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="105.0" y1="208.0" x2="105.0" y2="213.0" stroke="#000" stroke-width="1.5"/>
+<text x="105.0" y="228.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10</text>
+<line x1="152.0" y1="208.0" x2="152.0" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="152.0" y1="208.0" x2="152.0" y2="213.0" stroke="#000" stroke-width="1.5"/>
+<text x="152.0" y="228.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20</text>
+<line x1="222.5" y1="208.0" x2="222.5" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="222.5" y1="208.0" x2="222.5" y2="213.0" stroke="#000" stroke-width="1.5"/>
+<text x="222.5" y="228.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">35</text>
+<line x1="340.0" y1="208.0" x2="340.0" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="340.0" y1="208.0" x2="340.0" y2="213.0" stroke="#000" stroke-width="1.5"/>
+<text x="340.0" y="228.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">60</text>
+<line x1="58.0" y1="139.0" x2="340.0" y2="139.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="58.0" y1="139.0" x2="53.0" y2="139.0" stroke="#000" stroke-width="1.5"/>
+<text x="49.0" y="144.0" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6</text>
+<line x1="58.0" y1="24.0" x2="340.0" y2="24.0" stroke="#bbb" stroke-width="0.8"/>
+<line x1="58.0" y1="24.0" x2="53.0" y2="24.0" stroke="#000" stroke-width="1.5"/>
+<text x="49.0" y="29.0" text-anchor="end" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">16</text>
+<line x1="58.0" y1="208.0" x2="348.5" y2="208.0" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="58.0" y1="208.0" x2="58.0" y2="13.0" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="199.0" y="248.0" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">time (minutes)</text>
+<text transform="translate(16,116.0) rotate(-90)" text-anchor="middle" font-size="14">distance (km)</text>
+<polyline points="58.0,208.0 152.0,139.0 222.5,139.0 340.0,24.0" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

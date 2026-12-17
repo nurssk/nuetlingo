@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Cuboid with base 2 cm by 6 cm and space diagonal 7 cm">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="360" height="260" fill="#fff"/>
+<line x1="45.0" y1="215.0" x2="261.0" y2="215.0" stroke="#000" stroke-width="2"/>
+<line x1="261.0" y1="215.0" x2="312.3" y2="177.2" stroke="#000" stroke-width="2"/>
+<line x1="45.0" y1="215.0" x2="45.0" y2="107.0" stroke="#000" stroke-width="2"/>
+<line x1="261.0" y1="215.0" x2="261.0" y2="107.0" stroke="#000" stroke-width="2"/>
+<line x1="312.3" y1="177.2" x2="312.3" y2="69.2" stroke="#000" stroke-width="2"/>
+<line x1="45.0" y1="107.0" x2="261.0" y2="107.0" stroke="#000" stroke-width="2"/>
+<line x1="261.0" y1="107.0" x2="312.3" y2="69.2" stroke="#000" stroke-width="2"/>
+<line x1="45.0" y1="107.0" x2="96.3" y2="69.2" stroke="#000" stroke-width="2"/>
+<line x1="96.3" y1="69.2" x2="312.3" y2="69.2" stroke="#000" stroke-width="2"/>
+<line x1="45.0" y1="215.0" x2="96.3" y2="177.2" stroke="#999" stroke-width="1"/>
+<line x1="96.3" y1="177.2" x2="312.3" y2="177.2" stroke="#999" stroke-width="1"/>
+<line x1="96.3" y1="177.2" x2="96.3" y2="69.2" stroke="#999" stroke-width="1"/>
+<line x1="45.0" y1="215.0" x2="312.3" y2="69.2" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="153.0" y="235.0" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6 cm</text>
+<text x="296.6" y="208.1" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2 cm</text>
+<text x="164.7" y="132.1" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">7 cm</text>
+</svg>

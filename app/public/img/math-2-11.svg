@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<line x1="72.2" y1="216.0" x2="315.8" y2="216.0" stroke="#000" stroke-width="1.2"/>
+<line x1="72.2" y1="216.0" x2="72.2" y2="24.0" stroke="#000" stroke-width="1.2"/>
+<polyline points="308.8,220.2 315.8,216.0 308.8,211.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="76.4,31.0 72.2,24.0 68.0,31.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.2 216.0 L131.2 68.3 L219.8 68.3 L293.7 216.0" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="72.2" y1="68.3" x2="131.2" y2="68.3" stroke="#000" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="131.2" y1="216.0" x2="131.2" y2="68.3" stroke="#000" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="219.8" y1="216.0" x2="219.8" y2="68.3" stroke="#000" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="131.2" y="236.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">8</text>
+<text x="219.8" y="236.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">20</text>
+<text x="293.7" y="236.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">30</text>
+<text x="62.2" y="235.6" font-size="16" font-family="Times New Roman, Times, serif" text-anchor="middle">0</text>
+<text x="58.2" y="73.9" font-size="16" font-family="Times New Roman, Times, serif" font-style="italic" text-anchor="middle">V</text>
+<text x="194.0" y="254.9" font-size="14" font-family="Times New Roman, Times, serif" text-anchor="middle">time (s)</text>
+<text x="18" y="120" font-size="14" font-family="Times New Roman, serif" text-anchor="middle" transform="rotate(-90 18 120)">speed (m/s)</text>
+</svg>

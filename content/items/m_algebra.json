@@ -1,0 +1,782 @@
+[
+  {
+    "id": "mal-01",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Simplify $\\frac{(3x^2y)^3}{9x^4y^5}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{x^2}{3y^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{x^2}{y^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3x}{y^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3x^2}{y^2}$"
+      },
+      {
+        "key": "E",
+        "text": "$3x^2y^2$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "В куб возводим каждый множитель в скобке: $(3x^2y)^3=27x^6y^3$. Дальше делим коэффициенты и вычитаем показатели: $\\frac{27}{9}=3$, $x^{6-4}=x^2$, $y^{3-5}=y^{-2}=\\frac{1}{y^2}$. Получаем $\\frac{3x^2}{y^2}$.",
+    "whyWrong": {
+      "A": "тройку не возвели в куб: $\\frac{3}{9}=\\frac13$",
+      "B": "посчитали $3^3$ как $3\\times3=9$",
+      "C": "сложили показатели: $(x^2)^3$ — это $x^6$, а не $x^5$",
+      "E": "потеряли минус в показателе: $y^{3-5}=y^{-2}$, значит $y^2$ стоит в знаменателе"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-02",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Expand and simplify $(2x-3)^2-(x+1)(x-5)$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3x^2-16x+4$"
+      },
+      {
+        "key": "B",
+        "text": "$3x^2-8x+4$"
+      },
+      {
+        "key": "C",
+        "text": "$3x^2-8x+14$"
+      },
+      {
+        "key": "D",
+        "text": "$3x^2-2x+14$"
+      },
+      {
+        "key": "E",
+        "text": "$3x^2+4x+14$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Раскрываем по отдельности: $(2x-3)^2=4x^2-12x+9$ и $(x+1)(x-5)=x^2-4x-5$. Минус перед произведением меняет знак у всех трёх членов: $4x^2-12x+9-x^2+4x+5$. Итого $3x^2-8x+14$.",
+    "whyWrong": {
+      "A": "минус применили только к $x^2$, а к $-4x$ и $-5$ — нет",
+      "B": "не сменили знак у последнего члена: $9-5$ вместо $9+5$",
+      "D": "в квадрате разности забыли удвоить: взяли $-6x$ вместо $-12x$",
+      "E": "в квадрате разности потеряли средний член: $(2x-3)^2\\ne4x^2+9$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-03",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Which one of the following is a factor of $6x^2-7x-20$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2x-5$"
+      },
+      {
+        "key": "B",
+        "text": "$2x-4$"
+      },
+      {
+        "key": "C",
+        "text": "$2x+5$"
+      },
+      {
+        "key": "D",
+        "text": "$3x-5$"
+      },
+      {
+        "key": "E",
+        "text": "$3x-4$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Ищем два числа с произведением $6\\times(-20)=-120$ и суммой $-7$: это $-15$ и $8$. Тогда $6x^2-15x+8x-20=3x(2x-5)+4(2x-5)=(3x+4)(2x-5)$. Среди вариантов есть только $2x-5$.",
+    "whyWrong": {
+      "B": "$(2x-4)(3x+5)=6x^2-2x-20$ — средний член не тот",
+      "C": "перепутан знак: $(2x+5)(3x-4)=6x^2+7x-20$",
+      "D": "$(3x-5)(2x+4)=6x^2+2x-20$ — средний член не тот",
+      "E": "перепутан знак: множитель равен $3x+4$, а не $3x-4$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-04",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "The total energy $E$ of a moving object is given by $E=\\frac{1}{2}mv^2+mgh$. What is the value of $E$ when $m=4$, $v=-3$, $g=10$ and $h=0.5$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "26"
+      },
+      {
+        "key": "C",
+        "text": "38"
+      },
+      {
+        "key": "D",
+        "text": "56"
+      },
+      {
+        "key": "E",
+        "text": "218"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Квадрат относится только к $v$, и $(-3)^2=9$. Первое слагаемое: $\\frac12\\times4\\times9=18$. Второе: $4\\times10\\times0.5=20$. Сумма равна 38.",
+    "whyWrong": {
+      "A": "взяли $(-3)^2=-9$ и получили $-18+20$",
+      "B": "не возвели скорость в квадрат: $\\frac12\\times4\\times3+20$",
+      "D": "забыли множитель $\\frac12$: $36+20$",
+      "E": "взяли $h=5$ вместо $0.5$: $18+200$"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-05",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Make $b$ the subject of the formula $T=\\frac{5(a-3b)}{2}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$b=\\frac{2T-5a}{15}$"
+      },
+      {
+        "key": "B",
+        "text": "$b=\\frac{a-10T}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$b=\\frac{5a-2T}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$b=\\frac{a-2T}{15}$"
+      },
+      {
+        "key": "E",
+        "text": "$b=\\frac{5a-2T}{15}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Умножаем на 2 и раскрываем скобку: $2T=5a-15b$. Переносим член с $b$ влево, остальное вправо: $15b=5a-2T$. Делим на 15: $b=\\frac{5a-2T}{15}$.",
+    "whyWrong": {
+      "A": "ошибка знака: так получается $-b$",
+      "B": "умножили на 5 вместо деления: из $2T=5(a-3b)$ следует $a-3b=\\frac{2T}{5}$",
+      "C": "разделили только на 3 и забыли про множитель 5",
+      "D": "при раскрытии скобки 5 умножили только на $3b$, а на $a$ — нет"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-06",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Simplify $\\frac{2x^2-18}{x^2-x-6}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{16}{x+6}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2(x+3)}{x+2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2(x+3)}{x-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2(x-3)}{x+2}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{x+3}{x+2}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Сначала раскладываем на множители, потом сокращаем. Числитель: $2(x^2-9)=2(x-3)(x+3)$. Знаменатель: $(x-3)(x+2)$. Общий множитель $x-3$ уходит, остаётся $\\frac{2(x+3)}{x+2}$.",
+    "whyWrong": {
+      "A": "«сократили» $x^2$ как слагаемое; сокращать можно только множители",
+      "C": "неверно разложен знаменатель: $(x-3)(x-2)=x^2-5x+6$",
+      "D": "сократили не ту скобку: общий множитель — $x-3$, а $x+3$ остаётся",
+      "E": "потеряли двойку, вынесенную из числителя"
+    },
+    "difficulty": 1,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-07",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Given that $x>0$ and $y>0$, which one of the following is equivalent to $\\left(\\frac{16x^8}{y^{-4}}\\right)^{-\\frac{3}{4}}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-8x^6y^3$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{12x^6y^3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{y^3}{8x^6}$"
+      },
+      {
+        "key": "D",
+        "text": "$8x^6y^3$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{1}{8x^6y^3}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Отрицательный показатель в знаменателе поднимает $y$ наверх: $\\frac{16x^8}{y^{-4}}=16x^8y^4$. Степень $\\frac34$ — это корень четвёртой степени, затем куб: $16^{3/4}=2^3=8$, $x^{8\\cdot3/4}=x^6$, $y^{4\\cdot3/4}=y^3$. Минус в показателе означает «один делить на»: $\\frac{1}{8x^6y^3}$.",
+    "whyWrong": {
+      "A": "минус в показателе приняли за знак числа; он означает обратную величину",
+      "B": "умножили 16 на $\\frac34$ вместо возведения в степень $\\frac34$",
+      "C": "не учли, что $\\frac{1}{y^{-4}}=y^4$",
+      "D": "забыли минус в показателе — не перевернули"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-08",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "What is the value of $\\frac{9^{n+1}\\times3^{n-4}}{27^{n-1}}$, where $n$ is an integer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{243}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      },
+      {
+        "key": "E",
+        "text": "It depends on the value of $n$."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Приводим всё к основанию 3: $9^{n+1}=3^{2n+2}$, $27^{n-1}=3^{3n-3}$. Показатель дроби: $(2n+2)+(n-4)-(3n-3)=1$. Все $n$ сократились, поэтому значение всегда равно $3^1=3$.",
+    "whyWrong": {
+      "A": "ошибка знака при вычитании: $-(3n-3)=-3n+3$, а не $-3n-3$",
+      "B": "взяли $27^{n-1}=3^{3n-1}$; на 3 умножается весь показатель",
+      "C": "взяли $9^{n+1}=3^{2n+1}$; на 2 умножается весь показатель",
+      "E": "$2n+n-3n=0$, поэтому от $n$ ничего не зависит"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-09",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Which one of the following is equivalent to $\\frac{3}{x-2}-\\frac{x+10}{x^2-4}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2}{x+2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{x-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2(x+8)}{x^2-4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2(x-4)}{x^2-4}$"
+      },
+      {
+        "key": "E",
+        "text": "$-\\frac{x+7}{x^2-4}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Замечаем разность квадратов: $x^2-4=(x-2)(x+2)$ — это и есть общий знаменатель. Числитель: $3(x+2)-(x+10)=3x+6-x-10=2x-4=2(x-2)$. Сокращаем на $x-2$ и получаем $\\frac{2}{x+2}$.",
+    "whyWrong": {
+      "B": "сократили не ту скобку: в числителе $2(x-2)$, значит остаётся $x+2$",
+      "C": "минус не применили к 10: $3x+6-x+10$",
+      "D": "раскрыли $3(x+2)$ как $3x+2$",
+      "E": "не домножили первую дробь на $x+2$: $3-(x+10)$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-10",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Make $q$ the subject of the formula $p=\\frac{2q+3}{q-r}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$q=\\frac{3-pr}{p-2}$"
+      },
+      {
+        "key": "B",
+        "text": "$q=\\frac{pr-3}{p-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$q=\\frac{pr+3}{p+2}$"
+      },
+      {
+        "key": "D",
+        "text": "$q=\\frac{r+3}{p-2}$"
+      },
+      {
+        "key": "E",
+        "text": "$q=\\frac{pr+3}{p-2}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Убираем дробь: $p(q-r)=2q+3$, то есть $pq-pr=2q+3$. Собираем члены с $q$ слева, остальное справа: $pq-2q=pr+3$. Выносим $q$ за скобку: $q(p-2)=pr+3$, откуда $q=\\frac{pr+3}{p-2}$.",
+    "whyWrong": {
+      "A": "при переносе $-pr$ вправо не сменили знак",
+      "B": "лишняя смена знака у 3: она уже стоит справа",
+      "C": "при переносе $2q$ влево не сменили знак",
+      "D": "раскрыли $p(q-r)$ как $pq-r$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-11",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "The formula $v=c+\\sqrt{\\frac{a^2-h}{3}}$ is rearranged to make $h$ the subject. Which one of the following is correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$h=a^2-3(v^2-c^2)$"
+      },
+      {
+        "key": "B",
+        "text": "$h=a^2-3(v-c)^2$"
+      },
+      {
+        "key": "C",
+        "text": "$h=3(v-c)^2-a^2$"
+      },
+      {
+        "key": "D",
+        "text": "$h=a^2-9(v-c)^2$"
+      },
+      {
+        "key": "E",
+        "text": "$h=a^2-\\frac{(v-c)^2}{3}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Сначала оставляем корень один: $v-c=\\sqrt{\\frac{a^2-h}{3}}$. Теперь возводим в квадрат обе части целиком: $(v-c)^2=\\frac{a^2-h}{3}$. Умножаем на 3: $3(v-c)^2=a^2-h$, значит $h=a^2-3(v-c)^2$.",
+    "whyWrong": {
+      "A": "возвели в квадрат по частям: $(v-c)^2\\ne v^2-c^2$",
+      "C": "ошибка знака: это $-h$",
+      "D": "возвели в квадрат и тройку, хотя она уже стоит под корнем",
+      "E": "разделили на 3 вместо умножения"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-12",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "The identity $a(x+2)^2+b(x+2)+c\\equiv3x^2+7x+5$ holds for all values of $x$, where $a$, $b$ and $c$ are constants. What is the value of $a+b+c$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-11"
+      },
+      {
+        "key": "B",
+        "text": "-9"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Тождество верно при любом $x$, поэтому выбираем удобное значение. При $x=-1$ скобка $x+2$ равна 1, и слева остаётся ровно $a+b+c$. Справа: $3-7+5=1$. Проверка сравнением коэффициентов: $a=3$, $b=-5$, $c=3$, сумма 1.",
+    "whyWrong": {
+      "A": "раскрыли $(x+2)^2$ как $x^2+4$ и получили $b=7$, $c=-21$",
+      "B": "ошибка знака: $12+b=7$ даёт $b=-5$, а не 5",
+      "D": "приняли $c=5$, забыв, что свободный член слева — $4a+2b+c$",
+      "E": "подставили $x=1$ или просто сложили $3+7+5$; нужно, чтобы $x+2=1$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-13",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "$a$ and $b$ are non-zero real numbers such that $a>b$. Which one of the following must be true?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a^2>b^2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{a}<\\frac{1}{b}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{a}{b}>1$"
+      },
+      {
+        "key": "D",
+        "text": "$a^2+b^2>2ab$"
+      },
+      {
+        "key": "E",
+        "text": "$ab>b^2$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Переносим всё влево: $a^2+b^2-2ab=(a-b)^2$. Так как $a\\ne b$, этот квадрат строго больше нуля, и неравенство верно всегда. Остальные варианты ломаются на отрицательных числах: достаточно проверить $a=1$, $b=-2$.",
+    "whyWrong": {
+      "A": "неверно при $a=1$, $b=-2$: $1<4$",
+      "B": "неверно при $a=1$, $b=-2$: $1>-\\frac12$",
+      "C": "неверно при $a=1$, $b=-2$: отношение отрицательно",
+      "E": "умножили $a>b$ на $b$, но при $b<0$ знак меняется: $-2<4$"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-14",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Given that $x+y=14$ and $x^2-y^2=56$, what is the value of $xy$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "45"
+      },
+      {
+        "key": "C",
+        "text": "70"
+      },
+      {
+        "key": "D",
+        "text": "90"
+      },
+      {
+        "key": "E",
+        "text": "180"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Разность квадратов: $x^2-y^2=(x+y)(x-y)$, поэтому $x-y=\\frac{56}{14}=4$. Складываем $x+y=14$ и $x-y=4$: $2x=18$, $x=9$, $y=5$. Произведение равно 45.",
+    "whyWrong": {
+      "A": "это $x-y$, а не $xy$",
+      "C": "приняли 56 за $x^2+y^2$: $\\frac{196-56}{2}$",
+      "D": "в $(x+y)^2-(x-y)^2=4xy$ разделили на 2 вместо 4",
+      "E": "это $(x+y)^2-(x-y)^2=4xy$, забыли разделить на 4"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-15",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "The total resistance $R$ of two resistors connected in parallel satisfies $\\frac{1}{R}=\\frac{1}{x}+\\frac{1}{x+6}$, where $x>0$. Which one of the following is an expression for $R$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{x(x+6)}{2(x+3)}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2(x+3)}{x(x+6)}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{x(x+6)}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$2(x+3)$"
+      },
+      {
+        "key": "E",
+        "text": "$x+3$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Складываем дроби: $\\frac1x+\\frac{1}{x+6}=\\frac{(x+6)+x}{x(x+6)}=\\frac{2x+6}{x(x+6)}$. Это $\\frac1R$, поэтому переворачиваем всю дробь: $R=\\frac{x(x+6)}{2x+6}=\\frac{x(x+6)}{2(x+3)}$.",
+    "whyWrong": {
+      "B": "это $\\frac1R$; забыли перевернуть",
+      "C": "сложили числители без приведения к общему знаменателю: $\\frac{1+1}{x(x+6)}$",
+      "D": "перевернули каждую дробь отдельно: $R\\ne x+(x+6)$",
+      "E": "взяли среднее двух сопротивлений"
+    },
+    "difficulty": 2,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-16",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Given that $a=\\sqrt{\\frac{x+b}{x-b}}$, where $x>b>0$, which one of the following gives $x$ in terms of $a$ and $b$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x=\\frac{b(a^2+1)}{a^2-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$x=\\frac{b(a^2-1)}{a^2+1}$"
+      },
+      {
+        "key": "C",
+        "text": "$x=\\frac{b(a^2+1)}{1-a^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$x=\\frac{b(a+1)}{a-1}$"
+      },
+      {
+        "key": "E",
+        "text": "$x=\\frac{2b}{a^2-1}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Возводим в квадрат и убираем дробь: $a^2(x-b)=x+b$. Раскрываем и собираем $x$ слева: $a^2x-x=a^2b+b$. Выносим общие множители: $x(a^2-1)=b(a^2+1)$, откуда $x=\\frac{b(a^2+1)}{a^2-1}$. Проверка: при $b=3$, $x=5$ имеем $a=2$ и $\\frac{3\\times5}{3}=5$.",
+    "whyWrong": {
+      "B": "перевернули дробь на последнем шаге",
+      "C": "ошибка знака: при $a>1$ получился бы отрицательный $x$",
+      "D": "убрали корень, но не возвели $a$ в квадрат",
+      "E": "раскрыли $a^2(x-b)$ как $a^2x-b$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-17",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Given that $\\frac{1}{a}-\\frac{1}{b}=4$, what is the value of $\\frac{2a-ab-2b}{a+2ab-b}$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-\\frac{9}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{7}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "2"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{9}{2}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Приводим условие к общему знаменателю: $\\frac{b-a}{ab}=4$, то есть $a-b=-4ab$. Числитель: $2(a-b)-ab=-8ab-ab=-9ab$. Знаменатель: $(a-b)+2ab=-4ab+2ab=-2ab$. Отношение равно $\\frac{-9ab}{-2ab}=\\frac92$.",
+    "whyWrong": {
+      "A": "потеряли один из минусов: и числитель, и знаменатель отрицательны",
+      "B": "взяли только коэффициенты при $ab$, забыв про $a-b$",
+      "C": "ошибка знака: $a-b=-4ab$, а не $4ab$",
+      "D": "сравнили только члены с $a$ и $b$, отбросив $ab$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-18",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "$n$ is a positive integer. What is the largest integer that is a factor of $(2n+3)^2-(2n-1)^2$ for every value of $n$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "24"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Разность квадратов: $((2n+3)-(2n-1))((2n+3)+(2n-1))=4(4n+2)=8(2n+1)$. Множитель 8 есть всегда. Больше нельзя: $2n+1$ нечётно, а при $n=1$ и $n=2$ получаются 24 и 40, их общий делитель — 8.",
+    "whyWrong": {
+      "A": "2 — общий делитель, но не самый большой",
+      "B": "остановились на $4(4n+2)$; из скобки выносится ещё 2",
+      "D": "посмотрели на $16n$ и забыли про $+8$: число 24 не делится на 16",
+      "E": "проверили только $n=1$; при $n=2$ получается 40"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-19",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "Simplify fully $\\frac{2x^2+5x-3}{x^2-4}\\div\\frac{4x^2-1}{2x^2+5x+2}$.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{x-2}{x+3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{x-3}{x-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{x+3}{x+2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{x+3}{x-2}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{(x+3)(2x-1)^2}{(x-2)(x+2)^2}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Деление заменяем умножением на перевёрнутую дробь и раскладываем всё: $2x^2+5x-3=(2x-1)(x+3)$, $x^2-4=(x-2)(x+2)$, $2x^2+5x+2=(2x+1)(x+2)$, $4x^2-1=(2x-1)(2x+1)$. Скобки $2x-1$, $2x+1$ и $x+2$ сокращаются. Остаётся $\\frac{x+3}{x-2}$.",
+    "whyWrong": {
+      "A": "перевернули первую дробь вместо второй",
+      "B": "ошибка знака в разложении: $(2x-1)(x-3)=2x^2-7x+3$",
+      "C": "сократили $x-2$ вместо $x+2$",
+      "E": "перемножили дроби, забыв перевернуть вторую"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  },
+  {
+    "id": "mal-20",
+    "type": "m_algebra",
+    "passage": "",
+    "question": "$\\frac{7x+1}{(x-1)(x+3)}\\equiv\\frac{A}{x-1}+\\frac{B}{x+3}$, where $A$ and $B$ are constants. What is the value of $2A-B$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-16"
+      },
+      {
+        "key": "B",
+        "text": "-1"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      },
+      {
+        "key": "E",
+        "text": "9"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Умножаем на $(x-1)(x+3)$: $7x+1\\equiv A(x+3)+B(x-1)$. Подставляем удобные значения: при $x=1$ получаем $8=4A$, $A=2$; при $x=-3$ получаем $-20=-4B$, $B=5$. Значит $2A-B=4-5=-1$.",
+    "whyWrong": {
+      "A": "ошибка знака при сравнении свободных членов: $3A-B=1$, а не $3A+B=1$",
+      "C": "это $A+B$, а не $2A-B$",
+      "D": "перепутали местами $A$ и $B$",
+      "E": "потеряли минус: $-20=-4B$ даёт $B=5$, а не $-5$"
+    },
+    "difficulty": 3,
+    "source": "original",
+    "confidence": "high"
+  }
+]

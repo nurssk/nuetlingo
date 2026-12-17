@@ -1,7 +1,8 @@
 """Check the question bank: run `python3 scripts/validate.py` from nuet-prep/."""
 import json, pathlib, sys, collections
 root = pathlib.Path(__file__).resolve().parent.parent
-TYPES = {'main_conclusion','drawing_conclusion','assumption','flaw','strengthen','weaken','matching','principle','problem_solving'}
+TYPES = {'main_conclusion','drawing_conclusion','assumption','flaw','strengthen','weaken','matching','principle','problem_solving',
+  'm_number','m_ratio','m_algebra','m_equations','m_graphs','m_angles','m_mensuration','m_trig'}
 errors, ids, conf = [], collections.Counter(), collections.Counter()
 def check(item, where):
     i = item.get('id', '?'); ids[i] += 1
@@ -19,7 +20,7 @@ counts = {}
 for f in sorted((root/'content/items').glob('*.json')):
     data = json.loads(f.read_text()); counts[f.stem] = len(data)
     for it in data: check(it, f.name)
-for f in sorted((root/'content/mocks').glob('*.json')):
+for f in sorted([*(root/'content/mocks').glob('*.json'), *(root/'content/private/mocks').glob('*.json')]):
     m = json.loads(f.read_text()); counts['mock:'+m['id']] = len(m['items'])
     for it in m['items']: check(it, f.name)
 for f in sorted((root/'content/theory').glob('*.json')):

@@ -5,3 +5,6 @@ node_modules/
 dist/
 # compiled OCR helper; build with: swiftc -O scripts/ocr.swift -o scripts/ocr
 scripts/ocr
+# Cambridge 9694 papers: local use only, never publish
+content/private/
+app/public/img/private/

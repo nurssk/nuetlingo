@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<rect width="360" height="260" fill="#fff"/>
+<polygon points="60.0,220.0 300.0,220.0 300.0,40.0 60.0,40.0" fill="#d9d9d9" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="90.0,190.0 270.0,190.0 270.0,70.0 90.0,70.0" fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="180.0" y="88.2" font-size="15" font-family="Times New Roman, Times, serif" text-anchor="middle">15 cm</text>
+<text x="116.0" y="135.2" font-size="15" font-family="Times New Roman, Times, serif" text-anchor="middle">10 cm</text>
+</svg>
